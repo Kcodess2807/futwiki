@@ -1,0 +1,76 @@
+:root {
+  --night: #10182b;
+  --panel: #18233d;
+  --line: #34446b;
+  --turf: #276b47;
+  --chalk: #eef3ec;
+  --soft: #b3bfd6;
+  --light: #ffe9b8;
+  --body: "Sofia Sans Variable", system-ui, sans-serif;
+  --shirt: "Sofia Sans Extra Condensed Variable", "Arial Narrow", sans-serif; /* lettering on the back of a shirt */
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body, #root, main { height: 100%; margin: 0; }
+body { background: var(--night); color: var(--chalk); font: 400 1rem/1.5 var(--body); overflow: hidden; }
+main { position: relative; background: radial-gradient(120% 75% at 50% 18%, #2a3a66 0%, #18233f 45%, var(--night) 100%); }
+canvas { display: block; touch-action: none; }
+h1, h2, h3, p, dl, dd, ol, ul { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+a { color: inherit; text-underline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--light); outline-offset: 2px; border-radius: 4px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* Labels sit on the scene at a constant size */
+.labels { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.label {
+  position: absolute; top: 0; left: 0; visibility: hidden; pointer-events: auto; white-space: nowrap; padding: 0 4px;
+  font: 700 1.3rem/1.15 var(--shirt); letter-spacing: .01em; text-shadow: 0 0 3px var(--night), 0 1px 6px var(--night), 0 0 14px var(--night);
+}
+.label.sibling, .label.ancestor { font-size: 1.1rem; font-weight: 600; opacity: .8; }
+.label.selected { font-size: 1.7rem; font-weight: 800; }
+
+.trail { position: absolute; top: 14px; left: 16px; max-width: calc(100% - 32px); }
+.trail ol { display: flex; flex-wrap: wrap; font: 600 1.15rem/1 var(--shirt); background: rgb(16 24 43 / .82); border-radius: 6px; }
+.trail li { display: flex; align-items: center; }
+.trail li + li::before { content: ""; width: 7px; height: 7px; border: solid var(--soft); border-width: 2px 2px 0 0; transform: rotate(45deg); margin-right: 2px; }
+.trail button, .trail span { padding: 11px 10px; }
+.trail button { color: var(--soft); }
+.trail button:hover { color: var(--chalk); text-decoration: underline; }
+
+.intro { position: absolute; left: clamp(16px, 4vw, 56px); bottom: clamp(20px, 5vh, 52px); max-width: 30rem; pointer-events: none; text-shadow: 0 1px 10px var(--night); }
+.intro h1 { font: 800 clamp(3.4rem, 8vw, 6rem)/.86 var(--shirt); letter-spacing: -.005em; text-wrap: balance; }
+.intro p { margin: 12px 0 18px; font-size: 1.1rem; text-wrap: pretty; }
+.go { pointer-events: auto; background: var(--chalk); color: #12301f; font-weight: 700; padding: 12px 18px; border-radius: 6px; text-shadow: none; }
+.go:hover { background: var(--light); }
+
+.card {
+  position: absolute; top: 14px; right: 14px; bottom: 14px; width: min(372px, 38vw); overflow-y: auto; overscroll-behavior: contain;
+  background: var(--panel); border-top: 5px solid var(--accent); border-radius: 4px 4px 10px 10px; padding: 20px 22px 24px;
+}
+.card h2 { font: 800 2.5rem/.95 var(--shirt); padding-right: 40px; text-wrap: balance; }
+.card h3 { font: 700 1.25rem/1 var(--shirt); margin: 22px 0 8px; }
+.summary { margin-top: 10px; font-size: 1.06rem; text-wrap: pretty; }
+.close { position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; display: grid; place-items: center; color: var(--soft); }
+.close:hover { color: var(--chalk); }
+.card dl { margin-top: 18px; }
+.fact { padding: 10px 0; border-top: 1px solid var(--line); }
+.fact dt { color: var(--soft); font-size: .9rem; }
+.fact dd { font-weight: 600; }
+.note, .source { font-weight: 400; font-size: .875rem; color: var(--soft); margin-top: 3px; }
+.note { color: var(--chalk); }
+.unknown { font-weight: 400; color: var(--soft); font-style: italic; }
+.links { display: flex; flex-wrap: wrap; gap: 6px; }
+.links button { min-height: 36px; padding: 6px 11px; text-align: left; border-radius: 5px; background: #24325a; box-shadow: inset 4px 0 var(--accent); }
+.links button:hover { background: #30427a; }
+
+@media (max-width: 719px) {
+  .card { inset: auto 0 0; width: auto; max-height: 46%; border-radius: 12px 12px 0 0; padding: 16px 18px 24px; }
+  .card h2 { font-size: 2.1rem; }
+  .intro { right: 16px; }
+  .label { font-size: 1.15rem; }
+  .label.selected { font-size: 1.4rem; }
+  .label.sibling, .label.ancestor { font-size: 1rem; }
+  .links button { min-height: 44px; }
+}

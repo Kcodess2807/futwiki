@@ -4,7 +4,30 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "data": "node scripts/validate.ts && node scripts/build-graph.ts",
+    "dev": "npm run -s data && vite",
+    "build": "npm run -s data && tsc && vite build",
+    "preview": "vite preview",
     "validate": "node scripts/validate.ts",
     "test": "node --test \"scripts/*.test.ts\""
+  },
+  "dependencies": {
+    "@fontsource-variable/sofia-sans": "^5.3.1",
+    "@fontsource-variable/sofia-sans-extra-condensed": "^5.3.1",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "react": "19.3",
+    "react-dom": "19.3",
+    "three": "^0.188.0",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
   }
 }
