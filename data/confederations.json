@@ -1,0 +1,138 @@
+[
+  {
+    "id": "conf:uefa",
+    "kind": "confederation",
+    "name": "UEFA",
+    "aliases": [
+      "Union of European Football Associations"
+    ],
+    "parent": "body:fifa",
+    "code": "uefa",
+    "region": "Europe",
+    "summary": "UEFA runs football in Europe. It organises the Euro for national teams and the Champions League for clubs.",
+    "members": {
+      "value": 55,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA"
+    },
+    "fifaMembers": {
+      "value": 55,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA"
+    }
+  },
+  {
+    "id": "conf:conmebol",
+    "kind": "confederation",
+    "name": "CONMEBOL",
+    "aliases": [
+      "South American Football Confederation"
+    ],
+    "parent": "body:fifa",
+    "code": "conmebol",
+    "region": "South America",
+    "summary": "CONMEBOL runs football in South America. It is the smallest confederation, and home to Brazil and Argentina.",
+    "members": {
+      "value": 10,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA"
+    },
+    "fifaMembers": {
+      "value": 10,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA"
+    }
+  },
+  {
+    "id": "conf:concacaf",
+    "kind": "confederation",
+    "name": "CONCACAF",
+    "aliases": [
+      "Confederation of North, Central America and Caribbean Association Football"
+    ],
+    "parent": "body:fifa",
+    "code": "concacaf",
+    "region": "North and Central America and the Caribbean",
+    "summary": "CONCACAF runs football from Canada down to Panama, including the Caribbean islands. Mexico and the United States are its largest members.",
+    "members": {
+      "value": 41,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA",
+      "note": "Six members are not in FIFA."
+    },
+    "fifaMembers": {
+      "value": 35,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA"
+    }
+  },
+  {
+    "id": "conf:caf",
+    "kind": "confederation",
+    "name": "CAF",
+    "aliases": [
+      "Confederation of African Football"
+    ],
+    "parent": "body:fifa",
+    "code": "caf",
+    "region": "Africa",
+    "summary": "CAF runs football in Africa. Its biggest event for national teams is the Africa Cup of Nations.",
+    "members": {
+      "value": 56,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA",
+      "note": "54 full members and two associate members. The associates are not in FIFA."
+    },
+    "fifaMembers": {
+      "value": 54,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA"
+    }
+  },
+  {
+    "id": "conf:afc",
+    "kind": "confederation",
+    "name": "AFC",
+    "aliases": [
+      "Asian Football Confederation"
+    ],
+    "parent": "body:fifa",
+    "code": "afc",
+    "region": "Asia and Australia",
+    "summary": "AFC runs football in Asia, from the Middle East to Japan. Australia is also a member.",
+    "members": {
+      "value": 47,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA",
+      "note": "One member is not in FIFA."
+    },
+    "fifaMembers": {
+      "value": 46,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA"
+    }
+  },
+  {
+    "id": "conf:ofc",
+    "kind": "confederation",
+    "name": "OFC",
+    "aliases": [
+      "Oceania Football Confederation"
+    ],
+    "parent": "body:fifa",
+    "code": "ofc",
+    "region": "Oceania",
+    "summary": "OFC runs football in New Zealand and the Pacific islands. Its members are mostly small island nations.",
+    "members": {
+      "value": 13,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA",
+      "note": "Two members are not in FIFA."
+    },
+    "fifaMembers": {
+      "value": 11,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA"
+    }
+  }
+]

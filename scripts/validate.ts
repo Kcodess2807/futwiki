@@ -1,0 +1,121 @@
+// Fails the build on broken data, and regenerates docs/data-gaps.md from every null fact.
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
+import type { AtlasNode, Kind } from "../src/types.ts";
+
+const NODE_FILES = ["bodies", "confederations", "competitions", "associations", "leagues", "clubs"];
+
+const TEXT: Record<Kind, string[]> = {
+  body: [],
+  confederation: ["code", "region"],
+  association: ["confederation", "fifaCode", "depth"],
+  competition: ["scope", "form", "entrants", "gender", "state", "organiser"],
+  club: ["country", "leagueCountry"],
+};
+const FACTS: Record<Kind, string[]> = {
+  body: ["members", "founded"],
+  confederation: ["members", "fifaMembers"],
+  association: ["topDivision", "status"],
+  competition: ["founded", "format", "frequency", "fieldSize", "holder", "howToQualify"],
+  club: ["fullName", "city", "founded", "stadium", "colours", "titles", "rival"],
+};
+// From docs/research.md: 222 confederation members, 211 of them in FIFA.
+const CONFED_MEMBERS: Record<string, number> = { uefa: 55, caf: 56, afc: 47, concacaf: 41, ofc: 13, conmebol: 10 };
+
+export interface Gap { id: string; name: string; field: string }
+
+const isDate = (s: unknown) =>
+  typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) &&
+  !Number.isNaN(Date.parse(s)) && new Date(s).toISOString().startsWith(s);
+const isUrl = (s: unknown) => typeof s === "string" && /^https:\/\/\S+$/.test(s) && URL.canParse(s);
+
+export function validate(nodes: AtlasNode[]): { errors: string[]; gaps: Gap[] } {
+  const errors: string[] = [];
+  const gaps: Gap[] = [];
+  const byId = new Map<string, AtlasNode>();
+  for (const n of nodes) {
+    if (byId.has(n.id)) errors.push(`${n.id}: duplicate id`);
+    byId.set(n.id, n);
+  }
+
+  for (const n of nodes) {
+    const rec = n as unknown as Record<string, any>;
+    const bad = (msg: string) => errors.push(`${n.id}: ${msg}`);
+    if (!(n.kind in FACTS)) { bad(`unknown kind "${n.kind}"`); continue; }
+
+    for (const f of ["id", "name", "summary", ...TEXT[n.kind]])
+      if (typeof rec[f] !== "string" || !rec[f].trim()) bad(`missing ${f}`);
+    if (/\b(1[89]|20)\d\d\b/.test(n.summary ?? "")) bad("summary contains a year; move it to a dated fact");
+
+    const facts = [...FACTS[n.kind]];
+    if (n.kind === "competition" && n.scope === "domestic" && n.form === "league") facts.push("movement");
+    for (const f of facts) {
+      const fact = rec[f];
+      if (fact === undefined) { bad(`missing ${f} (use null if unknown)`); continue; }
+      if (fact === null) {
+        const notApplicable = f === "holder" && rec.state === "announced";
+        if (!notApplicable) gaps.push({ id: n.id, name: n.name, field: f });
+        continue;
+      }
+      if (fact.value === undefined || fact.value === null || fact.value === "") bad(`${f} has no value`);
+      if (!isDate(fact.asOf)) bad(`${f} has no valid asOf date`);
+      if (!isUrl(fact.source)) bad(`${f} has no valid source URL`);
+      for (const a of fact.alternatives ?? [])
+        if (!isUrl(a.source) || !a.note) bad(`${f} has an alternative without a source and note`);
+    }
+    if (n.kind === "club" && n.titles && !n.titles.note) bad("titles needs a note with the counting rule");
+    if (n.kind === "competition" && n.resultStatus === "disputed" && !n.holder?.note) bad("disputed holder needs a note");
+
+    const refs: [string, unknown][] = [
+      ["parent", n.parent], ["organiser", rec.organiser], ["country", rec.country],
+      ["leagueCountry", rec.leagueCountry], ["holder", rec.holder?.value?.node], ["rival", rec.rival?.value?.node],
+    ];
+    for (const [f, ref] of refs) if (ref != null && !byId.has(ref as string)) bad(`${f} points to missing node "${ref}"`);
+    if (n.parent === undefined || (n.parent === null && n.kind !== "body")) bad("only governing bodies may have no parent");
+
+    const seen = new Set([n.id]);
+    for (let p = n.parent; p; p = byId.get(p)?.parent ?? null) {
+      if (seen.has(p)) { bad("parent chain loops"); break; }
+      seen.add(p);
+    }
+  }
+
+  const confeds = nodes.filter((n) => n.kind === "confederation");
+  if (confeds.length !== 6) errors.push(`expected 6 confederations, found ${confeds.length}`);
+  for (const c of confeds)
+    if (c.members && c.members.value !== CONFED_MEMBERS[c.code])
+      errors.push(`${c.id}: ${c.members.value} members, the report says ${CONFED_MEMBERS[c.code]}`);
+  const inFifa = confeds.reduce((sum, c) => sum + (c.fifaMembers?.value ?? 0), 0);
+  if (inFifa !== 211) errors.push(`confederations' FIFA members add up to ${inFifa}, not 211`);
+
+  const assocs = nodes.filter((n) => n.kind === "association");
+  if (assocs.length) { // added in milestone 3
+    if (assocs.length !== 211) errors.push(`expected 211 associations, found ${assocs.length}`);
+    for (const c of confeds) {
+      const got = assocs.filter((a) => a.confederation === c.code).length;
+      if (c.fifaMembers && got !== c.fifaMembers.value) errors.push(`${c.id}: ${got} associations, expected ${c.fifaMembers.value}`);
+    }
+  }
+  return { errors, gaps };
+}
+
+export function loadNodes(): AtlasNode[] {
+  return NODE_FILES.flatMap((f) => {
+    const url = new URL(`../data/${f}.json`, import.meta.url);
+    return existsSync(url) ? JSON.parse(readFileSync(url, "utf8")) : [];
+  });
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const nodes = loadNodes();
+  const { errors, gaps } = validate(nodes);
+  for (const e of errors) console.error(`✗ ${e}`);
+  const rows = gaps.map((g) => `| ${g.name} | \`${g.id}\` | ${g.field} |`).join("\n");
+  writeFileSync(
+    new URL("../docs/data-gaps.md", import.meta.url),
+    `# Data gaps\n\nGenerated by \`npm run validate\`. Do not edit by hand.\n\n` +
+      (gaps.length ? `${gaps.length} facts are missing.\n\n| Name | Id | Missing |\n|---|---|---|\n${rows}\n` : "No facts are missing.\n"),
+  );
+  console.log(`${nodes.length} nodes, ${errors.length} errors, ${gaps.length} gaps`);
+  if (errors.length) process.exit(1);
+}

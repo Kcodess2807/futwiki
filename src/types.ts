@@ -1,0 +1,81 @@
+// The one data model shared by the scripts, the 3D scene, the outline and the museums.
+
+export type Id = string; // "club:arsenal", "comp:uefa-champions-league"
+export type ISODate = string; // "2026-12-23"
+
+export interface Fact<T> {
+  value: T;
+  asOf: ISODate; // when the value was true or, failing that, was checked
+  source: string; // URL
+  note?: string; // e.g. the counting rule for titles
+  alternatives?: { value: T; source: string; note: string }[];
+}
+/** null means "we know this is missing"; it is listed in docs/data-gaps.md. */
+export type Known<T> = Fact<T> | null;
+
+export type Gender = "men" | "women";
+export type Confed = "uefa" | "conmebol" | "concacaf" | "caf" | "afc" | "ofc";
+
+interface NodeBase {
+  id: Id;
+  name: string;
+  aliases?: string[];
+  parent: Id | null;
+  summary: string; // plain sentences with no facts that go stale
+  wikidata?: string;
+}
+
+export interface GoverningBody extends NodeBase {
+  kind: "body";
+  members: Known<number>;
+  founded: Known<number>;
+}
+export interface Confederation extends NodeBase {
+  kind: "confederation";
+  code: Confed;
+  region: string;
+  members: Known<number>;
+  fifaMembers: Known<number>;
+}
+export interface Association extends NodeBase {
+  kind: "association";
+  confederation: Confed;
+  fifaCode: string;
+  topDivision: Known<string>;
+  status: Known<"active" | "suspended">;
+  depth: "full" | "listed";
+}
+export interface Competition extends NodeBase {
+  kind: "competition";
+  scope: "global" | "continental" | "domestic";
+  form: "league" | "cup" | "tournament";
+  entrants: "clubs" | "national-teams";
+  gender: Gender;
+  state: "running" | "announced"; // announced: no edition has finished yet
+  organiser: Id;
+  country?: Id; // domestic only
+  tier?: number; // domestic leagues only
+  founded: Known<number>;
+  format: Known<string>;
+  frequency: Known<string>;
+  fieldSize: Known<number>;
+  holder: Known<{ name: string; node?: Id; edition: string }>;
+  howToQualify: Known<string>;
+  movement?: Known<{ up: string; down: string }>;
+  resultStatus?: "settled" | "disputed";
+}
+export interface Club extends NodeBase {
+  kind: "club";
+  fullName: Known<string>;
+  country: Id; // where the club is
+  leagueCountry: Id; // whose league it plays in
+  continental: Confed | null; // whose competitions it can enter
+  city: Known<string>;
+  founded: Known<number>;
+  stadium: Known<{ name: string; capacity: number | null }>;
+  colours: Known<string[]>;
+  titles: Known<number>;
+  rival: Known<{ name: string; node?: Id }>;
+}
+export type AtlasNode = GoverningBody | Confederation | Association | Competition | Club;
+export type Kind = AtlasNode["kind"];

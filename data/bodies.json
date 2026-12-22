@@ -1,0 +1,44 @@
+[
+  {
+    "id": "body:fifa",
+    "kind": "body",
+    "name": "FIFA",
+    "aliases": [
+      "Fédération Internationale de Football Association"
+    ],
+    "parent": null,
+    "summary": "FIFA runs world football. National associations join it, and it organises the World Cup.",
+    "members": {
+      "value": 211,
+      "asOf": "2026-12-23",
+      "source": "https://inside.fifa.com/associations",
+      "note": "National associations"
+    },
+    "founded": {
+      "value": 1904,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA"
+    }
+  },
+  {
+    "id": "body:ifab",
+    "kind": "body",
+    "name": "IFAB",
+    "aliases": [
+      "International Football Association Board"
+    ],
+    "parent": null,
+    "summary": "IFAB writes the Laws of the Game, the rules every match follows. FIFA has half of its votes and the four British associations have the other half, so neither side can change a rule alone.",
+    "members": {
+      "value": 5,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/International_Football_Association_Board",
+      "note": "FIFA has four votes; England, Scotland, Wales and Northern Ireland have one each. A change needs six of the eight."
+    },
+    "founded": {
+      "value": 1886,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/International_Football_Association_Board"
+    }
+  }
+]

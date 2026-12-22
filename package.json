@@ -1,0 +1,10 @@
+{
+  "name": "football-atlas",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.ts",
+    "test": "node --test \"scripts/*.test.ts\""
+  }
+}

@@ -1,0 +1,1574 @@
+[
+  {
+    "id": "comp:fifa-world-cup",
+    "kind": "competition",
+    "name": "FIFA World Cup",
+    "parent": "body:fifa",
+    "summary": "The World Cup is the biggest event in football. Countries play each other, not clubs, and the winner is world champion.",
+    "scope": "global",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "men",
+    "state": "running",
+    "organiser": "body:fifa",
+    "founded": {
+      "value": 1930,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+    },
+    "format": {
+      "value": "Groups of four, then knockout rounds to a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+    },
+    "frequency": {
+      "value": "Every four years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+    },
+    "fieldSize": {
+      "value": 48,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+    },
+    "holder": {
+      "value": {
+        "name": "Spain",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+    },
+    "howToQualify": {
+      "value": "Each confederation runs its own qualifying matches for a set number of places. Hosts qualify automatically.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+    }
+  },
+  {
+    "id": "comp:fifa-womens-world-cup",
+    "kind": "competition",
+    "name": "FIFA Women's World Cup",
+    "parent": "body:fifa",
+    "summary": "The Women's World Cup is the biggest event in women's football. National teams from every continent play for the title.",
+    "scope": "global",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "women",
+    "state": "running",
+    "organiser": "body:fifa",
+    "founded": {
+      "value": 1991,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup"
+    },
+    "format": {
+      "value": "A group stage, then knockout rounds to a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup"
+    },
+    "frequency": {
+      "value": "Every four years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup"
+    },
+    "fieldSize": {
+      "value": 32,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup"
+    },
+    "holder": {
+      "value": {
+        "name": "Spain",
+        "edition": "2023"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup"
+    },
+    "howToQualify": {
+      "value": "Each confederation runs its own qualifying for a set number of places. The host qualifies automatically.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup"
+    }
+  },
+  {
+    "id": "comp:fifa-club-world-cup",
+    "kind": "competition",
+    "name": "FIFA Club World Cup",
+    "parent": "body:fifa",
+    "summary": "The Club World Cup brings together leading clubs from every continent. It is a World Cup for clubs instead of countries.",
+    "scope": "global",
+    "form": "tournament",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "body:fifa",
+    "founded": {
+      "value": 2000,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup",
+      "note": "It took its present 32-club, four-yearly form in 2025."
+    },
+    "format": {
+      "value": "Eight groups of four, then knockout rounds to a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup"
+    },
+    "frequency": {
+      "value": "Every four years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup"
+    },
+    "fieldSize": {
+      "value": 32,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup"
+    },
+    "holder": {
+      "value": {
+        "name": "Chelsea",
+        "edition": "2025"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup"
+    },
+    "howToQualify": {
+      "value": "Win your continental club competition, or rank highly in it over four years.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup"
+    }
+  },
+  {
+    "id": "comp:fifa-intercontinental-cup",
+    "kind": "competition",
+    "name": "FIFA Intercontinental Cup",
+    "parent": "body:fifa",
+    "summary": "The Intercontinental Cup is a short yearly meeting of the six continental club champions. The European champion joins only for the final.",
+    "scope": "global",
+    "form": "tournament",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "body:fifa",
+    "founded": {
+      "value": 2024,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+    },
+    "format": {
+      "value": "Knockout matches. The European champion goes straight to the final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+    },
+    "fieldSize": {
+      "value": 6,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+    },
+    "holder": {
+      "value": {
+        "name": "Paris Saint-Germain",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+    },
+    "howToQualify": {
+      "value": "Win your continental club competition.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+    }
+  },
+  {
+    "id": "comp:fifa-womens-champions-cup",
+    "kind": "competition",
+    "name": "FIFA Women's Champions Cup",
+    "parent": "body:fifa",
+    "summary": "This cup brings together the women's club champions of the six confederations. The winner can call itself the best women's club side in the world.",
+    "scope": "global",
+    "form": "tournament",
+    "entrants": "clubs",
+    "gender": "women",
+    "state": "running",
+    "organiser": "body:fifa",
+    "founded": {
+      "value": 2025,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Women's_Champions_Cup"
+    },
+    "format": {
+      "value": "Knockout matches between continental champions.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Women's_Champions_Cup"
+    },
+    "frequency": {
+      "value": "Every year, except when a Women's Club World Cup is held",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Women's_Champions_Cup"
+    },
+    "fieldSize": {
+      "value": 6,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Women's_Champions_Cup"
+    },
+    "holder": {
+      "value": {
+        "name": "Arsenal",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Women's_Champions_Cup"
+    },
+    "howToQualify": {
+      "value": "Win your continental women's club competition.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA_Women's_Champions_Cup"
+    }
+  },
+  {
+    "id": "comp:uefa-euro",
+    "kind": "competition",
+    "name": "UEFA European Championship",
+    "aliases": [
+      "Euro",
+      "Euros"
+    ],
+    "parent": "conf:uefa",
+    "summary": "The Euro decides the best national team in Europe. It is played midway between World Cups.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:uefa",
+    "founded": {
+      "value": 1958,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_European_Championship"
+    },
+    "format": {
+      "value": "A group stage, then knockout rounds to a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_European_Championship"
+    },
+    "frequency": {
+      "value": "Every four years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_European_Championship"
+    },
+    "fieldSize": {
+      "value": 24,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_European_Championship"
+    },
+    "holder": {
+      "value": {
+        "name": "Spain",
+        "edition": "2024"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_European_Championship"
+    },
+    "howToQualify": {
+      "value": "Qualifying groups across Europe, with play-offs linked to the Nations League.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_European_Championship"
+    }
+  },
+  {
+    "id": "comp:uefa-nations-league",
+    "kind": "competition",
+    "name": "UEFA Nations League",
+    "parent": "conf:uefa",
+    "summary": "The Nations League gives national teams competitive matches against opponents of similar strength. Teams move up or down a division depending on results.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "national-teams",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:uefa",
+    "founded": {
+      "value": 2018,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Nations_League"
+    },
+    "format": {
+      "value": "Teams are split into divisions by strength, with promotion and relegation. The best meet in a finals tournament.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Nations_League"
+    },
+    "frequency": {
+      "value": "Every two years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Nations_League"
+    },
+    "fieldSize": {
+      "value": 55,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Nations_League"
+    },
+    "holder": {
+      "value": {
+        "name": "Portugal",
+        "edition": "2024–25"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Nations_League"
+    },
+    "howToQualify": {
+      "value": "Every European national team takes part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Nations_League"
+    }
+  },
+  {
+    "id": "comp:uefa-champions-league",
+    "kind": "competition",
+    "name": "UEFA Champions League",
+    "aliases": [
+      "UCL",
+      "European Cup"
+    ],
+    "parent": "conf:uefa",
+    "summary": "The Champions League is the top club competition in Europe. Clubs earn a place through their national league and play it alongside that league.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:uefa",
+    "founded": {
+      "value": 1955,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+    },
+    "format": {
+      "value": "One league table of 36 clubs, then two-match knockout rounds and a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+    },
+    "fieldSize": {
+      "value": 36,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Champions_League",
+      "note": "36 in the league phase; 81 including qualifying rounds."
+    },
+    "holder": {
+      "value": {
+        "name": "Paris Saint-Germain",
+        "edition": "2025–26"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+    },
+    "howToQualify": {
+      "value": "Finish near the top of your national league. Stronger countries get more places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+    }
+  },
+  {
+    "id": "comp:uefa-europa-league",
+    "kind": "competition",
+    "name": "UEFA Europa League",
+    "aliases": [
+      "UEL",
+      "UEFA Cup"
+    ],
+    "parent": "conf:uefa",
+    "summary": "The Europa League is the second level of European club football. Its winner earns a place in the next Champions League.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:uefa",
+    "founded": {
+      "value": 1971,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Europa_League"
+    },
+    "format": {
+      "value": "One league table of 36 clubs, then knockout rounds and a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Europa_League"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Europa_League"
+    },
+    "fieldSize": {
+      "value": 36,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Europa_League",
+      "note": "36 in the league phase; 58 including qualifying rounds."
+    },
+    "holder": {
+      "value": {
+        "name": "Aston Villa",
+        "edition": "2025–26"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Europa_League"
+    },
+    "howToQualify": {
+      "value": "Finish just below the Champions League places, or win a main domestic cup.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Europa_League"
+    }
+  },
+  {
+    "id": "comp:uefa-conference-league",
+    "kind": "competition",
+    "name": "UEFA Conference League",
+    "aliases": [
+      "UECL"
+    ],
+    "parent": "conf:uefa",
+    "summary": "The Conference League is the third level of European club football. It gives clubs from smaller leagues a longer run in Europe.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:uefa",
+    "founded": {
+      "value": 2021,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Conference_League"
+    },
+    "format": {
+      "value": "One league table of 36 clubs, then knockout rounds and a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Conference_League"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Conference_League"
+    },
+    "fieldSize": {
+      "value": 36,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Conference_League",
+      "note": "36 in the league phase; 184 including qualifying rounds."
+    },
+    "holder": {
+      "value": {
+        "name": "Crystal Palace",
+        "edition": "2025–26"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Conference_League"
+    },
+    "howToQualify": {
+      "value": "Finish below the Europa League places, or come through qualifying rounds from a smaller league.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Conference_League"
+    }
+  },
+  {
+    "id": "comp:uefa-womens-euro",
+    "kind": "competition",
+    "name": "UEFA Women's Euro",
+    "parent": "conf:uefa",
+    "summary": "The Women's Euro decides the best women's national team in Europe.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "women",
+    "state": "running",
+    "organiser": "conf:uefa",
+    "founded": {
+      "value": 1982,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Championship"
+    },
+    "format": {
+      "value": "A group stage, then knockout rounds to a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Championship"
+    },
+    "frequency": {
+      "value": "Every four years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Championship"
+    },
+    "fieldSize": {
+      "value": 16,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Championship"
+    },
+    "holder": {
+      "value": {
+        "name": "England",
+        "edition": "2025"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Championship"
+    },
+    "howToQualify": {
+      "value": "Qualifying matches across Europe, linked to the Women's Nations League.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Championship"
+    }
+  },
+  {
+    "id": "comp:uefa-womens-nations-league",
+    "kind": "competition",
+    "name": "UEFA Women's Nations League",
+    "parent": "conf:uefa",
+    "summary": "The Women's Nations League groups national teams by strength. It also helps decide who qualifies for the biggest tournaments.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "national-teams",
+    "gender": "women",
+    "state": "running",
+    "organiser": "conf:uefa",
+    "founded": {
+      "value": 2022,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Nations_League"
+    },
+    "format": {
+      "value": "Three divisions with promotion and relegation. The four group winners of the top division play for the title.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Nations_League"
+    },
+    "frequency": {
+      "value": "Every two years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Nations_League"
+    },
+    "fieldSize": null,
+    "holder": {
+      "value": {
+        "name": "Spain",
+        "edition": "2025"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Nations_League"
+    },
+    "howToQualify": {
+      "value": "Open to every European women's national team.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Nations_League"
+    }
+  },
+  {
+    "id": "comp:uefa-womens-champions-league",
+    "kind": "competition",
+    "name": "UEFA Women's Champions League",
+    "aliases": [
+      "UWCL"
+    ],
+    "parent": "conf:uefa",
+    "summary": "This is the top women's club competition in Europe. Clubs qualify through their national leagues, as in the men's version.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "women",
+    "state": "running",
+    "organiser": "conf:uefa",
+    "founded": {
+      "value": 2001,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Champions_League"
+    },
+    "format": {
+      "value": "One league table of 18 clubs, then knockout rounds and a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Champions_League"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Champions_League"
+    },
+    "fieldSize": {
+      "value": 18,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Champions_League",
+      "note": "18 in the league phase; 74 including qualifying rounds."
+    },
+    "holder": {
+      "value": {
+        "name": "Barcelona",
+        "edition": "2025–26"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Champions_League"
+    },
+    "howToQualify": {
+      "value": "Finish near the top of your national women's league.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Champions_League"
+    }
+  },
+  {
+    "id": "comp:copa-america",
+    "kind": "competition",
+    "name": "Copa América",
+    "parent": "conf:conmebol",
+    "summary": "The Copa América decides the best national team in South America. It is the oldest continental championship still played.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:conmebol",
+    "founded": {
+      "value": 1916,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica"
+    },
+    "format": {
+      "value": "A group stage, then knockout rounds to a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica"
+    },
+    "frequency": {
+      "value": "Every four years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica"
+    },
+    "fieldSize": {
+      "value": 16,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica",
+      "note": "The number at the latest edition."
+    },
+    "holder": {
+      "value": {
+        "name": "Argentina",
+        "edition": "2024"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica"
+    },
+    "howToQualify": {
+      "value": "All ten South American teams take part, joined by invited teams.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica"
+    }
+  },
+  {
+    "id": "comp:copa-libertadores",
+    "kind": "competition",
+    "name": "Copa Libertadores",
+    "aliases": [
+      "Libertadores"
+    ],
+    "parent": "conf:conmebol",
+    "summary": "The Copa Libertadores is the top club competition in South America. It is that continent's version of the Champions League.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:conmebol",
+    "founded": {
+      "value": 1960,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Libertadores"
+    },
+    "format": {
+      "value": "Qualifying rounds, a group stage, then knockout rounds and a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Libertadores"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Libertadores"
+    },
+    "fieldSize": {
+      "value": 47,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Libertadores"
+    },
+    "holder": {
+      "value": {
+        "name": "Palmeiras",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Libertadores"
+    },
+    "howToQualify": {
+      "value": "Each country has a fixed number of places for its best clubs.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Libertadores"
+    }
+  },
+  {
+    "id": "comp:copa-america-femenina",
+    "kind": "competition",
+    "name": "Copa América Femenina",
+    "parent": "conf:conmebol",
+    "summary": "The Copa América Femenina decides the best women's national team in South America.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "women",
+    "state": "running",
+    "organiser": "conf:conmebol",
+    "founded": {
+      "value": 1991,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Femenina"
+    },
+    "format": null,
+    "frequency": {
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Femenina",
+      "value": "Every two years",
+      "note": "Changed from every four years, starting with the 2025 edition."
+    },
+    "fieldSize": {
+      "value": 10,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Femenina"
+    },
+    "holder": {
+      "value": {
+        "name": "Brazil",
+        "edition": "2025"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Femenina"
+    },
+    "howToQualify": {
+      "value": "All ten South American teams take part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Femenina"
+    }
+  },
+  {
+    "id": "comp:copa-libertadores-femenina",
+    "kind": "competition",
+    "name": "Copa Libertadores Femenina",
+    "parent": "conf:conmebol",
+    "summary": "This is South America's top women's club competition. It is the women's version of the Copa Libertadores.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "clubs",
+    "gender": "women",
+    "state": "running",
+    "organiser": "conf:conmebol",
+    "founded": {
+      "value": 2009,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Libertadores_Femenina"
+    },
+    "format": {
+      "value": "A group stage, then knockout matches.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Libertadores_Femenina"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Libertadores_Femenina"
+    },
+    "fieldSize": {
+      "value": 16,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Libertadores_Femenina"
+    },
+    "holder": {
+      "value": {
+        "name": "Cruzeiro",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Libertadores_Femenina"
+    },
+    "howToQualify": null
+  },
+  {
+    "id": "comp:gold-cup",
+    "kind": "competition",
+    "name": "CONCACAF Gold Cup",
+    "parent": "conf:concacaf",
+    "summary": "The Gold Cup decides the best national team in North and Central America and the Caribbean.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:concacaf",
+    "founded": {
+      "value": 1991,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Gold_Cup"
+    },
+    "format": {
+      "value": "A group stage, then knockout rounds to a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Gold_Cup"
+    },
+    "frequency": {
+      "value": "Every two years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Gold_Cup"
+    },
+    "fieldSize": {
+      "value": 16,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Gold_Cup"
+    },
+    "holder": {
+      "value": {
+        "name": "Mexico",
+        "edition": "2025"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Gold_Cup"
+    },
+    "howToQualify": {
+      "value": "Through Nations League results and a qualifying round.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Gold_Cup"
+    }
+  },
+  {
+    "id": "comp:concacaf-nations-league",
+    "kind": "competition",
+    "name": "CONCACAF Nations League",
+    "parent": "conf:concacaf",
+    "summary": "This league gives the national teams of the region regular competitive matches. Results also help decide places at the Gold Cup.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "national-teams",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:concacaf",
+    "founded": {
+      "value": 2018,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Nations_League"
+    },
+    "format": {
+      "value": "Three divisions with promotion and relegation. The four group winners of the top division play off for the title.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Nations_League"
+    },
+    "frequency": null,
+    "fieldSize": {
+      "value": 41,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Nations_League"
+    },
+    "holder": {
+      "value": {
+        "name": "Mexico",
+        "edition": "2024–25"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Nations_League"
+    },
+    "howToQualify": {
+      "value": "Every member national team takes part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Nations_League"
+    }
+  },
+  {
+    "id": "comp:concacaf-champions-cup",
+    "kind": "competition",
+    "name": "CONCACAF Champions Cup",
+    "parent": "conf:concacaf",
+    "summary": "The Champions Cup is the top club competition in North and Central America and the Caribbean. Mexican clubs have won it most often.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:concacaf",
+    "founded": {
+      "value": 1962,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Champions_Cup"
+    },
+    "format": {
+      "value": "Knockout rounds from start to finish.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Champions_Cup"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Champions_Cup"
+    },
+    "fieldSize": {
+      "value": 27,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Champions_Cup"
+    },
+    "holder": {
+      "value": {
+        "name": "Toluca",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Champions_Cup"
+    },
+    "howToQualify": {
+      "value": "Through national leagues and cups, or regional cups in Central America and the Caribbean.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_Champions_Cup"
+    }
+  },
+  {
+    "id": "comp:concacaf-w-championship",
+    "kind": "competition",
+    "name": "CONCACAF W Championship",
+    "parent": "conf:concacaf",
+    "summary": "The W Championship decides the best women's national team in the region. It often decides who goes to the Women's World Cup.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "women",
+    "state": "running",
+    "organiser": "conf:concacaf",
+    "founded": {
+      "value": 1991,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_W_Championship"
+    },
+    "format": {
+      "value": "A finals tournament for eight teams.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_W_Championship"
+    },
+    "frequency": null,
+    "fieldSize": {
+      "value": 8,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_W_Championship"
+    },
+    "holder": {
+      "value": {
+        "name": "Canada",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_W_Championship"
+    },
+    "howToQualify": null
+  },
+  {
+    "id": "comp:concacaf-w-champions-cup",
+    "kind": "competition",
+    "name": "CONCACAF W Champions Cup",
+    "parent": "conf:concacaf",
+    "summary": "This is the region's top women's club competition. Its winner goes on to meet the other continental champions.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "clubs",
+    "gender": "women",
+    "state": "running",
+    "organiser": "conf:concacaf",
+    "founded": {
+      "value": 2024,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_W_Champions_Cup"
+    },
+    "format": {
+      "value": "A preliminary match, two groups of five clubs, then knockout matches.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_W_Champions_Cup",
+      "note": "The group stage is due to be dropped in 2027 in favour of knockout rounds only."
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_W_Champions_Cup"
+    },
+    "fieldSize": {
+      "value": 11,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_W_Champions_Cup"
+    },
+    "holder": {
+      "value": {
+        "name": "América",
+        "edition": "2025–26"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CONCACAF_W_Champions_Cup"
+    },
+    "howToQualify": null
+  },
+  {
+    "id": "comp:afcon",
+    "kind": "competition",
+    "name": "Africa Cup of Nations",
+    "aliases": [
+      "AFCON",
+      "CAN"
+    ],
+    "parent": "conf:caf",
+    "summary": "The Africa Cup of Nations decides the best national team in Africa.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:caf",
+    "founded": {
+      "value": 1957,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Africa_Cup_of_Nations"
+    },
+    "format": {
+      "value": "A group stage, then knockout rounds to a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Africa_Cup_of_Nations"
+    },
+    "frequency": {
+      "value": "Every two years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Africa_Cup_of_Nations",
+      "note": "A move to every four years has been announced but is on hold."
+    },
+    "fieldSize": {
+      "value": 24,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Africa_Cup_of_Nations"
+    },
+    "holder": {
+      "value": {
+        "name": "Senegal",
+        "edition": "2025"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "note": "Senegal won the final. In March 2026 an African appeal board awarded the title to Morocco because Senegal had walked off. In November 2026 the Court of Arbitration for Sport gave it back to Senegal."
+    },
+    "howToQualify": {
+      "value": "Qualifying groups across Africa.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Africa_Cup_of_Nations"
+    },
+    "resultStatus": "settled"
+  },
+  {
+    "id": "comp:african-nations-league",
+    "kind": "competition",
+    "name": "African Nations League",
+    "parent": "conf:caf",
+    "summary": "The African Nations League is a planned competition for every national team in Africa. It has not been played yet.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "national-teams",
+    "gender": "men",
+    "state": "announced",
+    "organiser": "conf:caf",
+    "founded": {
+      "value": 2025,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/African_Nations_League",
+      "note": "Announced in 2025; due to start in 2029."
+    },
+    "format": null,
+    "frequency": {
+      "value": "Planned every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/African_Nations_League"
+    },
+    "fieldSize": {
+      "value": 54,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/African_Nations_League"
+    },
+    "holder": null,
+    "howToQualify": {
+      "value": "Open to all African national teams.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/African_Nations_League"
+    }
+  },
+  {
+    "id": "comp:caf-champions-league",
+    "kind": "competition",
+    "name": "CAF Champions League",
+    "parent": "conf:caf",
+    "summary": "The CAF Champions League is the top club competition in Africa. National champions from across the continent take part.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:caf",
+    "founded": {
+      "value": 1964,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CAF_Champions_League"
+    },
+    "format": {
+      "value": "Qualifying rounds, a group stage, then two-match knockout rounds including the final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CAF_Champions_League"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CAF_Champions_League"
+    },
+    "fieldSize": {
+      "value": 16,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CAF_Champions_League",
+      "note": "16 in the group stage; 68 including qualifying rounds."
+    },
+    "holder": {
+      "value": {
+        "name": "Mamelodi Sundowns",
+        "edition": "2025–26"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CAF_Champions_League"
+    },
+    "howToQualify": {
+      "value": "Win your national league. The twelve highest-ranked countries also send their runner-up.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CAF_Champions_League"
+    }
+  },
+  {
+    "id": "comp:wafcon",
+    "kind": "competition",
+    "name": "Women's Africa Cup of Nations",
+    "aliases": [
+      "WAFCON"
+    ],
+    "parent": "conf:caf",
+    "summary": "This tournament decides the best women's national team in Africa. It also decides which African teams go to the Women's World Cup.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "women",
+    "state": "running",
+    "organiser": "conf:caf",
+    "founded": {
+      "value": 1998,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Women's_Africa_Cup_of_Nations"
+    },
+    "format": {
+      "value": "A group stage, then knockout rounds to a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Women's_Africa_Cup_of_Nations"
+    },
+    "frequency": {
+      "value": "Every two years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Women's_Africa_Cup_of_Nations"
+    },
+    "fieldSize": {
+      "value": 16,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Women's_Africa_Cup_of_Nations"
+    },
+    "holder": {
+      "value": {
+        "name": "Cameroon",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Women's_Africa_Cup_of_Nations"
+    },
+    "howToQualify": {
+      "value": "Qualifying matches across Africa.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Women's_Africa_Cup_of_Nations"
+    }
+  },
+  {
+    "id": "comp:caf-womens-champions-league",
+    "kind": "competition",
+    "name": "CAF Women's Champions League",
+    "parent": "conf:caf",
+    "summary": "This is the top women's club competition in Africa.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "women",
+    "state": "running",
+    "organiser": "conf:caf",
+    "founded": {
+      "value": 2020,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CAF_Women's_Champions_League"
+    },
+    "format": {
+      "value": "Two groups of four clubs, then knockout matches.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CAF_Women's_Champions_League"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CAF_Women's_Champions_League"
+    },
+    "fieldSize": {
+      "value": 8,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CAF_Women's_Champions_League",
+      "note": "8 in the final tournament; 33 including qualifiers."
+    },
+    "holder": {
+      "value": {
+        "name": "AS FAR",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CAF_Women's_Champions_League"
+    },
+    "howToQualify": {
+      "value": "Win your national women's league, then come through a regional qualifier.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CAF_Women's_Champions_League"
+    }
+  },
+  {
+    "id": "comp:asian-cup",
+    "kind": "competition",
+    "name": "AFC Asian Cup",
+    "parent": "conf:afc",
+    "summary": "The Asian Cup decides the best national team in Asia. Australia also takes part.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:afc",
+    "founded": {
+      "value": 1956,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Asian_Cup"
+    },
+    "format": {
+      "value": "A group stage, then knockout rounds to a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Asian_Cup"
+    },
+    "frequency": {
+      "value": "Every four years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Asian_Cup"
+    },
+    "fieldSize": {
+      "value": 24,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Asian_Cup"
+    },
+    "holder": {
+      "value": {
+        "name": "Qatar",
+        "edition": "2023"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Asian_Cup"
+    },
+    "howToQualify": {
+      "value": "Qualifying groups across Asia, shared in part with World Cup qualifying.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Asian_Cup"
+    }
+  },
+  {
+    "id": "comp:afc-nations-league",
+    "kind": "competition",
+    "name": "AFC Nations League",
+    "parent": "conf:afc",
+    "summary": "The AFC Nations League is a planned competition for national teams in Asia. It has not been played yet.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "national-teams",
+    "gender": "men",
+    "state": "announced",
+    "organiser": "conf:afc",
+    "founded": {
+      "value": 2025,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Nations_League",
+      "note": "Announced in December 2025."
+    },
+    "format": null,
+    "frequency": null,
+    "fieldSize": {
+      "value": 47,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Nations_League"
+    },
+    "holder": null,
+    "howToQualify": {
+      "value": "Open to all Asian national teams.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Nations_League"
+    }
+  },
+  {
+    "id": "comp:afc-champions-league-elite",
+    "kind": "competition",
+    "name": "AFC Champions League Elite",
+    "parent": "conf:afc",
+    "summary": "This is the top club competition in Asia. East and West play separately until the later rounds.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:afc",
+    "founded": {
+      "value": 1967,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Champions_League_Elite"
+    },
+    "format": {
+      "value": "Two regional leagues of 16 clubs, East and West, then knockout rounds.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Champions_League_Elite"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Champions_League_Elite"
+    },
+    "fieldSize": {
+      "value": 32,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Champions_League_Elite"
+    },
+    "holder": {
+      "value": {
+        "name": "Al-Ahli",
+        "edition": "2025–26"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Champions_League_Elite"
+    },
+    "howToQualify": {
+      "value": "Win or finish high in your national league.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Champions_League_Elite"
+    }
+  },
+  {
+    "id": "comp:womens-asian-cup",
+    "kind": "competition",
+    "name": "AFC Women's Asian Cup",
+    "parent": "conf:afc",
+    "summary": "This tournament decides the best women's national team in Asia. It has usually decided which Asian teams go to the Women's World Cup.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "women",
+    "state": "running",
+    "organiser": "conf:afc",
+    "founded": {
+      "value": 1975,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Women's_Asian_Cup"
+    },
+    "format": {
+      "value": "A group stage, then knockout rounds to a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Women's_Asian_Cup"
+    },
+    "frequency": {
+      "value": "Every four years",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Women's_Asian_Cup"
+    },
+    "fieldSize": {
+      "value": 12,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Women's_Asian_Cup"
+    },
+    "holder": {
+      "value": {
+        "name": "Japan",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Women's_Asian_Cup"
+    },
+    "howToQualify": {
+      "value": "The hosts and the top three from last time enter directly. Eight more teams come through qualifying.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Women's_Asian_Cup"
+    }
+  },
+  {
+    "id": "comp:afc-womens-champions-league",
+    "kind": "competition",
+    "name": "AFC Women's Champions League",
+    "parent": "conf:afc",
+    "summary": "This is the top women's club competition in Asia. National champions from across the continent take part.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "women",
+    "state": "running",
+    "organiser": "conf:afc",
+    "founded": {
+      "value": 2024,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Women's_Champions_League"
+    },
+    "format": {
+      "value": "A group stage of 12 clubs, then knockout matches.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Women's_Champions_League"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Women's_Champions_League"
+    },
+    "fieldSize": {
+      "value": 12,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Women's_Champions_League"
+    },
+    "holder": {
+      "value": {
+        "name": "Naegohyang",
+        "edition": "2025–26"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Women's_Champions_League"
+    },
+    "howToQualify": null
+  },
+  {
+    "id": "comp:ofc-nations-cup",
+    "kind": "competition",
+    "name": "OFC Men's Nations Cup",
+    "parent": "conf:ofc",
+    "summary": "The Nations Cup decides the best national team in Oceania. New Zealand has won it more often than anyone else.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:ofc",
+    "founded": {
+      "value": 1973,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/OFC_Men's_Nations_Cup"
+    },
+    "format": null,
+    "frequency": null,
+    "fieldSize": {
+      "value": 8,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/OFC_Men's_Nations_Cup"
+    },
+    "holder": {
+      "value": {
+        "name": "New Zealand",
+        "edition": "2024"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/OFC_Men's_Nations_Cup"
+    },
+    "howToQualify": null
+  },
+  {
+    "id": "comp:ofc-professional-league",
+    "kind": "competition",
+    "name": "OFC Professional League",
+    "parent": "conf:ofc",
+    "summary": "This is Oceania's first fully professional league. Unusually, a confederation runs it rather than a single country.",
+    "scope": "continental",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:ofc",
+    "founded": {
+      "value": 2019,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/OFC_Professional_League",
+      "note": "Its first season was played in 2026."
+    },
+    "format": {
+      "value": "Each club plays the others twice, then the table splits into two play-off groups. Four clubs reach the semi-finals.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/OFC_Professional_League"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/OFC_Professional_League"
+    },
+    "fieldSize": {
+      "value": 8,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/OFC_Professional_League"
+    },
+    "holder": {
+      "value": {
+        "name": "Auckland FC",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/OFC_Professional_League"
+    },
+    "howToQualify": {
+      "value": "Clubs were selected to join by application, not through a national league.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/OFC_Professional_League"
+    }
+  },
+  {
+    "id": "comp:ofc-womens-nations-cup",
+    "kind": "competition",
+    "name": "OFC Women's Nations Cup",
+    "parent": "conf:ofc",
+    "summary": "This tournament decides the best women's national team in Oceania.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "national-teams",
+    "gender": "women",
+    "state": "running",
+    "organiser": "conf:ofc",
+    "founded": {
+      "value": 1983,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/OFC_Women's_Nations_Cup"
+    },
+    "format": null,
+    "frequency": {
+      "value": "At irregular intervals",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/OFC_Women's_Nations_Cup"
+    },
+    "fieldSize": null,
+    "holder": {
+      "value": {
+        "name": "Solomon Islands",
+        "edition": "2025"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/OFC_Women's_Nations_Cup"
+    },
+    "howToQualify": null
+  }
+]
