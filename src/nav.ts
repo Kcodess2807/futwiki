@@ -1,21 +1,22 @@
 // Pure navigation rules shared by the 3D scene, the outline and the stories.
-import type { AtlasNode, Confed, Id } from "./types.ts";
+import type { AtlasNode, Confed, Edge, Id, StoryStep } from "./types.ts";
 
 export type Vec3 = [number, number, number];
 export type PlacedNode = AtlasNode & { pos: Vec3 };
-export type Role = "selected" | "child" | "ancestor" | "sibling" | "pillar";
+export type Role = "selected" | "child" | "ancestor" | "sibling" | "pillar" | "linked";
 
 export interface Graph {
   nodes: PlacedNode[];
   byId: Map<Id, PlacedNode>;
   children: Map<Id | null, PlacedNode[]>;
+  edges: Edge[];
 }
 
-export function makeGraph(nodes: PlacedNode[]): Graph {
+export function makeGraph(nodes: PlacedNode[], edges: Edge[] = []): Graph {
   const byId = new Map(nodes.map((n) => [n.id, n]));
   const children = new Map<Id | null, PlacedNode[]>();
   for (const n of nodes) children.set(n.parent, [...(children.get(n.parent) ?? []), n]);
-  return { nodes, byId, children };
+  return { nodes, byId, children, edges };
 }
 
 /** From the top down, ending with the node itself. */
@@ -39,6 +40,39 @@ export function visibleSet(g: Graph, id: Id | null): Map<Id, Role> {
   for (const c of g.children.get(node.id) ?? []) out.set(c.id, "child");
   out.set(node.id, "selected");
   return out;
+}
+
+/** The arcs worth showing for a node. Those that would bury it (211 countries on the World Cup) are only shown from the other end. */
+export function arcsOf(g: Graph, id: Id): Edge[] {
+  return g.edges.filter((e) => {
+    if (e.from === id) return true;
+    if (e.to !== id) return false;
+    const from = g.byId.get(e.from)!, to = g.byId.get(e.to)!;
+    const domestic = (n: PlacedNode) => n.kind === "competition" && n.scope === "domestic";
+    return from.kind !== "association" && from.parent !== id && !(domestic(from) && !domestic(to));
+  });
+}
+
+export interface View { visible: Map<Id, Role>; arcs: Edge[]; frame: Id[] }
+
+/** Everything on screen for a selection or a story step: what is shown, which arcs glow, what the camera frames. */
+export function viewOf(g: Graph, id: Id | null, step?: StoryStep): View {
+  const base = visibleSet(g, id);
+  if (!id) return { visible: base, arcs: [], frame: [...base.keys()] };
+  const kids = (g.children.get(id) ?? []).map((n) => n.id);
+  if (step) {
+    const cast = new Set([id, ...step.highlight]);
+    const visible = new Map<Id, Role>();
+    for (const n of trail(g, id)) visible.set(n.id, "ancestor");
+    if (step.open) for (const k of kids) visible.set(k, "child");
+    for (const c of cast) visible.set(c, "linked");
+    visible.set(id, "selected");
+    return { visible, // When a club is the subject, only its own roads and its country's are drawn.
+      arcs: g.edges.filter((e) => cast.has(e.from) && cast.has(e.to) && !(g.byId.get(id)!.kind === "club" && e.from.startsWith("league:"))), frame: [...cast, ...(step.open ? kids : [])] };
+  }
+  const arcs = arcsOf(g, id), ends = arcs.map((e) => (e.from === id ? e.to : e.from));
+  for (const e of ends) if (base.get(e) !== "ancestor" && base.get(e) !== "child") base.set(e, "linked");
+  return { visible: base, arcs, frame: [id, ...kids, ...(kids.length ? [] : ends)] };
 }
 
 export function confedOf(g: Graph, id: Id): Confed | null {

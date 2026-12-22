@@ -2,8 +2,9 @@ import { CameraControls } from "@react-three/drei";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { useEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
-import { fitCamera, visibleSet, type Role, type Vec3 } from "../nav";
-import { graph, select, useAtlas } from "../store";
+import { fitCamera, type Role, type Vec3 } from "../nav";
+import { graph, select, useAtlas, useView } from "../store";
+import { Arcs } from "./Arcs";
 import { Nodes, live, reducedMotion } from "./Nodes";
 import { Stadium } from "./Stadium";
 
@@ -16,18 +17,19 @@ function Flight() {
   const fade = useRef(0);
   const { size, gl } = useThree();
   const selected = useAtlas((s) => s.selected);
+  const { frame } = useView();
   const first = useRef(true);
 
   useEffect(() => {
     const c = controls.current;
     if (!c) return;
     const node = selected ? graph.byId.get(selected) : undefined;
-    const shown = node ? [node, ...(graph.children.get(node.id) ?? [])] : graph.nodes.filter((n) => visibleSet(graph, null).has(n.id));
-    const points: Vec3[] = shown.map((n) => n.pos);
+    const points: Vec3[] = frame.map((id) => graph.byId.get(id)!.pos);
     const phone = size.width < PHONE;
     // Part of the screen the card or the intro covers.
     const right = node && !phone ? Math.min(400, size.width * 0.4) : 0;
-    const bottom = phone ? size.height * (node ? 0.5 : 0.3) : node ? 0 : size.height * 0.32;
+    const panel = document.querySelector(".card, .intro")?.getBoundingClientRect();
+    const bottom = panel && (phone || !node) ? Math.min(size.height * 0.6, size.height - panel.top) : 0;
     const top = 70;
     const tanV = Math.tan((FOV / 2) * (Math.PI / 180)), tanH = tanV * (size.width / size.height);
     const tall = size.width < size.height;
@@ -47,20 +49,20 @@ function Flight() {
       fade.current = window.setTimeout(() => { go(); el.style.opacity = "1"; }, 160);
     } else go();
     first.current = false;
-  }, [selected, size, gl]);
+  }, [selected, frame, size, gl]);
 
   return <CameraControls ref={controls} makeDefault smoothTime={0.55} minDistance={14} maxDistance={620} maxPolarAngle={1.45} />;
 }
 
-const RANK: Record<Role, number> = { selected: 0, child: 1, pillar: 1, ancestor: 2, sibling: 3 };
+const RANK: Record<Role, number> = { selected: 0, linked: 1, child: 1, pillar: 1, ancestor: 2, sibling: 3 };
 const MAX_LABELS = 40;
 /** Among equals, countries covered in depth get their label first. */
 const minor = (id: string) => { const n = graph.byId.get(id)!; return n.kind === "association" && n.depth === "listed" ? 1 : 0; };
 
 /** Moves the HTML labels each frame and hides any that would overlap a more important one. */
 function LabelDriver() {
-  const selected = useAtlas((s) => s.selected);
-  const order = useMemo(() => [...visibleSet(graph, selected)].sort((a, b) => RANK[a[1]] - RANK[b[1]] || minor(a[0]) - minor(b[0])), [selected]);
+  const { visible } = useView();
+  const order = useMemo(() => [...visible].sort((a, b) => RANK[a[1]] - RANK[b[1]] || minor(a[0]) - minor(b[0])), [visible]);
   const v = useMemo(() => new THREE.Vector3(), []);
   useFrame(({ camera, size }) => {
     const taken: [number, number, number, number][] = [];
@@ -96,6 +98,7 @@ export function Scene() {
       <fog attach="fog" args={["#10182B", 260, 900]} />
       <Stadium />
       <Nodes />
+      <Arcs />
       <LabelDriver />
       <Flight />
     </Canvas>

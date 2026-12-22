@@ -3,8 +3,8 @@ import { useFrame, type ThreeEvent } from "@react-three/fiber";
 import { useEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
-import { confedOf, visibleSet, type PlacedNode, type Role } from "../nav";
-import { ACCENT, CHALK, graph, select, useAtlas } from "../store";
+import { confedOf, type PlacedNode, type Role } from "../nav";
+import { ACCENT, CHALK, graph, select, useAtlas, useView } from "../store";
 import { ink, monogram } from "../club";
 
 export const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
@@ -90,11 +90,11 @@ const tint = (n: PlacedNode, shape: Shape) => {
   const c = confedOf(graph, n.id);
   return new THREE.Color(c ? ACCENT[c] : n.id === "body:ifab" ? "#FFE9B8" : CHALK);
 };
-const BRIGHT: Record<Role, number> = { selected: 1, child: 1, pillar: 1, ancestor: 0.6, sibling: 0.3 };
+const BRIGHT: Record<Role, number> = { selected: 1, child: 1, pillar: 1, linked: 1, ancestor: 0.6, sibling: 0.3 };
 
 export function Nodes() {
   const selected = useAtlas((s) => s.selected);
-  const visible = useMemo(() => visibleSet(graph, selected), [selected]);
+  const { visible } = useView();
   const groups = useMemo(() => {
     return (Object.keys(GEOMETRY) as Shape[]).map((shape) => {
       const nodes = graph.nodes.filter((n) => shapeOf(n) === (shape === "sleeves" ? "shirt" : shape));
@@ -139,7 +139,7 @@ export function Nodes() {
     });
     let v = 0;
     for (const n of graph.nodes) {
-      if (!n.parent || live.get(n.id)!.scale < 0.05) continue;
+      if (!n.parent || live.get(n.id)!.scale < 0.05 || live.get(n.parent)!.scale < 0.05) continue;
       const a = live.get(n.parent)!.pos, b = live.get(n.id)!.pos;
       linePos.setXYZ(v++, a.x, a.y, a.z); linePos.setXYZ(v++, b.x, b.y, b.z);
     }

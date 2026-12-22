@@ -1,8 +1,9 @@
 // Fails the build on broken data, and regenerates docs/data-gaps.md from every null fact.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
-import type { AtlasNode, Kind } from "../src/types.ts";
+import type { AtlasNode, Edge, Kind, Story } from "../src/types.ts";
 import { clubs } from "./clubs.ts";
+import { loadEdges, loadStories } from "./edges.ts";
 
 const NODE_FILES = ["bodies", "confederations", "competitions", "associations", "leagues"];
 
@@ -109,6 +110,23 @@ export function validate(nodes: AtlasNode[]): { errors: string[]; gaps: Gap[] } 
   return { errors, gaps };
 }
 
+export function validateLinks(nodes: AtlasNode[], edges: Edge[], stories: Story[]): string[] {
+  const ids = new Set(nodes.map((n) => n.id)), errors: string[] = [], seen = new Set<string>();
+  for (const e of edges) {
+    const at = `${e.type} ${e.from} -> ${e.to}`;
+    for (const id of [e.from, e.to]) if (!ids.has(id)) errors.push(`${at}: no node "${id}"`);
+    if (!e.label || !isDate(e.asOf) || !isUrl(e.source)) errors.push(`${at}: needs a label, asOf and source`);
+    if (seen.has(at)) errors.push(`${at}: listed twice`);
+    seen.add(at);
+  }
+  for (const s of stories)
+    s.steps.forEach((step, i) => {
+      for (const id of [step.focus, ...step.highlight]) if (!ids.has(id)) errors.push(`story ${s.id} step ${i + 1}: no node "${id}"`);
+      if (/\b(18|19|20)\d\d\b/.test(step.text)) errors.push(`story ${s.id} step ${i + 1}: a year in the text will go stale`);
+    });
+  return errors;
+}
+
 export function loadNodes(): AtlasNode[] {
   return NODE_FILES.flatMap((f) => {
     const url = new URL(`../data/${f}.json`, import.meta.url);
@@ -119,6 +137,7 @@ export function loadNodes(): AtlasNode[] {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const nodes = loadNodes();
   const { errors, gaps } = validate(nodes);
+  errors.push(...validateLinks(nodes, loadEdges(nodes), loadStories()));
   for (const e of errors) console.error(`✗ ${e}`);
   const rows = gaps.map((g) => `| ${g.name} | \`${g.id}\` | ${g.field} |`).join("\n");
   writeFileSync(

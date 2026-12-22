@@ -1,0 +1,923 @@
+[
+  {
+    "type": "qualifies-for",
+    "from": "club:psg",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 1st in the league last season, and won the Champions League",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:aston-villa",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 4th in the league last season, and won the Europa League",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:arsenal",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 1st in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:manchester-city",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 2nd in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:manchester-united",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 3rd in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:liverpool",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 5th in the league last season, which earned a bonus place",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:inter-milan",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 1st in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:napoli",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 2nd in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:roma",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 3rd in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:como",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 4th in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:barcelona",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 1st in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:real-madrid",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 2nd in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:villarreal",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 3rd in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:atletico-madrid",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 4th in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:real-betis",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 5th in the league last season, which earned a bonus place",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:bayern-munich",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 1st in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:dortmund",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 2nd in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:leipzig",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 3rd in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:stuttgart",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 4th in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:lens",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 2nd in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:lille",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 3rd in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:psv",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 1st in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:feyenoord",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 2nd in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:porto",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 1st in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:sporting-cp",
+    "to": "comp:uefa-champions-league",
+    "label": "Finished 2nd in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:crystal-palace",
+    "to": "comp:uefa-europa-league",
+    "label": "Won the Conference League last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:bournemouth",
+    "to": "comp:uefa-europa-league",
+    "label": "Finished 6th in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:sunderland",
+    "to": "comp:uefa-europa-league",
+    "label": "Finished 7th in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:ac-milan",
+    "to": "comp:uefa-europa-league",
+    "label": "Finished 5th in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:juventus",
+    "to": "comp:uefa-europa-league",
+    "label": "Finished 6th in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:real-sociedad",
+    "to": "comp:uefa-europa-league",
+    "label": "Won the cup last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:celta-vigo",
+    "to": "comp:uefa-europa-league",
+    "label": "Finished 6th in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:hoffenheim",
+    "to": "comp:uefa-europa-league",
+    "label": "Finished 5th in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:leverkusen",
+    "to": "comp:uefa-europa-league",
+    "label": "Finished 6th in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:marseille",
+    "to": "comp:uefa-europa-league",
+    "label": "Finished 5th in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:rennes",
+    "to": "comp:uefa-europa-league",
+    "label": "Finished 6th in the league last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:az",
+    "to": "comp:uefa-europa-league",
+    "label": "Won the cup last season",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:lyon",
+    "to": "comp:uefa-europa-league",
+    "label": "Moved down after losing in the Champions League play-off round",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:nec",
+    "to": "comp:uefa-europa-league",
+    "label": "Moved down after losing in the Champions League play-off round",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:benfica",
+    "to": "comp:uefa-europa-league",
+    "label": "Finished 3rd in the league last season. Started in qualifying",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:brighton",
+    "to": "comp:uefa-conference-league",
+    "label": "Finished 8th in the league last season. Started in the play-off round",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:atalanta",
+    "to": "comp:uefa-conference-league",
+    "label": "Finished 7th in the league last season. Started in the play-off round",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:getafe",
+    "to": "comp:uefa-conference-league",
+    "label": "Finished 7th in the league last season. Started in the play-off round",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:freiburg",
+    "to": "comp:uefa-conference-league",
+    "label": "Finished 7th in the league last season. Started in the play-off round",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:monaco",
+    "to": "comp:uefa-conference-league",
+    "label": "Finished 7th in the league last season. Started in the play-off round",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:twente",
+    "to": "comp:uefa-conference-league",
+    "label": "Moved down after losing in Europa League qualifying",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:ajax",
+    "to": "comp:uefa-conference-league",
+    "label": "Won their league's play-offs for a European place. Started in qualifying",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:braga",
+    "to": "comp:uefa-conference-league",
+    "label": "Finished 4th in the league last season. Started in qualifying",
+    "season": "2026–27",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:boca-juniors",
+    "to": "comp:copa-libertadores",
+    "label": "Won the Sudamericana",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:belgrano",
+    "to": "comp:copa-libertadores",
+    "label": "Won the Apertura",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:river-plate",
+    "to": "comp:copa-libertadores",
+    "label": "Won the Clausura",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:platense",
+    "to": "comp:copa-libertadores",
+    "label": "Lost the final of the Copa Argentina",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:rosario-central",
+    "to": "comp:copa-libertadores",
+    "label": "One of the best records over the year",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:argentinos-juniors",
+    "to": "comp:copa-libertadores",
+    "label": "One of the best records over the year",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:independiente-rivadavia",
+    "to": "comp:copa-libertadores",
+    "label": "One of the best records over the year. Starts in qualifying",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:palmeiras",
+    "to": "comp:copa-libertadores",
+    "label": "Won the Libertadores",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:flamengo",
+    "to": "comp:copa-libertadores",
+    "label": "Won the league",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:cruzeiro",
+    "to": "comp:copa-libertadores",
+    "label": "Finished 3rd in the league",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:fluminense",
+    "to": "comp:copa-libertadores",
+    "label": "Finished 4th in the league",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:bahia",
+    "to": "comp:copa-libertadores",
+    "label": "Finished 5th in the league",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:gremio",
+    "to": "comp:copa-libertadores",
+    "label": "Lost the final of the Copa do Brasil",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:athletico-paranaense",
+    "to": "comp:copa-libertadores",
+    "label": "Finished 6th in the league. Starts in qualifying",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:santos",
+    "to": "comp:copa-libertadores",
+    "label": "Finished 7th in the league. Starts in qualifying",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:gimnasia-la-plata",
+    "to": "comp:copa-sudamericana",
+    "label": "Finished just below the Libertadores places",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Sudamericana"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:velez-sarsfield",
+    "to": "comp:copa-sudamericana",
+    "label": "Finished just below the Libertadores places",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Sudamericana"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:instituto",
+    "to": "comp:copa-sudamericana",
+    "label": "Finished just below the Libertadores places",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Sudamericana"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:lanus",
+    "to": "comp:copa-sudamericana",
+    "label": "Finished just below the Libertadores places",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Sudamericana"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:estudiantes",
+    "to": "comp:copa-sudamericana",
+    "label": "Finished just below the Libertadores places",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Sudamericana"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:barracas-central",
+    "to": "comp:copa-sudamericana",
+    "label": "Finished just below the Libertadores places",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Sudamericana"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:bragantino",
+    "to": "comp:copa-sudamericana",
+    "label": "Finished just below the Libertadores places",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Sudamericana"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:vasco-da-gama",
+    "to": "comp:copa-sudamericana",
+    "label": "Finished just below the Libertadores places",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Sudamericana"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:atletico-mineiro",
+    "to": "comp:copa-sudamericana",
+    "label": "Finished just below the Libertadores places",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Sudamericana"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:sao-paulo",
+    "to": "comp:copa-sudamericana",
+    "label": "Finished just below the Libertadores places",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Sudamericana"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:corinthians",
+    "to": "comp:copa-sudamericana",
+    "label": "Finished just below the Libertadores places",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Sudamericana"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:coritiba",
+    "to": "comp:copa-sudamericana",
+    "label": "Finished just below the Libertadores places",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_Copa_Sudamericana"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:vancouver-whitecaps",
+    "to": "comp:concacaf-champions-cup",
+    "label": "Won the MLS Cup",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_CONCACAF_Champions_Cup"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:nashville",
+    "to": "comp:concacaf-champions-cup",
+    "label": "Best record in the regular season",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_CONCACAF_Champions_Cup"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:new-england",
+    "to": "comp:concacaf-champions-cup",
+    "label": "One of the next best records in the regular season",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_CONCACAF_Champions_Cup"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:inter-miami",
+    "to": "comp:concacaf-champions-cup",
+    "label": "One of the next best records in the regular season",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_CONCACAF_Champions_Cup"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:fc-dallas",
+    "to": "comp:concacaf-champions-cup",
+    "label": "One of the next best records in the regular season",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_CONCACAF_Champions_Cup"
+  },
+  {
+    "type": "qualifies-for",
+    "from": "club:st-louis-city",
+    "to": "comp:concacaf-champions-cup",
+    "label": "Won the U.S. Open Cup",
+    "season": "2027",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2027_CONCACAF_Champions_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:uefa-champions-league",
+    "to": "comp:fifa-intercontinental-cup",
+    "label": "The winner qualifies",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:copa-libertadores",
+    "to": "comp:fifa-intercontinental-cup",
+    "label": "The winner qualifies",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:concacaf-champions-cup",
+    "to": "comp:fifa-intercontinental-cup",
+    "label": "The winner qualifies",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:caf-champions-league",
+    "to": "comp:fifa-intercontinental-cup",
+    "label": "The winner qualifies",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:afc-champions-league-elite",
+    "to": "comp:fifa-intercontinental-cup",
+    "label": "The winner qualifies",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:ofc-professional-league",
+    "to": "comp:fifa-intercontinental-cup",
+    "label": "The winner qualifies",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:uefa-champions-league",
+    "to": "comp:fifa-club-world-cup",
+    "label": "Winners qualify",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:copa-libertadores",
+    "to": "comp:fifa-club-world-cup",
+    "label": "Winners qualify",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:concacaf-champions-cup",
+    "to": "comp:fifa-club-world-cup",
+    "label": "Winners qualify",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:caf-champions-league",
+    "to": "comp:fifa-club-world-cup",
+    "label": "Winners qualify",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:afc-champions-league-elite",
+    "to": "comp:fifa-club-world-cup",
+    "label": "Winners qualify",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:uefa-europa-league",
+    "to": "comp:uefa-champions-league",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:uefa-conference-league",
+    "to": "comp:uefa-europa-league",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:copa-sudamericana",
+    "to": "comp:copa-libertadores",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:fa-cup",
+    "to": "comp:uefa-europa-league",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/FA_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:copa-del-rey",
+    "to": "comp:uefa-europa-league",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/Copa_del_Rey"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:dfb-pokal",
+    "to": "comp:uefa-europa-league",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/DFB-Pokal"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:coppa-italia",
+    "to": "comp:uefa-europa-league",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/Coppa_Italia"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:coupe-de-france",
+    "to": "comp:uefa-europa-league",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/Coupe_de_France"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:taca-de-portugal",
+    "to": "comp:uefa-europa-league",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:knvb-cup",
+    "to": "comp:uefa-europa-league",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/KNVB_Cup"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:copa-do-brasil",
+    "to": "comp:copa-libertadores",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/Copa_do_Brasil"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:copa-argentina",
+    "to": "comp:copa-libertadores",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/Copa_Argentina"
+  },
+  {
+    "type": "feeds",
+    "from": "comp:us-open-cup",
+    "to": "comp:concacaf-champions-cup",
+    "label": "The winner gets a place next season",
+    "asOf": "2026-12-23",
+    "source": "https://en.wikipedia.org/wiki/U.S._Open_Cup"
+  }
+]

@@ -63,6 +63,7 @@ export interface Competition extends NodeBase {
   holder: Known<{ name: string; node?: Id; edition: string }>;
   howToQualify: Known<string>;
   movement?: Known<{ up: string; down: string }>;
+  continentalSlots?: Known<{ comp: Id; places: number }[]>; // top leagues: places in continental competitions
   reward?: Known<string>; // domestic cups: what the winner earns
   resultStatus?: "settled" | "disputed";
 }
@@ -79,5 +80,25 @@ export interface Club extends NodeBase {
   titles: Known<number>;
   rival: Known<{ name: string; node?: Id }>;
 }
+/** A link across the tree, drawn as an arc when either end is selected. */
+export interface Edge {
+  type: "qualifies-for" | "plays-in" | "feeds" | "promotes-to" | "relegates-to" | "rival-of" | "represents";
+  from: Id;
+  to: Id;
+  label: string; // how or why, in a few plain words
+  season?: string;
+  asOf: ISODate;
+  source: string;
+  derived?: boolean; // follows from a fact on a node, not written by hand
+}
+export interface StoryStep {
+  text: string;
+  focus: Id;
+  highlight: Id[];
+  open?: boolean; // also show what the focus unfolds into
+  source?: string; // when the step states something no card does
+}
+export interface Story { id: string; title: string; blurb: string; steps: StoryStep[] }
+
 export type AtlasNode = GoverningBody | Confederation | Association | Competition | Club;
 export type Kind = AtlasNode["kind"];

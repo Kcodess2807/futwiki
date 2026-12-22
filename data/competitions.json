@@ -726,6 +726,53 @@
     }
   },
   {
+    "id": "comp:copa-sudamericana",
+    "kind": "competition",
+    "name": "Copa Sudamericana",
+    "aliases": [
+      "Sudamericana"
+    ],
+    "parent": "conf:conmebol",
+    "summary": "The Copa Sudamericana is South America's second club competition, one step below the Copa Libertadores. Its winner earns a place in the next Libertadores.",
+    "scope": "continental",
+    "form": "tournament",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "conf:conmebol",
+    "founded": null,
+    "format": {
+      "value": "A first round, a group stage, then knockout rounds and a single final.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    },
+    "fieldSize": {
+      "value": 44,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana",
+      "note": "Twelve more clubs join from the Copa Libertadores during the season."
+    },
+    "holder": {
+      "value": {
+        "name": "Boca Juniors",
+        "edition": "2026",
+        "node": "club:boca-juniors"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    },
+    "howToQualify": {
+      "value": "Finish just below the Copa Libertadores places in your league.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    }
+  },
+  {
     "id": "comp:copa-america-femenina",
     "kind": "competition",
     "name": "Copa América Femenina",

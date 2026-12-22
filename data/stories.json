@@ -1,0 +1,182 @@
+[
+  {
+    "id": "club-season",
+    "title": "How a club season works",
+    "blurb": "Follow one club through three competitions.",
+    "steps": [
+      {
+        "focus": "club:arsenal",
+        "highlight": [
+          "league:eng-1"
+        ],
+        "text": "This is Arsenal, a club from London. In one season a club like this can play in several competitions at the same time."
+      },
+      {
+        "focus": "league:eng-1",
+        "highlight": [],
+        "open": true,
+        "text": "The main one is the league. Every club plays every other club twice, and whoever has the most points at the end is champion. There is no final."
+      },
+      {
+        "focus": "comp:fa-cup",
+        "highlight": [
+          "club:arsenal"
+        ],
+        "text": "A knockout cup runs alongside it. Clubs from many levels enter, and one defeat puts you out. A small club can beat a giant."
+      },
+      {
+        "focus": "comp:uefa-champions-league",
+        "highlight": [
+          "club:arsenal"
+        ],
+        "text": "The best clubs also play against clubs from other countries, in the Champions League. Arsenal earned their place with their league position the season before."
+      },
+      {
+        "focus": "club:arsenal",
+        "highlight": [
+          "league:eng-1",
+          "comp:fa-cup",
+          "comp:uefa-champions-league"
+        ],
+        "text": "So one club follows three roads through the same months. It can win all of them, or none."
+      },
+      {
+        "focus": "league:eng-1",
+        "highlight": [
+          "league:eng-2",
+          "comp:uefa-champions-league"
+        ],
+        "text": "When the season ends, the league table sends clubs in two directions. The top ones climb to Europe. The bottom three drop to the league below."
+      }
+    ]
+  },
+  {
+    "id": "reach-champions-league",
+    "title": "How you reach the Champions League",
+    "blurb": "Places are earned a season ahead.",
+    "steps": [
+      {
+        "focus": "comp:uefa-champions-league",
+        "highlight": [],
+        "text": "The Champions League is where Europe's strongest clubs meet. Nobody is invited. A place has to be won the season before."
+      },
+      {
+        "focus": "league:eng-1",
+        "highlight": [
+          "comp:uefa-champions-league"
+        ],
+        "text": "The usual way in is your own league. Finish near the top of the table and you go up to the Champions League next season."
+      },
+      {
+        "focus": "conf:uefa",
+        "highlight": [
+          "assoc:eng",
+          "assoc:esp",
+          "assoc:ger",
+          "assoc:ita",
+          "assoc:fra",
+          "assoc:ned",
+          "assoc:por"
+        ],
+        "text": "How near the top depends on your country. UEFA ranks its members by how their clubs did in Europe over five seasons."
+      },
+      {
+        "focus": "comp:uefa-champions-league",
+        "highlight": [
+          "league:eng-1",
+          "league:esp-1",
+          "league:ger-1",
+          "league:ita-1",
+          "league:fra-1",
+          "league:ned-1",
+          "league:por-1"
+        ],
+        "text": "A higher rank brings more places. The strongest leagues send four clubs, others three or two, and most countries send only their champion."
+      },
+      {
+        "focus": "comp:uefa-champions-league",
+        "highlight": [
+          "comp:uefa-europa-league",
+          "club:aston-villa",
+          "club:psg"
+        ],
+        "text": "There is a second door. The winners of the Champions League and the Europa League go in whatever their league position."
+      },
+      {
+        "focus": "comp:uefa-champions-league",
+        "highlight": [
+          "club:psg",
+          "comp:fifa-intercontinental-cup",
+          "comp:fifa-club-world-cup"
+        ],
+        "text": "Win it, and the road goes higher still. The champion of Europe meets the champions of the other continents in FIFA’s club competitions."
+      }
+    ]
+  },
+  {
+    "id": "club-versus-country",
+    "title": "Club versus country",
+    "blurb": "Why one player has two teams.",
+    "steps": [
+      {
+        "focus": "club:real-madrid",
+        "highlight": [
+          "league:esp-1"
+        ],
+        "text": "A professional player works for a club. The club pays the wages, and the player spends most of the season there."
+      },
+      {
+        "focus": "assoc:esp",
+        "highlight": [],
+        "text": "The same player can also be picked for a country. That team belongs to the national association, not to any club."
+      },
+      {
+        "focus": "comp:uefa-euro",
+        "highlight": [
+          "assoc:eng",
+          "assoc:esp",
+          "assoc:ger",
+          "assoc:ita",
+          "assoc:fra",
+          "assoc:ned",
+          "assoc:por"
+        ],
+        "text": "Countries meet in the championship of their own continent. In Europe that is the Euro."
+      },
+      {
+        "focus": "comp:fifa-world-cup",
+        "highlight": [
+          "assoc:eng",
+          "assoc:esp",
+          "assoc:ger",
+          "assoc:ita",
+          "assoc:fra",
+          "assoc:ned",
+          "assoc:por",
+          "assoc:bra",
+          "assoc:arg",
+          "assoc:usa"
+        ],
+        "text": "Above that stands the World Cup. National teams from every continent try to qualify for it."
+      },
+      {
+        "focus": "body:fifa",
+        "highlight": [
+          "comp:fifa-world-cup",
+          "club:real-madrid"
+        ],
+        "source": "https://en.wikipedia.org/wiki/FIFA_International_Match_Calendar",
+        "text": "The two could easily collide. So FIFA sets dates in the calendar when clubs must let their players join their national teams."
+      },
+      {
+        "focus": "club:real-madrid",
+        "highlight": [
+          "assoc:esp",
+          "comp:uefa-champions-league",
+          "comp:fifa-world-cup"
+        ],
+        "text": "That leaves two ladders side by side. Clubs climb to the Champions League and countries to the World Cup, and one player can be on both."
+      }
+    ]
+  }
+]

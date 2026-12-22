@@ -32,8 +32,8 @@ a { color: inherit; text-underline-offset: 2px; }
 .label.selected { font-size: 1.7rem; font-weight: 800; }
 
 .trail { position: absolute; top: 14px; left: 16px; max-width: calc(100% - 32px); }
-.trail ol { display: flex; flex-wrap: wrap; font: 600 1.15rem/1 var(--shirt); background: rgb(16 24 43 / .82); border-radius: 6px; }
-.trail li { display: flex; align-items: center; }
+.trail ol { display: flex; overflow-x: auto; scrollbar-width: none; font: 600 1.15rem/1 var(--shirt); background: rgb(16 24 43 / .82); border-radius: 6px; }
+.trail li { display: flex; align-items: center; flex: none; }
 .trail li + li::before { content: ""; width: 7px; height: 7px; border: solid var(--soft); border-width: 2px 2px 0 0; transform: rotate(45deg); margin-right: 2px; }
 .trail button, .trail span { padding: 11px 10px; }
 .trail button { color: var(--soft); }
@@ -77,3 +77,21 @@ a { color: inherit; text-underline-offset: 2px; }
 .mono { display: inline-grid; place-items: center; min-width: 2.1em; height: 1.7em; padding: 0 .3em; margin-right: .4em; border-bottom: .16em solid; border-radius: 3px 3px 9px 9px; font-size: .72em; vertical-align: .12em; }
 .swatches { display: inline-flex; gap: 6px; vertical-align: middle; }
 .swatches i { width: 30px; height: 18px; border-radius: 3px; box-shadow: 0 0 0 1px rgb(238 243 236 / .35); }
+.arcs { display: grid; gap: 6px; }
+.arcs button { width: 100%; min-height: 44px; padding: 7px 12px; text-align: left; border-radius: 5px; background: #24325a; box-shadow: inset 4px 0 var(--accent); }
+.arcs button:hover { background: #30427a; }
+.arcs strong, .arcs span { display: block; line-height: 1.3; }
+.arcs span { color: var(--soft); font-size: .9rem; }
+
+.story { --accent: var(--light); }
+.story .step { margin-top: 14px; font-size: 1.25rem; line-height: 1.45; text-wrap: pretty; }
+.controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 22px; }
+.controls span { color: var(--soft); }
+.controls button { min-height: 44px; padding: 8px 18px; border-radius: 6px; background: #24325a; font-weight: 600; }
+.controls button:disabled { opacity: .35; cursor: default; }
+.controls .next { background: var(--chalk); color: #12301f; }
+.controls .next:hover { background: var(--light); }
+.more { pointer-events: auto; display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 8px; }
+.more button { min-height: 44px; text-decoration: underline; text-decoration-color: rgb(238 243 236 / .45); text-underline-offset: 4px; }
+.more button:hover { color: var(--light); }
+@media (min-width: 720px) { .card.story { bottom: auto; max-height: calc(100% - 28px); } }

@@ -1,18 +1,21 @@
 import { useEffect, useRef } from "react";
 import { ink, monogram } from "./club";
-import { confedOf, trail, visibleSet, type PlacedNode } from "./nav";
+import { arcsOf, confedOf, trail, type PlacedNode } from "./nav";
 import { Scene } from "./scene/Scene";
-import { ACCENT, CHALK, graph, select, useAtlas } from "./store";
-import type { Fact, Id, Known } from "./types";
+import { ACCENT, ARC, CHALK, graph, openStory, select, stories, useAtlas, useView } from "./store";
+import { StoryPanel } from "./Story";
+import type { Edge, Fact, Id, Known } from "./types";
 
 const accentOf = (id: Id) => { const c = confedOf(graph, id); return c ? ACCENT[c] : CHALK; };
 const day = (iso: string) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 
 function Breadcrumb({ selected }: { selected: Id | null }) {
   const path = trail(graph, selected);
+  const ref = useRef<HTMLOListElement>(null);
+  useEffect(() => { ref.current?.scrollTo(ref.current.scrollWidth, 0); }, [selected]); // on a narrow screen, keep "here" in view
   return (
     <nav className="trail" aria-label="Where you are">
-      <ol>
+      <ol ref={ref}>
         <li>{selected ? <button onClick={() => select(null)}>World</button> : <span aria-current="page">World</span>}</li>
         {path.map((n) => (
           <li key={n.id}>{n.id === selected ? <span aria-current="page">{n.name}</span> : <button onClick={() => select(n.id)}>{n.name}</button>}</li>
@@ -28,10 +31,11 @@ const shortName = (n: PlacedNode) => {
   return p && n.name.startsWith(p + " ") ? n.name.slice(p.length + 1) : n.name;
 };
 
-function Labels({ selected }: { selected: Id | null }) {
+function Labels() {
+  const { visible } = useView();
   return (
     <div className="labels">
-      {[...visibleSet(graph, selected)].map(([id, role]) => (
+      {[...visible].map(([id, role]) => (
         <button key={id} id={`label-${id}`} className={`label ${role}`} style={{ color: graph.byId.get(id)!.kind === "club" ? CHALK : accentOf(id) }} onClick={() => select(id)}
           onPointerEnter={() => useAtlas.setState({ hovered: id })} onPointerLeave={() => useAtlas.setState({ hovered: null })}>
           {shortName(graph.byId.get(id)!)}
@@ -50,6 +54,7 @@ function rowsFor(n: PlacedNode): Row[] {
       ...(n.state === "announced" ? [] : [[n.form === "league" ? "Champion" : "Current holder", n.holder, (h) => `${h.name} (${h.edition})`] as Row]),
       ["How it works", n.format],
       ...(n.movement !== undefined ? [["Going up and down", n.movement, (m) => `${m.up} ${m.down}`] as Row] : []),
+      ...(n.continentalSlots !== undefined ? [["Places in continental competitions", n.continentalSlots, (v: { comp: Id; places: number }[]) => v.map((s) => `${shortName(graph.byId.get(s.comp)!)} ${s.places}`).join(", ")] as Row] : []),
       ...(n.reward !== undefined ? [["The winner earns", n.reward] as Row] : []),
       [n.tier ? "How to get in" : "How teams qualify", n.howToQualify], ["How often", n.frequency],
       [n.entrants === "clubs" ? "Clubs" : "Teams", n.fieldSize], [n.state === "announced" ? "Announced" : "Started", n.founded],
@@ -58,13 +63,13 @@ function rowsFor(n: PlacedNode): Row[] {
     case "club": return [
       ["League titles", n.titles, (t) => (t ? String(t) : "None yet")],
       ["Stadium", n.stadium, (s) => (s.capacity ? `${s.name}, holds ${s.capacity.toLocaleString("en-GB")}` : s.name)],
-      ["City", n.city], ["Founded", n.founded], ["Main rival", n.rival, (r) => r.name], ["Full name", n.fullName],
+      ["City", n.city], ["Founded", n.founded], ...(n.rival?.value.node ? [] : [["Main rival", n.rival, (r) => r.name] as Row]), ["Full name", n.fullName],
       ["Colours", n.colours, () => ""],
     ];
   }
 }
 
-const Checked = ({ f, of, lead = "Checked" }: { f: Fact<unknown>; of: string; lead?: string }) => (
+export const Checked = ({ f, of, lead = "Checked" }: { f: Pick<Fact<unknown>, "asOf" | "source">; of: string; lead?: string }) => (
   <p className="source">
     {lead} {day(f.asOf)}, <a href={f.source} target="_blank" rel="noreferrer">{new URL(f.source).hostname.replace(/^(en|www|inside)\./, "")}<span className="sr">, source for {of}</span></a>
   </p>
@@ -114,6 +119,50 @@ function Links({ title, nodes }: { title: string; nodes: PlacedNode[] }) {
   );
 }
 
+/** One line for several sources: "Checked 23 Dec 2026, wikipedia.org, 2, 3". */
+export const Sources = ({ list }: { list: Pick<Fact<unknown>, "asOf" | "source">[] }) => list.length ? (
+  <p className="source">
+    Checked {day(list[0].asOf)}, sources: {list.slice(0, 6).map((e, i) => <span key={e.source}>{i > 0 && ", "}<a href={e.source} target="_blank" rel="noreferrer">{decodeURIComponent(e.source.split("/").pop()!).replace(/_/g, " ")}</a></span>)}
+  </p>
+) : null;
+
+/** The arcs in words, so nothing is shown only in 3D. */
+function Connections({ node }: { node: PlacedNode }) {
+  const arcs = arcsOf(graph, node.id);
+  const group = (title: string, list: Edge[]) => {
+    if (!list.length) return null;
+    const rows = list.map((e) => ({ id: e.from === node.id ? e.to : e.from, label: e.label, type: e.type }));
+    const sources = [...new Map(list.map((e) => [e.source, e])).values()];
+    return (
+      <section key={title}>
+        <h3>{title}</h3>
+        <ul className="arcs">
+          {rows.map((r) => (
+            <li key={r.id}>
+              <button onClick={() => select(r.id)} style={{ "--accent": ARC[r.type] } as React.CSSProperties}>
+                <strong>{graph.byId.get(r.id)!.name}</strong>{r.label !== "Rivals" && <span>{r.label}</span>}
+              </button>
+            </li>
+          ))}
+        </ul>
+        <Sources list={sources} />
+      </section>
+    );
+  };
+  const of = (...t: Edge["type"][]) => arcs.filter((e) => t.includes(e.type));
+  const out = (l: Edge[]) => l.filter((e) => e.from === node.id), into = (l: Edge[]) => l.filter((e) => e.to === node.id);
+  if (node.kind === "club") return <>{group("Plays in this season", of("plays-in", "qualifies-for"))}{group("Rivals", of("rival-of"))}</>;
+  const entries = into(of("qualifies-for", "plays-in")), season = entries.find((e) => e.season)?.season;
+  return (
+    <>
+      {group("National team", of("represents"))}
+      {group("Leads to", out(of("qualifies-for", "feeds", "promotes-to", "relegates-to")))}
+      {group("Fed by", into(of("feeds", "promotes-to", "relegates-to")))}
+      {group(season ? `Clubs in the ${season} edition, from the leagues in this atlas` : "Clubs from the top league", entries)}
+    </>
+  );
+}
+
 function Card({ node }: { node: PlacedNode }) {
   const ref = useRef<HTMLElement>(null);
   useEffect(() => { ref.current?.scrollTo(0, 0); }, [node.id]);
@@ -133,7 +182,7 @@ function Card({ node }: { node: PlacedNode }) {
         {node.name}
       </h2>
       <p className="summary">{node.summary}</p>
-      <Facts node={node} />
+      {node.kind === "club" ? <><Connections node={node} /><h3>The club</h3><Facts node={node} /></> : <><Facts node={node} /><Connections node={node} /></>}
       <Links title="Confederations" nodes={kids.filter((k) => k.kind === "confederation")} />
       <Links title="For national teams" nodes={comps.filter((c) => c.kind === "competition" && c.entrants === "national-teams")} />
       <Links title={node.kind === "association" ? "Leagues and cups" : "For clubs"} nodes={comps.filter((c) => c.kind === "competition" && c.entrants === "clubs")} />
@@ -141,15 +190,15 @@ function Card({ node }: { node: PlacedNode }) {
       <Links title={countries.some(deep) ? "Other members" : "Members"} nodes={countries.filter((c) => !deep(c))} />
       <Links title="Clubs" nodes={kids.filter((k) => k.kind === "club").toSorted((a, b) => a.name.localeCompare(b.name))} />
       {node.kind === "competition" && <Links title={node.form === "league" ? "Champion" : "Holder"} nodes={linked(node.holder?.value.node)} />}
-      {node.kind === "club" && <Links title="Rival" nodes={linked(node.rival?.value.node)} />}
       {node.kind === "association" && node.depth === "listed" && <p className="note">This country is listed only. Its leagues and clubs are not in the atlas yet.</p>}
-      {parent && <Links title={node.kind === "club" ? "Plays in" : node.kind === "competition" ? "Organised by" : "Part of"} nodes={[parent]} />}
+      {parent && node.kind !== "club" && <Links title={node.kind === "competition" ? "Organised by" : "Part of"} nodes={[parent]} />}
     </aside>
   );
 }
 
 export function App() {
   const selected = useAtlas((s) => s.selected);
+  const story = useAtlas((s) => s.story);
   const node = selected ? graph.byId.get(selected) : undefined;
   useEffect(() => {
     const esc = (e: KeyboardEvent) => { if (e.key === "Escape") select(null); };
@@ -160,13 +209,17 @@ export function App() {
   return (
     <main>
       <Scene />
-      <Labels selected={selected} />
+      <Labels />
       <Breadcrumb selected={selected} />
-      {node ? <Card key={node.id} node={node} /> : (
+      {story ? <StoryPanel /> : node ? <Card key={node.id} node={node} /> : (
         <header className="intro">
           <h1>Football Atlas</h1>
           <p>See how world football fits together, from the people who run it down to the clubs on the grass.</p>
-          <button className="go" onClick={() => select("body:fifa")}>Start at the top with FIFA</button>
+          <button className="go" onClick={() => openStory(stories[0].id)}>Start here: {stories[0].title.toLowerCase()}</button>
+          <ul className="more">
+            <li><button onClick={() => select("body:fifa")}>Explore from the top with FIFA</button></li>
+            {stories.slice(1).map((s) => <li key={s.id}><button onClick={() => openStory(s.id)}>{s.title}</button></li>)}
+          </ul>
         </header>
       )}
     </main>

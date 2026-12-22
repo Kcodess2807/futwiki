@@ -59,6 +59,25 @@
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/Premier_League"
+    },
+    "continentalSlots": {
+      "value": [
+        {
+          "comp": "comp:uefa-champions-league",
+          "places": 4
+        },
+        {
+          "comp": "comp:uefa-europa-league",
+          "places": 2
+        },
+        {
+          "comp": "comp:uefa-conference-league",
+          "places": 1
+        }
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League",
+      "note": "Basic places for 2026–27, cup winners included. England also earned a bonus Champions League place."
     }
   },
   {
@@ -237,6 +256,25 @@
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/La_Liga"
+    },
+    "continentalSlots": {
+      "value": [
+        {
+          "comp": "comp:uefa-champions-league",
+          "places": 4
+        },
+        {
+          "comp": "comp:uefa-europa-league",
+          "places": 2
+        },
+        {
+          "comp": "comp:uefa-conference-league",
+          "places": 1
+        }
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League",
+      "note": "Basic places for 2026–27, cup winners included. Spain also earned a bonus Champions League place."
     }
   },
   {
@@ -402,6 +440,25 @@
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/Bundesliga"
+    },
+    "continentalSlots": {
+      "value": [
+        {
+          "comp": "comp:uefa-champions-league",
+          "places": 4
+        },
+        {
+          "comp": "comp:uefa-europa-league",
+          "places": 2
+        },
+        {
+          "comp": "comp:uefa-conference-league",
+          "places": 1
+        }
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League",
+      "note": "Basic places for 2026–27, cup winners included."
     }
   },
   {
@@ -574,6 +631,25 @@
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/Serie_A"
+    },
+    "continentalSlots": {
+      "value": [
+        {
+          "comp": "comp:uefa-champions-league",
+          "places": 4
+        },
+        {
+          "comp": "comp:uefa-europa-league",
+          "places": 2
+        },
+        {
+          "comp": "comp:uefa-conference-league",
+          "places": 1
+        }
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League",
+      "note": "Basic places for 2026–27, cup winners included."
     }
   },
   {
@@ -743,6 +819,25 @@
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/Ligue_1"
+    },
+    "continentalSlots": {
+      "value": [
+        {
+          "comp": "comp:uefa-champions-league",
+          "places": 4
+        },
+        {
+          "comp": "comp:uefa-europa-league",
+          "places": 2
+        },
+        {
+          "comp": "comp:uefa-conference-league",
+          "places": 1
+        }
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League",
+      "note": "Basic places for 2026–27, cup winners included."
     }
   },
   {
@@ -915,6 +1010,25 @@
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/Primeira_Liga"
+    },
+    "continentalSlots": {
+      "value": [
+        {
+          "comp": "comp:uefa-champions-league",
+          "places": 2
+        },
+        {
+          "comp": "comp:uefa-europa-league",
+          "places": 2
+        },
+        {
+          "comp": "comp:uefa-conference-league",
+          "places": 1
+        }
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League",
+      "note": "Basic places for 2026–27, cup winners included."
     }
   },
   {
@@ -1083,6 +1197,25 @@
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/Eredivisie"
+    },
+    "continentalSlots": {
+      "value": [
+        {
+          "comp": "comp:uefa-champions-league",
+          "places": 3
+        },
+        {
+          "comp": "comp:uefa-europa-league",
+          "places": 2
+        },
+        {
+          "comp": "comp:uefa-conference-league",
+          "places": 1
+        }
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League",
+      "note": "Basic places for 2026–27, cup winners included."
     }
   },
   {
@@ -1256,6 +1389,21 @@
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_A"
+    },
+    "continentalSlots": {
+      "value": [
+        {
+          "comp": "comp:copa-libertadores",
+          "places": 7
+        },
+        {
+          "comp": "comp:copa-sudamericana",
+          "places": 6
+        }
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores",
+      "note": "For 2027, cup places included."
     }
   },
   {
@@ -1430,6 +1578,21 @@
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/2026_AFA_Liga_Profesional_de_F%C3%BAtbol"
+    },
+    "continentalSlots": {
+      "value": [
+        {
+          "comp": "comp:copa-libertadores",
+          "places": 6
+        },
+        {
+          "comp": "comp:copa-sudamericana",
+          "places": 6
+        }
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2027_Copa_Libertadores",
+      "note": "For 2027, cup places included."
     }
   },
   {
@@ -1602,6 +1765,17 @@
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/Major_League_Soccer"
+    },
+    "continentalSlots": {
+      "value": [
+        {
+          "comp": "comp:concacaf-champions-cup",
+          "places": 5
+        }
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2027_CONCACAF_Champions_Cup",
+      "note": "For 2027: the MLS Cup winner and the next four clubs."
     }
   },
   {

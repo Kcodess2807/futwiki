@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { fitCamera, makeGraph, trail, visibleSet, type Vec3 } from "../src/nav.ts";
+import { fitCamera, makeGraph, trail, viewOf, visibleSet, type Vec3 } from "../src/nav.ts";
 import { place } from "./build-graph.ts";
-import { loadNodes } from "./validate.ts";
+import { loadEdges, loadStories } from "./edges.ts";
+import { loadNodes, validateLinks } from "./validate.ts";
 
 const placed = place(loadNodes());
 const g = makeGraph(placed);
@@ -41,4 +42,23 @@ test("fitted camera keeps every point on screen, wide or narrow", () => {
       assert.ok(Math.abs(p[1] - cam.position[1]) <= tanV * depth + 1e-6);
     }
   }
+});
+
+const linked = makeGraph(placed, loadEdges(loadNodes()));
+test("a club shows its league, its cup and Europe at once", () => {
+  const v = viewOf(linked, "club:arsenal");
+  for (const id of ["league:eng-1", "comp:fa-cup", "comp:uefa-champions-league", "club:tottenham"]) assert.ok(v.visible.has(id), id);
+  assert.ok(v.frame.includes("comp:uefa-champions-league"));
+});
+test("the World Cup is not buried under 211 arcs", () => assert.ok(viewOf(linked, "comp:fifa-world-cup").arcs.length < 20));
+test("every story step shows its cast and nothing but its cast's arcs", () => {
+  for (const s of loadStories()) for (const step of s.steps) {
+    const v = viewOf(linked, step.focus, step);
+    for (const id of step.highlight) assert.ok(v.visible.has(id), id);
+    if (step.highlight.length && s.id !== "club-versus-country") assert.ok(v.arcs.length || step.highlight.some((h) => linked.byId.get(h)!.parent === step.focus || linked.byId.get(step.focus)!.parent === h), `${s.id}: ${step.text.slice(0, 40)}`);
+  }
+});
+test("broken links and stale years are caught", () => {
+  const bad = { type: "feeds", from: "comp:x", to: "comp:fa-cup", label: "x", asOf: "2026-12-23", source: "https://a.b" } as const;
+  assert.equal(validateLinks(loadNodes(), [bad], [{ id: "s", title: "", blurb: "", steps: [{ text: "In 2020", focus: "club:nope", highlight: [] }] }]).length, 3);
 });

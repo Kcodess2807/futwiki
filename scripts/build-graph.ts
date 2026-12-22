@@ -3,9 +3,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import type { AtlasNode, Confed } from "../src/types.ts";
 import type { PlacedNode, Vec3 } from "../src/nav.ts";
+import { loadEdges } from "./edges.ts";
 import { loadNodes } from "./validate.ts";
 
-const Y = { global: 80, globalComp: 68, confed: 45, continentalComp: 36, assoc: 23, tier1: 16, tier2: 14, club: 1.5 };
+const Y = { global: 80, globalComp: 68, confed: 45, continentalComp: 36, assoc: 23, tier1: 16, cup: 19.5, tier2: 14, club: 1.5 };
 const BACK = -72; // the top of the game sits behind the confederations, so it never blocks them
 // x is east, z is south, as on a map lying on the pitch.
 const PLACE: Record<Confed, [number, number]> = {
@@ -49,7 +50,7 @@ export function place(nodes: AtlasNode[]): PlacedNode[] {
   for (const n of nodes) {
     if (n.kind !== "competition" || n.scope !== "domestic") continue;
     const [x, , z] = pos.get(n.parent!)!;
-    pos.set(n.id, n.form === "cup" ? [x + 7, Y.tier1, z] : n.tier === 1 ? [x, Y.tier1, z] : [x - 7, Y.tier2, z]);
+    pos.set(n.id, n.form === "cup" ? [x + 9, Y.cup, z] : n.tier === 1 ? [x, Y.tier1, z] : [x - 7, Y.tier2, z]);
   }
   for (const l of nodes) {
     if (l.kind !== "competition" || l.tier !== 1) continue;
@@ -70,8 +71,8 @@ export function place(nodes: AtlasNode[]): PlacedNode[] {
 }
 
 if (import.meta.main) {
-  const placed = place(loadNodes());
+  const nodes = loadNodes(), placed = place(nodes), edges = loadEdges(nodes);
   mkdirSync(new URL("../src/generated/", import.meta.url), { recursive: true });
-  writeFileSync(new URL("../src/generated/graph.json", import.meta.url), JSON.stringify(placed));
-  console.log(`placed ${placed.length} nodes`);
+  writeFileSync(new URL("../src/generated/graph.json", import.meta.url), JSON.stringify({ nodes: placed, edges }));
+  console.log(`placed ${placed.length} nodes, ${edges.length} arcs`);
 }
