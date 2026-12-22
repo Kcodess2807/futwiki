@@ -34,7 +34,8 @@
     "holder": {
       "value": {
         "name": "Spain",
-        "edition": "2026"
+        "edition": "2026",
+        "node": "assoc:esp"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
@@ -80,7 +81,8 @@
     "holder": {
       "value": {
         "name": "Spain",
-        "edition": "2023"
+        "edition": "2023",
+        "node": "assoc:esp"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup"
@@ -127,7 +129,8 @@
     "holder": {
       "value": {
         "name": "Chelsea",
-        "edition": "2025"
+        "edition": "2025",
+        "node": "club:chelsea"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup"
@@ -173,7 +176,8 @@
     "holder": {
       "value": {
         "name": "Paris Saint-Germain",
-        "edition": "2026"
+        "edition": "2026",
+        "node": "club:psg"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
@@ -269,7 +273,8 @@
     "holder": {
       "value": {
         "name": "Spain",
-        "edition": "2024"
+        "edition": "2024",
+        "node": "assoc:esp"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/UEFA_European_Championship"
@@ -315,7 +320,8 @@
     "holder": {
       "value": {
         "name": "Portugal",
-        "edition": "2024–25"
+        "edition": "2024–25",
+        "node": "assoc:por"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/UEFA_Nations_League"
@@ -366,7 +372,8 @@
     "holder": {
       "value": {
         "name": "Paris Saint-Germain",
-        "edition": "2025–26"
+        "edition": "2025–26",
+        "node": "club:psg"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/UEFA_Champions_League"
@@ -417,7 +424,8 @@
     "holder": {
       "value": {
         "name": "Aston Villa",
-        "edition": "2025–26"
+        "edition": "2025–26",
+        "node": "club:aston-villa"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/UEFA_Europa_League"
@@ -467,7 +475,8 @@
     "holder": {
       "value": {
         "name": "Crystal Palace",
-        "edition": "2025–26"
+        "edition": "2025–26",
+        "node": "club:crystal-palace"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/UEFA_Conference_League"
@@ -513,7 +522,8 @@
     "holder": {
       "value": {
         "name": "England",
-        "edition": "2025"
+        "edition": "2025",
+        "node": "assoc:eng"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Championship"
@@ -555,7 +565,8 @@
     "holder": {
       "value": {
         "name": "Spain",
-        "edition": "2025"
+        "edition": "2025",
+        "node": "assoc:esp"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/UEFA_Women's_Nations_League"
@@ -652,7 +663,8 @@
     "holder": {
       "value": {
         "name": "Argentina",
-        "edition": "2024"
+        "edition": "2024",
+        "node": "assoc:arg"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica"
@@ -701,7 +713,8 @@
     "holder": {
       "value": {
         "name": "Palmeiras",
-        "edition": "2026"
+        "edition": "2026",
+        "node": "club:palmeiras"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/Copa_Libertadores"
@@ -744,7 +757,8 @@
     "holder": {
       "value": {
         "name": "Brazil",
-        "edition": "2025"
+        "edition": "2025",
+        "node": "assoc:bra"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Femenina"
@@ -832,7 +846,8 @@
     "holder": {
       "value": {
         "name": "Mexico",
-        "edition": "2025"
+        "edition": "2025",
+        "node": "assoc:mex"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/CONCACAF_Gold_Cup"
@@ -874,7 +889,8 @@
     "holder": {
       "value": {
         "name": "Mexico",
-        "edition": "2024–25"
+        "edition": "2024–25",
+        "node": "assoc:mex"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/CONCACAF_Nations_League"
@@ -962,7 +978,8 @@
     "holder": {
       "value": {
         "name": "Canada",
-        "edition": "2026"
+        "edition": "2026",
+        "node": "assoc:can"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/CONCACAF_W_Championship"
@@ -1052,7 +1069,8 @@
     "holder": {
       "value": {
         "name": "Senegal",
-        "edition": "2025"
+        "edition": "2025",
+        "node": "assoc:sen"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
@@ -1186,7 +1204,8 @@
     "holder": {
       "value": {
         "name": "Cameroon",
-        "edition": "2026"
+        "edition": "2026",
+        "node": "assoc:cmr"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/Women's_Africa_Cup_of_Nations"
@@ -1279,7 +1298,8 @@
     "holder": {
       "value": {
         "name": "Qatar",
-        "edition": "2023"
+        "edition": "2023",
+        "node": "assoc:qat"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/AFC_Asian_Cup"
@@ -1403,7 +1423,8 @@
     "holder": {
       "value": {
         "name": "Japan",
-        "edition": "2026"
+        "edition": "2026",
+        "node": "assoc:jpn"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/AFC_Women's_Asian_Cup"
@@ -1483,7 +1504,8 @@
     "holder": {
       "value": {
         "name": "New Zealand",
-        "edition": "2024"
+        "edition": "2024",
+        "node": "assoc:nzl"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/OFC_Men's_Nations_Cup"
@@ -1564,7 +1586,8 @@
     "holder": {
       "value": {
         "name": "Solomon Islands",
-        "edition": "2025"
+        "edition": "2025",
+        "node": "assoc:sol"
       },
       "asOf": "2026-12-23",
       "source": "https://en.wikipedia.org/wiki/OFC_Women's_Nations_Cup"

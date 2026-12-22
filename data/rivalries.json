@@ -1,0 +1,682 @@
+[
+  {
+    "id": "rivalry:north-london-derby",
+    "name": "North London derby",
+    "clubs": [
+      "club:arsenal",
+      "club:tottenham"
+    ],
+    "source": "https://en.wikipedia.org/wiki/North_London_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:second-city-derby",
+    "name": "Second City derby",
+    "clubs": [
+      "club:aston-villa",
+      "Birmingham City"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_City_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:west-london-derby",
+    "name": "West London derby",
+    "clubs": [
+      "club:brentford",
+      "club:fulham"
+    ],
+    "source": "https://en.wikipedia.org/wiki/West_London_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:brighton-hove-albion-f-c-crystal-palace-f-c-rivalry",
+    "name": null,
+    "clubs": [
+      "club:brighton",
+      "club:crystal-palace"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.%E2%80%93Crystal_Palace_F.C._rivalry",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:chelsea-f-c-tottenham-hotspur-f-c-rivalry",
+    "name": null,
+    "clubs": [
+      "club:chelsea",
+      "club:tottenham"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chelsea_F.C.%E2%80%93Tottenham_Hotspur_F.C._rivalry",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:m69-derby",
+    "name": "M69 derby",
+    "clubs": [
+      "club:coventry",
+      "Leicester City"
+    ],
+    "source": "https://en.wikipedia.org/wiki/M69_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:merseyside-derby",
+    "name": "Merseyside derby",
+    "clubs": [
+      "club:everton",
+      "club:liverpool"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Merseyside_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:east-anglian-derby",
+    "name": "East Anglian derby",
+    "clubs": [
+      "club:ipswich",
+      "Norwich City"
+    ],
+    "source": "https://en.wikipedia.org/wiki/East_Anglian_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:leeds-united-f-c-manchester-united-f-c-rivalry",
+    "name": null,
+    "clubs": [
+      "club:leeds",
+      "club:manchester-united"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Leeds_United_F.C.%E2%80%93Manchester_United_F.C._rivalry",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:liverpool-f-c-manchester-united-f-c-rivalry",
+    "name": null,
+    "clubs": [
+      "club:liverpool",
+      "club:manchester-united"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Liverpool_F.C.%E2%80%93Manchester_United_F.C._rivalry",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:manchester-derby",
+    "name": "Manchester derby",
+    "clubs": [
+      "club:manchester-city",
+      "club:manchester-united"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Manchester_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:tyne-wear-derby",
+    "name": "Tyne–Wear derby",
+    "clubs": [
+      "club:newcastle",
+      "club:sunderland"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tyne%E2%80%93Wear_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:basque-derby",
+    "name": "Basque derby",
+    "clubs": [
+      "club:athletic-bilbao",
+      "club:real-sociedad"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Basque_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:madrid-derby",
+    "name": "Madrid derby",
+    "clubs": [
+      "club:atletico-madrid",
+      "club:real-madrid"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Madrid_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:seville-derby",
+    "name": "Seville derby",
+    "clubs": [
+      "club:real-betis",
+      "club:sevilla"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Seville_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:galician-derby",
+    "name": "Galician derby",
+    "clubs": [
+      "club:celta-vigo",
+      "club:deportivo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Galician_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derbi-barceloni",
+    "name": "Derbi Barceloní",
+    "clubs": [
+      "club:espanyol",
+      "club:barcelona"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derbi_Barcelon%C3%AD",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:valencia-derby",
+    "name": "Valencia derby",
+    "clubs": [
+      "club:levante",
+      "club:valencia"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Valencia_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derbi-de-la-comunitat",
+    "name": "Derbi de la Comunitat",
+    "clubs": [
+      "club:villarreal",
+      "club:valencia"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derbi_de_la_Comunitat",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:berlin-derby",
+    "name": "Berlin derby",
+    "clubs": [
+      "club:union-berlin",
+      "Hertha BSC"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Berlin_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:revierderby",
+    "name": "Revierderby",
+    "clubs": [
+      "club:dortmund",
+      "club:schalke"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Revierderby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:der-klassiker",
+    "name": "Der Klassiker",
+    "clubs": [
+      "club:bayern-munich",
+      "club:dortmund"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Der_Klassiker",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-della-madonnina",
+    "name": "Derby della Madonnina",
+    "clubs": [
+      "club:ac-milan",
+      "club:inter-milan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_della_Madonnina",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:acf-fiorentina-juventus-fc-rivalry",
+    "name": null,
+    "clubs": [
+      "club:fiorentina",
+      "club:juventus"
+    ],
+    "source": "https://en.wikipedia.org/wiki/ACF_Fiorentina%E2%80%93Juventus_FC_rivalry",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-della-capitale",
+    "name": "Derby della Capitale",
+    "clubs": [
+      "club:roma",
+      "club:lazio"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_della_Capitale",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-della-lanterna",
+    "name": "Derby della Lanterna",
+    "clubs": [
+      "club:genoa",
+      "Sampdoria"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_della_Lanterna",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-d-italia",
+    "name": "Derby d'Italia",
+    "clubs": [
+      "club:juventus",
+      "club:inter-milan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_d'Italia",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-del-sole",
+    "name": "Derby del Sole",
+    "clubs": [
+      "club:napoli",
+      "club:roma"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_del_Sole",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-della-mole",
+    "name": "Derby della Mole",
+    "clubs": [
+      "club:torino",
+      "club:juventus"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_della_Mole",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-de-la-cote-d-azur",
+    "name": "Derby de la Côte d'Azur",
+    "clubs": [
+      "club:monaco",
+      "club:nice"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_de_la_C%C3%B4te_d'Azur",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-du-nord",
+    "name": "Derby du Nord",
+    "clubs": [
+      "club:lille",
+      "club:lens"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_du_Nord",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:le-classique",
+    "name": "Le Classique",
+    "clubs": [
+      "club:marseille",
+      "club:psg"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Le_Classique",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-breton",
+    "name": "Derby Breton",
+    "clubs": [
+      "club:rennes",
+      "Nantes"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_Breton",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:o-classico",
+    "name": "O Clássico",
+    "clubs": [
+      "club:porto",
+      "club:benfica"
+    ],
+    "source": "https://en.wikipedia.org/wiki/O_Cl%C3%A1ssico",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-de-lisboa",
+    "name": "Derby de Lisboa",
+    "clubs": [
+      "club:benfica",
+      "club:sporting-cp"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_de_Lisboa",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-do-minho",
+    "name": "Derby do Minho",
+    "clubs": [
+      "club:braga",
+      "club:vitoria-guimaraes"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_do_Minho",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-da-madeira",
+    "name": "Derby da Madeira",
+    "clubs": [
+      "club:maritimo",
+      "club:nacional"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_da_Madeira",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:de-klassieker",
+    "name": "De Klassieker",
+    "clubs": [
+      "club:ajax",
+      "club:feyenoord"
+    ],
+    "source": "https://en.wikipedia.org/wiki/De_Klassieker",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:afc-ajax-psv-eindhoven-rivalry",
+    "name": null,
+    "clubs": [
+      "club:psv",
+      "club:ajax"
+    ],
+    "source": "https://en.wikipedia.org/wiki/AFC_Ajax%E2%80%93PSV_Eindhoven_rivalry",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:rotterdam-derby",
+    "name": "Rotterdam derby",
+    "clubs": [
+      "club:sparta-rotterdam",
+      "club:feyenoord"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rotterdam_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:fla-flu",
+    "name": "Fla–Flu",
+    "clubs": [
+      "club:flamengo",
+      "club:fluminense"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fla%E2%80%93Flu",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:classico-dos-milhoes",
+    "name": "Clássico dos Milhões",
+    "clubs": [
+      "club:vasco-da-gama",
+      "club:flamengo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cl%C3%A1ssico_dos_Milh%C3%B5es",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:classico-mineiro",
+    "name": "Clássico Mineiro",
+    "clubs": [
+      "club:atletico-mineiro",
+      "club:cruzeiro"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cl%C3%A1ssico_Mineiro",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:athletiba",
+    "name": "Athletiba",
+    "clubs": [
+      "club:athletico-paranaense",
+      "club:coritiba"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Athletiba",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:grenal",
+    "name": "Grenal",
+    "clubs": [
+      "club:gremio",
+      "club:internacional"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Grenal",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:derby-paulista",
+    "name": "Derby Paulista",
+    "clubs": [
+      "club:corinthians",
+      "club:palmeiras"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Derby_Paulista",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:classico-alvinegro",
+    "name": "Clássico Alvinegro",
+    "clubs": [
+      "club:santos",
+      "club:corinthians"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cl%C3%A1ssico_Alvinegro",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:re-pa",
+    "name": "Re-Pa",
+    "clubs": [
+      "club:remo",
+      "Paysandu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Re-Pa",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:avellaneda-derby",
+    "name": "Avellaneda derby",
+    "clubs": [
+      "club:independiente",
+      "club:racing-club"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Avellaneda_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:clasico-cordobes",
+    "name": "Clásico cordobés",
+    "clubs": [
+      "club:belgrano",
+      "club:talleres"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cl%C3%A1sico_cordob%C3%A9s",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:el-trafico",
+    "name": "El Tráfico",
+    "clubs": [
+      "club:la-galaxy",
+      "club:lafc"
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Tr%C3%A1fico",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:california-clasico",
+    "name": "California Clásico",
+    "clubs": [
+      "club:la-galaxy",
+      "club:san-jose"
+    ],
+    "source": "https://en.wikipedia.org/wiki/California_Cl%C3%A1sico",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:portland-timbers-seattle-sounders-rivalry",
+    "name": null,
+    "clubs": [
+      "club:portland-timbers",
+      "club:seattle-sounders"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Portland_Timbers%E2%80%93Seattle_Sounders_rivalry",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:cascadia-cup",
+    "name": "Cascadia Cup",
+    "clubs": [
+      "club:vancouver-whitecaps",
+      "club:seattle-sounders"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cascadia_Cup",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:texas-derby",
+    "name": "Texas Derby",
+    "clubs": [
+      "club:fc-dallas",
+      "club:houston-dynamo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Texas_Derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:copa-tejas",
+    "name": "Copa Tejas",
+    "clubs": [
+      "club:austin",
+      "club:fc-dallas"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Copa_Tejas",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:hell-is-real-derby",
+    "name": "Hell Is Real derby",
+    "clubs": [
+      "club:columbus-crew",
+      "club:cincinnati"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hell_Is_Real_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:atlantic-cup-major-league-soccer",
+    "name": "Atlantic Cup",
+    "clubs": [
+      "club:dc-united",
+      "club:ny-red-bulls"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Atlantic_Cup_(Major_League_Soccer)",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:hudson-river-derby",
+    "name": "Hudson River Derby",
+    "clubs": [
+      "club:nycfc",
+      "club:ny-red-bulls"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hudson_River_Derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:rocky-mountain-cup",
+    "name": "Rocky Mountain Cup",
+    "clubs": [
+      "club:colorado-rapids",
+      "club:real-salt-lake"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rocky_Mountain_Cup",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:canadian-classique",
+    "name": "Canadian Classique",
+    "clubs": [
+      "club:montreal",
+      "club:toronto"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Canadian_Classique",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:sporting-kansas-city-st-louis-city-sc-rivalry",
+    "name": null,
+    "clubs": [
+      "club:sporting-kc",
+      "club:st-louis-city"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sporting_Kansas_City%E2%80%93St._Louis_City_SC_rivalry",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:el-clasico",
+    "name": "El Clásico",
+    "clubs": [
+      "club:barcelona",
+      "club:real-madrid"
+    ],
+    "source": "https://en.wikipedia.org/wiki/El_Cl%C3%A1sico",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:nordderby",
+    "name": "Nordderby",
+    "clubs": [
+      "club:hamburg",
+      "club:werder-bremen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nordderby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:superclasico",
+    "name": "Superclásico",
+    "clubs": [
+      "club:boca-juniors",
+      "club:river-plate"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Supercl%C3%A1sico",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:olympique-lyonnais-as-saint-etienne-rivalry",
+    "name": null,
+    "clubs": [
+      "club:lyon",
+      "Saint-Étienne"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Olympique_Lyonnais%E2%80%93AS_Saint-%C3%89tienne_rivalry",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:rosario-derby",
+    "name": "Rosario derby",
+    "clubs": [
+      "club:newells",
+      "club:rosario-central"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rosario_derby",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:la-plata-derby",
+    "name": "La Plata derby",
+    "clubs": [
+      "club:estudiantes",
+      "club:gimnasia-la-plata"
+    ],
+    "source": "https://en.wikipedia.org/wiki/La_Plata_derby",
+    "asOf": "2026-12-23"
+  }
+]

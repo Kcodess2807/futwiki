@@ -1,0 +1,1711 @@
+[
+  {
+    "id": "league:eng-1",
+    "kind": "competition",
+    "name": "Premier League",
+    "aliases": [
+      "EPL",
+      "English Premier League"
+    ],
+    "parent": "assoc:eng",
+    "summary": "The Premier League decides the champion of the country. The best clubs also earn places in continental competitions for the following season.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:eng",
+    "operator": "Premier League",
+    "country": "assoc:eng",
+    "tier": 1,
+    "founded": {
+      "value": 1992,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Premier_League"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 38 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Premier_League"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Premier_League"
+    },
+    "fieldSize": {
+      "value": 20,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Premier_League"
+    },
+    "holder": {
+      "value": {
+        "name": "Arsenal",
+        "edition": "2025–26",
+        "node": "club:arsenal"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Premier_League"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Premier_League"
+    },
+    "movement": {
+      "value": {
+        "up": "This is the top level.",
+        "down": "The bottom three go down to the Championship."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Premier_League"
+    }
+  },
+  {
+    "id": "league:eng-2",
+    "kind": "competition",
+    "name": "Championship",
+    "aliases": [
+      "EFL Championship"
+    ],
+    "parent": "assoc:eng",
+    "summary": "This is the second level, just below the Premier League. Clubs here are playing for promotion.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:eng",
+    "operator": "English Football League",
+    "country": "assoc:eng",
+    "tier": 2,
+    "founded": {
+      "value": 1892,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/EFL_Championship"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 46 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/EFL_Championship"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/EFL_Championship"
+    },
+    "fieldSize": {
+      "value": 24,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/EFL_Championship"
+    },
+    "holder": {
+      "value": {
+        "name": "Coventry City",
+        "edition": "2025–26",
+        "node": "club:coventry"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/EFL_Championship"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/EFL_Championship"
+    },
+    "movement": {
+      "value": {
+        "up": "The top two go up. Clubs in third to eighth play off for one more place.",
+        "down": "The bottom three go down to League One."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/EFL_Championship",
+      "note": "Until 2025–26 the play-offs stopped at sixth place."
+    }
+  },
+  {
+    "id": "comp:fa-cup",
+    "kind": "competition",
+    "name": "FA Cup",
+    "parent": "assoc:eng",
+    "summary": "The FA Cup is the oldest football competition in the world. Small local clubs can enter and, with luck, meet the giants.",
+    "scope": "domestic",
+    "form": "cup",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:eng",
+    "country": "assoc:eng",
+    "founded": {
+      "value": 1871,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FA_Cup"
+    },
+    "format": {
+      "value": "Knockout rounds: lose and you are out.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FA_Cup"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FA_Cup"
+    },
+    "fieldSize": {
+      "value": 747,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FA_Cup",
+      "note": "In 2026–27."
+    },
+    "holder": {
+      "value": {
+        "name": "Manchester City",
+        "edition": "2025–26",
+        "node": "club:manchester-city"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FA_Cup"
+    },
+    "howToQualify": {
+      "value": "Clubs from several levels of the country's leagues take part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FA_Cup"
+    },
+    "reward": {
+      "value": "A place in the Europa League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FA_Cup"
+    }
+  },
+  {
+    "id": "league:esp-1",
+    "kind": "competition",
+    "name": "La Liga",
+    "aliases": [
+      "Primera División",
+      "LaLiga"
+    ],
+    "parent": "assoc:esp",
+    "summary": "La Liga decides the champion of the country. The best clubs also earn places in continental competitions for the following season.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:esp",
+    "operator": "LaLiga",
+    "country": "assoc:esp",
+    "tier": 1,
+    "founded": {
+      "value": 1929,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/La_Liga"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 38 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/La_Liga"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/La_Liga"
+    },
+    "fieldSize": {
+      "value": 20,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/La_Liga"
+    },
+    "holder": {
+      "value": {
+        "name": "Barcelona",
+        "edition": "2025–26",
+        "node": "club:barcelona"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/La_Liga"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/La_Liga"
+    },
+    "movement": {
+      "value": {
+        "up": "This is the top level.",
+        "down": "The bottom three go down to the Segunda División."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/La_Liga"
+    }
+  },
+  {
+    "id": "league:esp-2",
+    "kind": "competition",
+    "name": "Segunda División",
+    "parent": "assoc:esp",
+    "summary": "This is the second level, just below the La Liga. Clubs here are playing for promotion.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:esp",
+    "operator": "LaLiga",
+    "country": "assoc:esp",
+    "tier": 2,
+    "founded": {
+      "value": 1929,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Segunda_Divisi%C3%B3n"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 42 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Segunda_Divisi%C3%B3n"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Segunda_Divisi%C3%B3n"
+    },
+    "fieldSize": {
+      "value": 22,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Segunda_Divisi%C3%B3n"
+    },
+    "holder": {
+      "value": {
+        "name": "Racing Santander",
+        "edition": "2025–26",
+        "node": "club:racing-santander"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Segunda_Divisi%C3%B3n"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Segunda_Divisi%C3%B3n"
+    },
+    "movement": {
+      "value": {
+        "up": "The top two go up. Clubs in third to sixth play off for one more place.",
+        "down": "The bottom four go down to the Primera Federación."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Segunda_Divisi%C3%B3n"
+    }
+  },
+  {
+    "id": "comp:copa-del-rey",
+    "kind": "competition",
+    "name": "Copa del Rey",
+    "parent": "assoc:esp",
+    "summary": "The Copa del Rey, or King's Cup, is Spain's main knockout cup. It runs alongside the league season.",
+    "scope": "domestic",
+    "form": "cup",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:esp",
+    "country": "assoc:esp",
+    "founded": null,
+    "format": {
+      "value": "Knockout rounds: lose and you are out.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_del_Rey"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_del_Rey"
+    },
+    "fieldSize": {
+      "value": 128,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_del_Rey"
+    },
+    "holder": {
+      "value": {
+        "name": "Real Sociedad",
+        "edition": "2025–26",
+        "node": "club:real-sociedad"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_del_Rey"
+    },
+    "howToQualify": {
+      "value": "Clubs from several levels of the country's leagues take part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_del_Rey"
+    },
+    "reward": {
+      "value": "A place in the Europa League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_del_Rey"
+    }
+  },
+  {
+    "id": "league:ger-1",
+    "kind": "competition",
+    "name": "Bundesliga",
+    "parent": "assoc:ger",
+    "summary": "The Bundesliga decides the champion of the country. The best clubs also earn places in continental competitions for the following season.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:ger",
+    "operator": "Deutsche Fußball Liga (DFL)",
+    "country": "assoc:ger",
+    "tier": 1,
+    "founded": {
+      "value": 1963,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Bundesliga"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 34 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Bundesliga"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Bundesliga"
+    },
+    "fieldSize": {
+      "value": 18,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Bundesliga"
+    },
+    "holder": {
+      "value": {
+        "name": "Bayern Munich",
+        "edition": "2025–26",
+        "node": "club:bayern-munich"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Bundesliga"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Bundesliga"
+    },
+    "movement": {
+      "value": {
+        "up": "This is the top level.",
+        "down": "The bottom two go down. The club third from bottom plays off against the third-placed club from the level below."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Bundesliga"
+    }
+  },
+  {
+    "id": "league:ger-2",
+    "kind": "competition",
+    "name": "2. Bundesliga",
+    "parent": "assoc:ger",
+    "summary": "This is the second level, just below the Bundesliga. Clubs here are playing for promotion.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:ger",
+    "operator": "Deutsche Fußball Liga (DFL)",
+    "country": "assoc:ger",
+    "tier": 2,
+    "founded": {
+      "value": 1974,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2._Bundesliga"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 34 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2._Bundesliga"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2._Bundesliga"
+    },
+    "fieldSize": {
+      "value": 18,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2._Bundesliga"
+    },
+    "holder": {
+      "value": {
+        "name": "Schalke 04",
+        "edition": "2025–26",
+        "node": "club:schalke"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2._Bundesliga"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2._Bundesliga"
+    },
+    "movement": {
+      "value": {
+        "up": "The top two go up. Third place plays off against a Bundesliga club.",
+        "down": "The bottom two go down to the 3. Liga. The club third from bottom plays off."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2._Bundesliga"
+    }
+  },
+  {
+    "id": "comp:dfb-pokal",
+    "kind": "competition",
+    "name": "DFB-Pokal",
+    "aliases": [
+      "German Cup"
+    ],
+    "parent": "assoc:ger",
+    "summary": "The DFB-Pokal is Germany's main knockout cup. Amateur clubs get the chance to host the biggest names.",
+    "scope": "domestic",
+    "form": "cup",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:ger",
+    "country": "assoc:ger",
+    "founded": {
+      "value": 1935,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/DFB-Pokal"
+    },
+    "format": {
+      "value": "Knockout rounds: lose and you are out.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/DFB-Pokal"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/DFB-Pokal"
+    },
+    "fieldSize": {
+      "value": 64,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/DFB-Pokal"
+    },
+    "holder": {
+      "value": {
+        "name": "Bayern Munich",
+        "edition": "2025–26",
+        "node": "club:bayern-munich"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/DFB-Pokal"
+    },
+    "howToQualify": {
+      "value": "Clubs from several levels of the country's leagues take part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/DFB-Pokal"
+    },
+    "reward": {
+      "value": "A place in the Europa League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/DFB-Pokal"
+    }
+  },
+  {
+    "id": "league:ita-1",
+    "kind": "competition",
+    "name": "Serie A",
+    "parent": "assoc:ita",
+    "summary": "Serie A decides the champion of the country. The best clubs also earn places in continental competitions for the following season.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:ita",
+    "operator": "Lega Serie A",
+    "country": "assoc:ita",
+    "tier": 1,
+    "founded": {
+      "value": 1898,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_A"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 38 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_A"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_A"
+    },
+    "fieldSize": {
+      "value": 20,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_A"
+    },
+    "holder": {
+      "value": {
+        "name": "Inter Milan",
+        "edition": "2025–26",
+        "node": "club:inter-milan"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_A"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_A"
+    },
+    "movement": {
+      "value": {
+        "up": "This is the top level.",
+        "down": "The bottom three go down to Serie B."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_A"
+    }
+  },
+  {
+    "id": "league:ita-2",
+    "kind": "competition",
+    "name": "Serie B",
+    "parent": "assoc:ita",
+    "summary": "This is the second level, just below the Serie A. Clubs here are playing for promotion.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:ita",
+    "operator": "Lega B",
+    "country": "assoc:ita",
+    "tier": 2,
+    "founded": {
+      "value": 1929,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_B"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 38 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_B"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_B"
+    },
+    "fieldSize": {
+      "value": 20,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_B"
+    },
+    "holder": {
+      "value": {
+        "name": "Venezia",
+        "edition": "2025–26",
+        "node": "club:venezia"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_B"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_B"
+    },
+    "movement": {
+      "value": {
+        "up": "The top two go up. Clubs in third to eighth play off for one more place, unless third is far ahead of fourth.",
+        "down": "The bottom three go down to Serie C. The two clubs above them may play off to stay up."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Serie_B"
+    }
+  },
+  {
+    "id": "comp:coppa-italia",
+    "kind": "competition",
+    "name": "Coppa Italia",
+    "parent": "assoc:ita",
+    "summary": "The Coppa Italia is Italy's main knockout cup. It runs alongside the league season.",
+    "scope": "domestic",
+    "form": "cup",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:ita",
+    "country": "assoc:ita",
+    "founded": {
+      "value": 1922,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coppa_Italia"
+    },
+    "format": {
+      "value": "Knockout rounds: lose and you are out.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coppa_Italia"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coppa_Italia"
+    },
+    "fieldSize": {
+      "value": 44,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coppa_Italia"
+    },
+    "holder": {
+      "value": {
+        "name": "Inter Milan",
+        "edition": "2025–26",
+        "node": "club:inter-milan"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coppa_Italia"
+    },
+    "howToQualify": {
+      "value": "Clubs from several levels of the country's leagues take part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coppa_Italia"
+    },
+    "reward": {
+      "value": "A place in the Europa League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coppa_Italia"
+    }
+  },
+  {
+    "id": "league:fra-1",
+    "kind": "competition",
+    "name": "Ligue 1",
+    "parent": "assoc:fra",
+    "summary": "Ligue 1 decides the champion of the country. The best clubs also earn places in continental competitions for the following season.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:fra",
+    "operator": "Ligue de Football Professionnel (LFP)",
+    "country": "assoc:fra",
+    "tier": 1,
+    "founded": {
+      "value": 1932,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_1"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 34 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_1"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_1"
+    },
+    "fieldSize": {
+      "value": 18,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_1"
+    },
+    "holder": {
+      "value": {
+        "name": "Paris Saint-Germain",
+        "edition": "2025–26",
+        "node": "club:psg"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_1"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_1"
+    },
+    "movement": {
+      "value": {
+        "up": "This is the top level.",
+        "down": "The bottom two go down to Ligue 2. The club in 16th plays off against a Ligue 2 club."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_1"
+    }
+  },
+  {
+    "id": "league:fra-2",
+    "kind": "competition",
+    "name": "Ligue 2",
+    "parent": "assoc:fra",
+    "summary": "This is the second level, just below the Ligue 1. Clubs here are playing for promotion.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:fra",
+    "operator": "Ligue de Football Professionnel (LFP)",
+    "country": "assoc:fra",
+    "tier": 2,
+    "founded": {
+      "value": 1933,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_2"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 34 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_2"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_2"
+    },
+    "fieldSize": {
+      "value": 18,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_2"
+    },
+    "holder": {
+      "value": {
+        "name": "Troyes",
+        "edition": "2025–26",
+        "node": "club:troyes"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_2"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_2"
+    },
+    "movement": {
+      "value": {
+        "up": "The top two go up. Third place can still go up through play-offs.",
+        "down": "Clubs at the bottom go down to Ligue 3."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ligue_2"
+    }
+  },
+  {
+    "id": "comp:coupe-de-france",
+    "kind": "competition",
+    "name": "Coupe de France",
+    "parent": "assoc:fra",
+    "summary": "The Coupe de France is open to amateurs and professionals alike. Thousands of clubs enter, more than in almost any other cup.",
+    "scope": "domestic",
+    "form": "cup",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:fra",
+    "country": "assoc:fra",
+    "founded": {
+      "value": 1917,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coupe_de_France"
+    },
+    "format": {
+      "value": "Knockout rounds: lose and you are out.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coupe_de_France"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coupe_de_France"
+    },
+    "fieldSize": {
+      "value": 8506,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coupe_de_France"
+    },
+    "holder": {
+      "value": {
+        "name": "Lens",
+        "edition": "2025–26",
+        "node": "club:lens"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coupe_de_France"
+    },
+    "howToQualify": {
+      "value": "Clubs from several levels of the country's leagues take part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coupe_de_France"
+    },
+    "reward": {
+      "value": "A place in the Europa League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coupe_de_France"
+    }
+  },
+  {
+    "id": "league:por-1",
+    "kind": "competition",
+    "name": "Primeira Liga",
+    "aliases": [
+      "Liga Portugal"
+    ],
+    "parent": "assoc:por",
+    "summary": "The Primeira Liga decides the champion of the country. The best clubs also earn places in continental competitions for the following season.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:por",
+    "operator": "Liga Portuguesa de Futebol Profissional",
+    "country": "assoc:por",
+    "tier": 1,
+    "founded": {
+      "value": 1934,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primeira_Liga"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 34 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primeira_Liga"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primeira_Liga"
+    },
+    "fieldSize": {
+      "value": 18,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primeira_Liga"
+    },
+    "holder": {
+      "value": {
+        "name": "Porto",
+        "edition": "2025–26",
+        "node": "club:porto"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primeira_Liga"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primeira_Liga"
+    },
+    "movement": {
+      "value": {
+        "up": "This is the top level.",
+        "down": "The bottom two go down. The club in 16th plays off against third place from the level below."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primeira_Liga"
+    }
+  },
+  {
+    "id": "league:por-2",
+    "kind": "competition",
+    "name": "Liga Portugal 2",
+    "parent": "assoc:por",
+    "summary": "This is the second level, just below the Primeira Liga. Clubs here are playing for promotion.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:por",
+    "operator": "Liga Portuguesa de Futebol Profissional",
+    "country": "assoc:por",
+    "tier": 2,
+    "founded": {
+      "value": 1990,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Liga_Portugal_2"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 34 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Liga_Portugal_2"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Liga_Portugal_2"
+    },
+    "fieldSize": {
+      "value": 18,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Liga_Portugal_2"
+    },
+    "holder": {
+      "value": {
+        "name": "Marítimo",
+        "edition": "2025–26",
+        "node": "club:maritimo"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Liga_Portugal_2"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Liga_Portugal_2"
+    },
+    "movement": {
+      "value": {
+        "up": "The top two go up. Third place plays off against a Primeira Liga club.",
+        "down": "The bottom two go down to Liga 3. The club in 16th plays off."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Liga_Portugal_2"
+    }
+  },
+  {
+    "id": "comp:taca-de-portugal",
+    "kind": "competition",
+    "name": "Taça de Portugal",
+    "parent": "assoc:por",
+    "summary": "The Taça de Portugal is Portugal's main knockout cup. Surprise winners from outside the top level are possible, and do happen.",
+    "scope": "domestic",
+    "form": "cup",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:por",
+    "country": "assoc:por",
+    "founded": {
+      "value": 1938,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+    },
+    "format": {
+      "value": "Knockout rounds: lose and you are out.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+    },
+    "fieldSize": {
+      "value": 155,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+    },
+    "holder": {
+      "value": {
+        "name": "Torreense",
+        "edition": "2025–26"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+    },
+    "howToQualify": {
+      "value": "Clubs from several levels of the country's leagues take part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+    },
+    "reward": {
+      "value": "A place in the Europa League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+    }
+  },
+  {
+    "id": "league:ned-1",
+    "kind": "competition",
+    "name": "Eredivisie",
+    "parent": "assoc:ned",
+    "summary": "The Eredivisie decides the champion of the country. The best clubs also earn places in continental competitions for the following season.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:ned",
+    "operator": "Eredivisie CV",
+    "country": "assoc:ned",
+    "tier": 1,
+    "founded": {
+      "value": 1956,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eredivisie"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 34 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eredivisie"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eredivisie"
+    },
+    "fieldSize": {
+      "value": 18,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eredivisie"
+    },
+    "holder": {
+      "value": {
+        "name": "PSV Eindhoven",
+        "edition": "2025–26",
+        "node": "club:psv"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eredivisie"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eredivisie"
+    },
+    "movement": {
+      "value": {
+        "up": "This is the top level.",
+        "down": "The bottom two go down. The club third from bottom enters play-offs with clubs from the level below."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eredivisie"
+    }
+  },
+  {
+    "id": "league:ned-2",
+    "kind": "competition",
+    "name": "Eerste Divisie",
+    "parent": "assoc:ned",
+    "summary": "This is the second level, just below the Eredivisie. Clubs here are playing for promotion.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:ned",
+    "operator": null,
+    "country": "assoc:ned",
+    "tier": 2,
+    "founded": {
+      "value": 1956,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eerste_Divisie"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 38 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eerste_Divisie"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eerste_Divisie"
+    },
+    "fieldSize": {
+      "value": 20,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eerste_Divisie"
+    },
+    "holder": {
+      "value": {
+        "name": "ADO Den Haag",
+        "edition": "2025–26",
+        "node": "club:ado-den-haag"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eerste_Divisie"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eerste_Divisie"
+    },
+    "movement": {
+      "value": {
+        "up": "The top two go up. More clubs play off for one further place. Reserve teams of big clubs play here but cannot go up.",
+        "down": "Going down to the next level, the Tweede Divisie, is optional."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eerste_Divisie"
+    }
+  },
+  {
+    "id": "comp:knvb-cup",
+    "kind": "competition",
+    "name": "KNVB Cup",
+    "parent": "assoc:ned",
+    "summary": "The KNVB Cup is the main knockout cup of the Netherlands. It runs alongside the league season.",
+    "scope": "domestic",
+    "form": "cup",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:ned",
+    "country": "assoc:ned",
+    "founded": {
+      "value": 1898,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/KNVB_Cup"
+    },
+    "format": {
+      "value": "Knockout rounds: lose and you are out.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/KNVB_Cup"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/KNVB_Cup"
+    },
+    "fieldSize": {
+      "value": 110,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/KNVB_Cup"
+    },
+    "holder": {
+      "value": {
+        "name": "AZ",
+        "edition": "2025–26",
+        "node": "club:az"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/KNVB_Cup"
+    },
+    "howToQualify": {
+      "value": "Clubs from several levels of the country's leagues take part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/KNVB_Cup"
+    },
+    "reward": {
+      "value": "A place in the Europa League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/KNVB_Cup"
+    }
+  },
+  {
+    "id": "league:bra-1",
+    "kind": "competition",
+    "name": "Brasileirão Série A",
+    "aliases": [
+      "Campeonato Brasileiro Série A",
+      "Brazilian league"
+    ],
+    "parent": "assoc:bra",
+    "summary": "The Brasileirão decides the champion of the country. The best clubs also earn places in continental competitions for the following season.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:bra",
+    "operator": "Brazilian Football Confederation (CBF)",
+    "country": "assoc:bra",
+    "tier": 1,
+    "founded": {
+      "value": 1959,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_A"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 38 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_A"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_A"
+    },
+    "fieldSize": {
+      "value": 20,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_A"
+    },
+    "holder": {
+      "value": {
+        "name": "Flamengo",
+        "edition": "2026",
+        "node": "club:flamengo"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_A"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_A"
+    },
+    "movement": {
+      "value": {
+        "up": "This is the top level.",
+        "down": "The bottom four go down to Série B."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_A"
+    }
+  },
+  {
+    "id": "league:bra-2",
+    "kind": "competition",
+    "name": "Brasileirão Série B",
+    "parent": "assoc:bra",
+    "summary": "This is the second level, just below the Série A. Clubs here are playing for promotion.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:bra",
+    "operator": "Brazilian Football Confederation (CBF)",
+    "country": "assoc:bra",
+    "tier": 2,
+    "founded": {
+      "value": 1971,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_B"
+    },
+    "format": {
+      "value": "Each club plays every other club twice, once at home and once away: 38 matches. A win is worth three points and a draw one.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_B"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_B"
+    },
+    "fieldSize": {
+      "value": 20,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_B"
+    },
+    "holder": {
+      "value": {
+        "name": "Novorizontino",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_B"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_B"
+    },
+    "movement": {
+      "value": {
+        "up": "The top two go up. Clubs in third to sixth play off for two more places.",
+        "down": "The bottom four go down to Série C."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Campeonato_Brasileiro_S%C3%A9rie_B",
+      "note": "The play-offs were introduced in 2026. The relegation rule is stated on the page for Série A."
+    }
+  },
+  {
+    "id": "comp:copa-do-brasil",
+    "kind": "competition",
+    "name": "Copa do Brasil",
+    "parent": "assoc:bra",
+    "summary": "The Copa do Brasil is Brazil's national knockout cup. It brings together clubs from every state.",
+    "scope": "domestic",
+    "form": "cup",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:bra",
+    "country": "assoc:bra",
+    "founded": {
+      "value": 1989,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_do_Brasil"
+    },
+    "format": {
+      "value": "Knockout rounds: lose and you are out.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_do_Brasil"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_do_Brasil"
+    },
+    "fieldSize": {
+      "value": 126,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_do_Brasil"
+    },
+    "holder": {
+      "value": {
+        "name": "Palmeiras",
+        "edition": "2026",
+        "node": "club:palmeiras"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_do_Brasil"
+    },
+    "howToQualify": {
+      "value": "Clubs from several levels of the country's leagues take part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_do_Brasil"
+    },
+    "reward": {
+      "value": "A place in the Copa Libertadores",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_do_Brasil"
+    }
+  },
+  {
+    "id": "league:arg-1",
+    "kind": "competition",
+    "name": "Liga Profesional",
+    "aliases": [
+      "Primera División",
+      "Argentine Primera División"
+    ],
+    "parent": "assoc:arg",
+    "summary": "This is the top level in Argentina. It works differently from Europe: the season is split in two, and each half has its own champion.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:arg",
+    "operator": "Argentine Football Association (AFA)",
+    "country": "assoc:arg",
+    "tier": 1,
+    "founded": {
+      "value": 1891,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n"
+    },
+    "format": {
+      "value": "Two tournaments a year, the Apertura and the Clausura. In each, clubs play in two groups and the best go on to knockout rounds.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n"
+    },
+    "fieldSize": {
+      "value": 30,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n"
+    },
+    "holder": {
+      "value": {
+        "name": "River Plate",
+        "edition": "2026 Clausura",
+        "node": "club:river-plate"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n",
+      "note": "Three honours were given in 2026: Belgrano won the Apertura, River Plate the Clausura, and Boca Juniors the title for the best record over the year."
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n"
+    },
+    "movement": {
+      "value": {
+        "up": "This is the top level.",
+        "down": "Two clubs go down: the one with the lowest average over recent seasons, and the one that finishes last over the whole year."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/2026_AFA_Liga_Profesional_de_F%C3%BAtbol"
+    }
+  },
+  {
+    "id": "league:arg-2",
+    "kind": "competition",
+    "name": "Primera Nacional",
+    "parent": "assoc:arg",
+    "summary": "This is the second level, just below the Liga Profesional. Clubs here are playing for promotion.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:arg",
+    "operator": "Argentine Football Association (AFA)",
+    "country": "assoc:arg",
+    "tier": 2,
+    "founded": {
+      "value": 1986,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primera_Nacional"
+    },
+    "format": {
+      "value": "Two groups. The group winners play a final for the title.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primera_Nacional"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primera_Nacional"
+    },
+    "fieldSize": {
+      "value": 36,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primera_Nacional"
+    },
+    "holder": {
+      "value": {
+        "name": "Godoy Cruz",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primera_Nacional"
+    },
+    "howToQualify": {
+      "value": "Finish in the promotion places of the level below, or stay out of the relegation places.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primera_Nacional"
+    },
+    "movement": {
+      "value": {
+        "up": "The winner of the final goes up. The loser and other high-placed clubs play off for a second place.",
+        "down": "The bottom two in each group go down."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Primera_Nacional"
+    }
+  },
+  {
+    "id": "comp:copa-argentina",
+    "kind": "competition",
+    "name": "Copa Argentina",
+    "parent": "assoc:arg",
+    "summary": "The Copa Argentina is the national knockout cup. Clubs from the lower levels meet those at the top.",
+    "scope": "domestic",
+    "form": "cup",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:arg",
+    "country": "assoc:arg",
+    "founded": {
+      "value": 1969,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Argentina"
+    },
+    "format": {
+      "value": "Knockout rounds: lose and you are out.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Argentina"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Argentina"
+    },
+    "fieldSize": {
+      "value": 64,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Argentina",
+      "note": "In 2025."
+    },
+    "holder": {
+      "value": {
+        "name": "Boca Juniors",
+        "edition": "2026",
+        "node": "club:boca-juniors"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Argentina"
+    },
+    "howToQualify": {
+      "value": "Clubs from several levels of the country's leagues take part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Argentina"
+    },
+    "reward": {
+      "value": "A place in the Copa Libertadores",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Argentina"
+    }
+  },
+  {
+    "id": "league:usa-1",
+    "kind": "competition",
+    "name": "Major League Soccer",
+    "aliases": [
+      "MLS"
+    ],
+    "parent": "assoc:usa",
+    "summary": "MLS is the top league in the United States, with some clubs from Canada. Nobody goes down: clubs are permanent members, as in other American sports.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:usa",
+    "operator": "Major League Soccer",
+    "country": "assoc:usa",
+    "tier": 1,
+    "founded": {
+      "value": 1993,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Major_League_Soccer"
+    },
+    "format": {
+      "value": "Clubs play a regular season in two conferences. Eighteen then enter knockout play-offs, and the winner of the final, the MLS Cup, is champion.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Major_League_Soccer"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Major_League_Soccer"
+    },
+    "fieldSize": {
+      "value": 30,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Major_League_Soccer"
+    },
+    "holder": {
+      "value": {
+        "name": "Vancouver Whitecaps",
+        "edition": "2026",
+        "node": "club:vancouver-whitecaps"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Major_League_Soccer"
+    },
+    "howToQualify": {
+      "value": "By being accepted as a member club.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Major_League_Soccer"
+    },
+    "movement": {
+      "value": {
+        "up": "Clubs do not come up from below. New ones join by being accepted as members.",
+        "down": "Nobody is relegated."
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Major_League_Soccer"
+    }
+  },
+  {
+    "id": "league:usa-2",
+    "kind": "competition",
+    "name": "USL Championship",
+    "parent": "assoc:usa",
+    "summary": "This is the second level in the United States. Its clubs cannot win promotion to MLS.",
+    "scope": "domestic",
+    "form": "league",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:usa",
+    "operator": "United Soccer League",
+    "country": "assoc:usa",
+    "tier": 2,
+    "founded": {
+      "value": 2011,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/USL_Championship"
+    },
+    "format": {
+      "value": "A regular season in two conferences, then knockout play-offs for the top eight in each.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/USL_Championship"
+    },
+    "frequency": {
+      "value": "Every season",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/USL_Championship"
+    },
+    "fieldSize": {
+      "value": 22,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/USL_Championship"
+    },
+    "holder": {
+      "value": {
+        "name": "Sacramento Republic",
+        "edition": "2026"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/USL_Championship"
+    },
+    "howToQualify": {
+      "value": "By being accepted as a member club.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/USL_Championship"
+    },
+    "movement": null
+  },
+  {
+    "id": "comp:us-open-cup",
+    "kind": "competition",
+    "name": "U.S. Open Cup",
+    "parent": "assoc:usa",
+    "summary": "The U.S. Open Cup is the oldest national cup in the United States. Professional and amateur clubs both take part.",
+    "scope": "domestic",
+    "form": "cup",
+    "entrants": "clubs",
+    "gender": "men",
+    "state": "running",
+    "organiser": "assoc:usa",
+    "country": "assoc:usa",
+    "founded": {
+      "value": 1914,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/U.S._Open_Cup"
+    },
+    "format": {
+      "value": "Knockout rounds: lose and you are out.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/U.S._Open_Cup"
+    },
+    "frequency": {
+      "value": "Every year",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/U.S._Open_Cup"
+    },
+    "fieldSize": {
+      "value": 80,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/U.S._Open_Cup",
+      "note": "In 2026."
+    },
+    "holder": {
+      "value": {
+        "name": "St. Louis City SC",
+        "edition": "2026",
+        "node": "club:st-louis-city"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/U.S._Open_Cup"
+    },
+    "howToQualify": {
+      "value": "Clubs from several levels of the country's leagues take part.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/U.S._Open_Cup"
+    },
+    "reward": {
+      "value": "A place in the CONCACAF Champions Cup",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/U.S._Open_Cup"
+    }
+  }
+]

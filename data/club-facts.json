@@ -1,0 +1,4997 @@
+{
+  "club:arsenal": {
+    "titles": {
+      "value": 14,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Tottenham Hotspur",
+        "node": "club:tottenham"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/North_London_derby"
+    }
+  },
+  "club:aston-villa": {
+    "city": {
+      "value": "Birmingham",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Aston_Villa_F.C."
+    },
+    "titles": {
+      "value": 7,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Birmingham City"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Second_City_derby"
+    }
+  },
+  "club:bournemouth": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#000000",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q19568",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:brentford": {
+    "stadium": {
+      "value": {
+        "name": "Brentford Community Stadium",
+        "capacity": 17250
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Brentford_F.C."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Fulham",
+        "node": "club:fulham"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/West_London_derby"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q19571",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:brighton": {
+    "stadium": {
+      "value": {
+        "name": "Falmer Stadium",
+        "capacity": 32176
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Crystal Palace",
+        "node": "club:crystal-palace"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.%E2%80%93Crystal_Palace_F.C._rivalry"
+    }
+  },
+  "club:chelsea": {
+    "stadium": {
+      "value": {
+        "name": "Stamford Bridge",
+        "capacity": 40044
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Chelsea_F.C."
+    },
+    "titles": {
+      "value": 6,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Tottenham Hotspur",
+        "node": "club:tottenham"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Chelsea_F.C.%E2%80%93Tottenham_Hotspur_F.C._rivalry"
+    }
+  },
+  "club:coventry": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Leicester City"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/M69_derby"
+    },
+    "colours": {
+      "value": [
+        "#77B5FE",
+        "#B2FFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q19580",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:crystal-palace": {
+    "stadium": {
+      "value": {
+        "name": "Selhurst Park",
+        "capacity": 25194
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Brighton & Hove Albion",
+        "node": "club:brighton"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.%E2%80%93Crystal_Palace_F.C._rivalry"
+    }
+  },
+  "club:everton": {
+    "titles": {
+      "value": 9,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Liverpool",
+        "node": "club:liverpool"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Merseyside_derby"
+    }
+  },
+  "club:fulham": {
+    "stadium": {
+      "value": {
+        "name": "Craven Cottage",
+        "capacity": 28107
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Fulham_F.C."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Chelsea",
+        "node": "club:chelsea"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Fulham_F.C."
+    }
+  },
+  "club:hull": {
+    "city": {
+      "value": "Hull",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#000000",
+        "#FFBF00"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q19477",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:ipswich": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Norwich City"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/East_Anglian_derby"
+    }
+  },
+  "club:leeds": {
+    "titles": {
+      "value": 3,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Manchester United",
+        "node": "club:manchester-united"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Leeds_United_F.C.%E2%80%93Manchester_United_F.C._rivalry"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#0000FF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q1128631",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:liverpool": {
+    "titles": {
+      "value": 20,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Manchester United",
+        "node": "club:manchester-united"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Liverpool_F.C.%E2%80%93Manchester_United_F.C._rivalry"
+    }
+  },
+  "club:manchester-city": {
+    "founded": {
+      "value": 1880,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
+      "note": "Founded as St. Mark's. It became Manchester City in 1894."
+    },
+    "titles": {
+      "value": 10,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Manchester United",
+        "node": "club:manchester-united"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Manchester_derby"
+    },
+    "colours": {
+      "value": [
+        "#77B5FE",
+        "#007FFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q50602",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:manchester-united": {
+    "titles": {
+      "value": 20,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Liverpool",
+        "node": "club:liverpool"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Liverpool_F.C.%E2%80%93Manchester_United_F.C._rivalry"
+    }
+  },
+  "club:newcastle": {
+    "founded": {
+      "value": 1892,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Newcastle_United_F.C.",
+      "note": "Its roots go back to a club called Stanley, formed in 1881."
+    },
+    "titles": {
+      "value": 4,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Sunderland",
+        "node": "club:sunderland"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Tyne%E2%80%93Wear_derby"
+    }
+  },
+  "club:nottingham-forest": {
+    "city": {
+      "value": "Nottingham",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Derby County"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+    }
+  },
+  "club:sunderland": {
+    "titles": {
+      "value": 6,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Newcastle United",
+        "node": "club:newcastle"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Tyne%E2%80%93Wear_derby"
+    }
+  },
+  "club:tottenham": {
+    "city": {
+      "value": "London",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
+    },
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+      "note": "Counts every English top-division title, before and since the Premier League began."
+    },
+    "rival": {
+      "value": {
+        "name": "Arsenal",
+        "node": "club:arsenal"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/North_London_derby"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#0000FF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q18741",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:athletic-bilbao": {
+    "city": {
+      "value": "Bilbao",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+    },
+    "titles": {
+      "value": 8,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": {
+      "value": {
+        "name": "Real Sociedad",
+        "node": "club:real-sociedad"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Basque_derby"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q8687",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:atletico-madrid": {
+    "titles": {
+      "value": 11,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": {
+      "value": {
+        "name": "Real Madrid",
+        "node": "club:real-madrid"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Madrid_derby"
+    }
+  },
+  "club:osasuna": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "colours": {
+      "value": [
+        "#C8102E",
+        "#10264D"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CA_Osasuna",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:alaves": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "colours": {
+      "value": [
+        "#0A4DA2",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Deportivo_Alav%C3%A9s",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:barcelona": {
+    "stadium": {
+      "value": {
+        "name": "Camp Nou",
+        "capacity": 62652
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Barcelona",
+      "note": "The ground is being rebuilt. The page expects 105,000 when it is finished."
+    },
+    "titles": {
+      "value": 29,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": {
+      "value": {
+        "name": "Real Madrid",
+        "node": "club:real-madrid"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/El_Cl%C3%A1sico"
+    }
+  },
+  "club:real-betis": {
+    "stadium": {
+      "value": {
+        "name": "Estadio La Cartuja",
+        "capacity": 70000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Real_Betis"
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "colours": {
+      "value": [
+        "#0B9A4A",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Real_Betis",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Sevilla",
+        "node": "club:sevilla"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Seville_derby"
+    }
+  },
+  "club:celta-vigo": {
+    "stadium": {
+      "value": {
+        "name": "Abanca Balaídos Stadium",
+        "capacity": 24870
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/RC_Celta_de_Vigo"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "colours": {
+      "value": [
+        "#8AC3EE",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/RC_Celta_de_Vigo",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Deportivo La Coruña",
+        "node": "club:deportivo"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Galician_derby"
+    }
+  },
+  "club:deportivo": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "colours": {
+      "value": [
+        "#0052A5",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Deportivo_de_A_Coru%C3%B1a",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Celta Vigo",
+        "node": "club:celta-vigo"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Galician_derby"
+    }
+  },
+  "club:elche": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Manuel Martínez Valero",
+        "capacity": 33732
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Elche_CF"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": null
+  },
+  "club:espanyol": {
+    "city": {
+      "value": "Barcelona",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/RCD_Espanyol"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": {
+      "value": {
+        "name": "Barcelona",
+        "node": "club:barcelona"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derbi_Barcelon%C3%AD"
+    }
+  },
+  "club:getafe": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": {
+      "value": {
+        "name": "Leganés"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Getafe_CF"
+    }
+  },
+  "club:levante": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "colours": {
+      "value": [
+        "#0A3A7E",
+        "#9B1B30"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Levante_UD",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Valencia",
+        "node": "club:valencia"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Valencia_derby"
+    }
+  },
+  "club:malaga": {
+    "founded": {
+      "value": 1948,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/M%C3%A1laga_CF"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": null
+  },
+  "club:racing-santander": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#00FF00"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q12236",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:rayo-vallecano": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#E30613"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Rayo_Vallecano",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:real-madrid": {
+    "titles": {
+      "value": 36,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": {
+      "value": {
+        "name": "Barcelona",
+        "node": "club:barcelona"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/El_Cl%C3%A1sico"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#800080"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q8682",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:real-sociedad": {
+    "stadium": {
+      "value": {
+        "name": "Reale Arena",
+        "capacity": 40000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Real_Sociedad"
+    },
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": {
+      "value": {
+        "name": "Athletic Club",
+        "node": "club:athletic-bilbao"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Basque_derby"
+    }
+  },
+  "club:sevilla": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": {
+      "value": {
+        "name": "Real Betis",
+        "node": "club:real-betis"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Seville_derby"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q10329",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:valencia": {
+    "titles": {
+      "value": 6,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": {
+      "value": {
+        "name": "Levante",
+        "node": "club:levante"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Valencia_derby"
+    }
+  },
+  "club:villarreal": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Spanish_football_champions",
+      "note": "Counts La Liga titles since the league began."
+    },
+    "rival": {
+      "value": {
+        "name": "Valencia",
+        "node": "club:valencia"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derbi_de_la_Comunitat"
+    }
+  },
+  "club:koln": {
+    "stadium": {
+      "value": {
+        "name": "RheinEnergie Stadion",
+        "capacity": 50000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln"
+    },
+    "titles": {
+      "value": 3,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "rival": {
+      "value": {
+        "name": "Borussia Mönchengladbach",
+        "node": "club:monchengladbach"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q104770",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:union-berlin": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "rival": {
+      "value": {
+        "name": "Hertha BSC"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Berlin_derby"
+    }
+  },
+  "club:mainz": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "rival": {
+      "value": {
+        "name": "Eintracht Frankfurt",
+        "node": "club:frankfurt"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/1._FSV_Mainz_05"
+    }
+  },
+  "club:leverkusen": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "colours": {
+      "value": [
+        "#E32221",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "1. FC Köln",
+        "node": "club:koln"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln"
+    }
+  },
+  "club:dortmund": {
+    "stadium": {
+      "value": {
+        "name": "Westfalenstadion",
+        "capacity": 81365
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Borussia_Dortmund"
+    },
+    "titles": {
+      "value": 8,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "rival": {
+      "value": {
+        "name": "Schalke 04",
+        "node": "club:schalke"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Revierderby"
+    }
+  },
+  "club:monchengladbach": {
+    "stadium": {
+      "value": {
+        "name": "Borussia-Park",
+        "capacity": 54057
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach"
+    },
+    "titles": {
+      "value": 5,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "1. FC Köln",
+        "node": "club:koln"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach"
+    }
+  },
+  "club:frankfurt": {
+    "stadium": {
+      "value": {
+        "name": "Deutsche Bank Park",
+        "capacity": 60100
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eintracht_Frankfurt"
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "rival": {
+      "value": {
+        "name": "Kickers Offenbach"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Eintracht_Frankfurt"
+    },
+    "colours": {
+      "value": [
+        "#000000",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q38245",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:augsburg": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#BA3733"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Augsburg",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:bayern-munich": {
+    "titles": {
+      "value": 35,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "colours": {
+      "value": [
+        "#DC052D",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Borussia Dortmund",
+        "node": "club:dortmund"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Der_Klassiker"
+    }
+  },
+  "club:schalke": {
+    "titles": {
+      "value": 7,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "rival": {
+      "value": {
+        "name": "Borussia Dortmund",
+        "node": "club:dortmund"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Revierderby"
+    }
+  },
+  "club:hamburg": {
+    "titles": {
+      "value": 6,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "rival": {
+      "value": {
+        "name": "Werder Bremen",
+        "node": "club:werder-bremen"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Nordderby"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#0000FF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q51974",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:leipzig": {
+    "stadium": {
+      "value": {
+        "name": "Red Bull Arena",
+        "capacity": 47800
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/RB_Leipzig"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#DD0741"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/RB_Leipzig",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:freiburg": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "colours": {
+      "value": [
+        "#E2001A"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SC_Freiburg",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Stuttgart",
+        "node": "club:stuttgart"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SC_Freiburg"
+    }
+  },
+  "club:paderborn": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#000000",
+        "#0000FF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q160532",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:elversberg": {
+    "stadium": {
+      "value": {
+        "name": "Ursapharm-Arena",
+        "capacity": 14221
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SV_Elversberg"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#FFD700"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q692691",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:werder-bremen": {
+    "titles": {
+      "value": 4,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "colours": {
+      "value": [
+        "#1D9053",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SV_Werder_Bremen",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Hamburg",
+        "node": "club:hamburg"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Nordderby"
+    }
+  },
+  "club:hoffenheim": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/TSG_1899_Hoffenheim",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:stuttgart": {
+    "titles": {
+      "value": 5,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_German_football_champions",
+      "note": "Counts German championships from before the Bundesliga as well as Bundesliga titles."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q4512",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:ac-milan": {
+    "stadium": {
+      "value": {
+        "name": "San Siro",
+        "capacity": 75817
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AC_Milan"
+    },
+    "titles": {
+      "value": 19,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": {
+      "value": {
+        "name": "Inter Milan",
+        "node": "club:inter-milan"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_della_Madonnina"
+    },
+    "colours": {
+      "value": [
+        "#000000",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q1543",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:monza": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": null
+  },
+  "club:fiorentina": {
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": {
+      "value": {
+        "name": "Juventus",
+        "node": "club:juventus"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/ACF_Fiorentina%E2%80%93Juventus_FC_rivalry"
+    }
+  },
+  "club:roma": {
+    "titles": {
+      "value": 3,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": {
+      "value": {
+        "name": "Lazio",
+        "node": "club:lazio"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_della_Capitale"
+    }
+  },
+  "club:atalanta": {
+    "stadium": {
+      "value": {
+        "name": "New Balance Arena",
+        "capacity": 23439
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Atalanta_BC"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "colours": {
+      "value": [
+        "#1E71B8",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Atalanta_BC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Brescia"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Atalanta_BC"
+    }
+  },
+  "club:bologna": {
+    "titles": {
+      "value": 7,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#FF0000",
+        "#0000FF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q1893",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:cagliari": {
+    "city": {
+      "value": "Cagliari",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Cagliari_Calcio"
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": null
+  },
+  "club:como": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "colours": {
+      "value": [
+        "#215AAE",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Como_1907",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:inter-milan": {
+    "stadium": {
+      "value": {
+        "name": "San Siro",
+        "capacity": 75817
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Inter_Milan"
+    },
+    "titles": {
+      "value": 21,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": {
+      "value": {
+        "name": "AC Milan",
+        "node": "club:ac-milan"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_della_Madonnina"
+    },
+    "colours": {
+      "value": [
+        "#000000",
+        "#0000FF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q631",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:frosinone": {
+    "founded": {
+      "value": 1906,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Frosinone_Calcio"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#FFFF00",
+        "#0000FF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q845043",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:genoa": {
+    "titles": {
+      "value": 9,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": {
+      "value": {
+        "name": "Sampdoria"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_della_Lanterna"
+    }
+  },
+  "club:juventus": {
+    "titles": {
+      "value": 36,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": {
+      "value": {
+        "name": "Inter Milan",
+        "node": "club:inter-milan"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_d'Italia"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q1422",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:parma": {
+    "stadium": {
+      "value": {
+        "name": "Stadio Ennio Tardini",
+        "capacity": 27906
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Parma_Calcio_1913"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Parma_Calcio_1913",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:lazio": {
+    "city": {
+      "value": "Rome",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SS_Lazio"
+    },
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": {
+      "value": {
+        "name": "Roma",
+        "node": "club:roma"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_della_Capitale"
+    },
+    "colours": {
+      "value": [
+        "#77B5FE",
+        "#000080"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q2609",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:napoli": {
+    "titles": {
+      "value": 4,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": {
+      "value": {
+        "name": "Roma",
+        "node": "club:roma"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_del_Sole"
+    },
+    "colours": {
+      "value": [
+        "#007FFF",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q2641",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:torino": {
+    "founded": {
+      "value": 1906,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Torino_FC",
+      "note": "Refounded in 2005 as Torino Football Club."
+    },
+    "titles": {
+      "value": 7,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "colours": {
+      "value": [
+        "#8A1E03",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Torino_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Juventus",
+        "node": "club:juventus"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_della_Mole"
+    }
+  },
+  "club:lecce": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#FFFF00",
+        "#000080"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q13391",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:sassuolo": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": null
+  },
+  "club:udinese": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "colours": {
+      "value": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Udinese_Calcio",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:venezia": {
+    "stadium": {
+      "value": {
+        "name": "Stadio Pierluigi Penzo",
+        "capacity": 12048
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Venezia_FC"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Italian_football_champions",
+      "note": "Counts every Italian championship, including those before Serie A took its present form."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#000000",
+        "#00FF00"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q501245",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:auxerre": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AJ_Auxerre",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:monaco": {
+    "city": {
+      "value": "Monaco",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AS_Monaco_FC"
+    },
+    "stadium": {
+      "value": {
+        "name": "Stade Louis II",
+        "capacity": 16360
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AS_Monaco_FC"
+    },
+    "titles": {
+      "value": 8,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "rival": {
+      "value": {
+        "name": "Nice",
+        "node": "club:nice"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_de_la_C%C3%B4te_d'Azur"
+    }
+  },
+  "club:angers": {
+    "stadium": {
+      "value": {
+        "name": "Stade Raymond Kopa",
+        "capacity": 18752
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Angers_SCO"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#000000",
+        "#FFD700"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q845137",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:troyes": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "rival": null
+  },
+  "club:lorient": {
+    "stadium": {
+      "value": {
+        "name": "Stade du Moustoir",
+        "capacity": 18110
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Lorient"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#FFA500",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q48911",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:le-havre": {
+    "stadium": {
+      "value": {
+        "name": "Stade Océane",
+        "capacity": 25178
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Le_Havre_AC"
+    },
+    "titles": {
+      "value": 3,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#77B5FE",
+        "#000080"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q328658",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:le-mans": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "colours": {
+      "value": [
+        "#D2142B",
+        "#FFD400"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Le_Mans_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:lille": {
+    "city": {
+      "value": "Lille",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Lille_OSC"
+    },
+    "titles": {
+      "value": 6,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "colours": {
+      "value": [
+        "#E01E13",
+        "#20325F"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Lille_OSC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Lens",
+        "node": "club:lens"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_du_Nord"
+    }
+  },
+  "club:nice": {
+    "titles": {
+      "value": 4,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "rival": {
+      "value": {
+        "name": "Monaco",
+        "node": "club:monaco"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_de_la_C%C3%B4te_d'Azur"
+    }
+  },
+  "club:lyon": {
+    "city": {
+      "value": "Lyon",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Olympique_Lyonnais"
+    },
+    "titles": {
+      "value": 7,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "rival": {
+      "value": {
+        "name": "Saint-Étienne"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Olympique_Lyonnais%E2%80%93AS_Saint-%C3%89tienne_rivalry"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q704",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:marseille": {
+    "titles": {
+      "value": 10,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "rival": {
+      "value": {
+        "name": "Paris Saint-Germain",
+        "node": "club:psg"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Le_Classique"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#77B5FE"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q132885",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:paris-fc": {
+    "stadium": {
+      "value": {
+        "name": "Stade Jean-Bouin",
+        "capacity": 20000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Paris_FC"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "colours": {
+      "value": [
+        "#10204F",
+        "#7FB2E5"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Paris_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:psg": {
+    "titles": {
+      "value": 14,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "rival": {
+      "value": {
+        "name": "Marseille",
+        "node": "club:marseille"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Le_Classique"
+    }
+  },
+  "club:strasbourg": {
+    "stadium": {
+      "value": {
+        "name": "Stade de la Meinau",
+        "capacity": 32300
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace"
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "colours": {
+      "value": [
+        "#009FE3",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:lens": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "colours": {
+      "value": [
+        "#FFE100",
+        "#E3001B"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/RC_Lens",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Lille",
+        "node": "club:lille"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_du_Nord"
+    }
+  },
+  "club:brest": {
+    "founded": {
+      "value": 1950,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Stade_Brestois_29",
+      "note": "An earlier club, Armoricaine de Brest, dates from 1903."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "colours": {
+      "value": [
+        "#E2001A"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Stade_Brestois_29",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:rennes": {
+    "city": {
+      "value": "Rennes",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Stade_Rennais_FC"
+    },
+    "stadium": {
+      "value": {
+        "name": "Roazhon Park",
+        "capacity": 29778
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Stade_Rennais_FC"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "colours": {
+      "value": [
+        "#E13327",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Stade_Rennais_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Nantes"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_Breton"
+    }
+  },
+  "club:toulouse": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_French_football_champions",
+      "note": "Counts amateur-era championships as well as professional ones."
+    },
+    "rival": null
+  },
+  "club:academico-viseu": {
+    "founded": {
+      "value": 1914,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Acad%C3%A9mico_de_Viseu_F.C.",
+      "note": "Refounded in 2005 after a merger."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "colours": {
+      "value": [
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Acad%C3%A9mico_de_Viseu_F.C.",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:nacional": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/C.D._Nacional",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Marítimo",
+        "node": "club:maritimo"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_da_Madeira"
+    }
+  },
+  "club:santa-clara": {
+    "founded": {
+      "value": 1921,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/C.D._Santa_Clara"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "colours": {
+      "value": [
+        "#D71920",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/C.D._Santa_Clara",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:estrela-amadora": {
+    "founded": {
+      "value": 2020,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "rival": null
+  },
+  "club:maritimo": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "colours": {
+      "value": [
+        "#D71920",
+        "#00704A"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/C.S._Mar%C3%ADtimo",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Nacional",
+        "node": "club:nacional"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_da_Madeira"
+    }
+  },
+  "club:casa-pia": {
+    "stadium": {
+      "value": {
+        "name": "Estádio Municipal de Rio Maior",
+        "capacity": 6000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Casa_Pia_A.C.",
+      "note": "The club's own ground, Estádio Pina Manique, does not meet the rules for the top league."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "colours": {
+      "value": [
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Casa_Pia_A.C.",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:alverca": {
+    "stadium": {
+      "value": {
+        "name": "Complexo Desportivo FC Alverca",
+        "capacity": 6932
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/F.C._Alverca"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "rival": null
+  },
+  "club:arouca": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "rival": null
+  },
+  "club:famalicao": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#0A4DA2"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/F.C._Famalic%C3%A3o",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:porto": {
+    "titles": {
+      "value": 31,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "rival": {
+      "value": {
+        "name": "Benfica",
+        "node": "club:benfica"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/O_Cl%C3%A1ssico"
+    }
+  },
+  "club:estoril": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#FFE000",
+        "#0000FF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q634829",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:gil-vicente": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "colours": {
+      "value": [
+        "#D60000",
+        "#0A3A7E"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Gil_Vicente_F.C.",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:moreirense": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#007A3D"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Moreirense_F.C.",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:rio-ave": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#007711"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Rio_Ave_F.C.",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:benfica": {
+    "titles": {
+      "value": 38,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "rival": {
+      "value": {
+        "name": "Sporting CP",
+        "node": "club:sporting-cp"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_de_Lisboa"
+    }
+  },
+  "club:braga": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "rival": {
+      "value": {
+        "name": "Vitória de Guimarães",
+        "node": "club:vitoria-guimaraes"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_do_Minho"
+    }
+  },
+  "club:sporting-cp": {
+    "titles": {
+      "value": 21,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "rival": {
+      "value": {
+        "name": "Benfica",
+        "node": "club:benfica"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_de_Lisboa"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#00FF00"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q75729",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:vitoria-guimaraes": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Portuguese_football_champions",
+      "note": "Counts Primeira Liga titles. The earlier knockout Campeonato de Portugal is not included."
+    },
+    "rival": {
+      "value": {
+        "name": "Braga",
+        "node": "club:braga"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_do_Minho"
+    }
+  },
+  "club:ado-den-haag": {
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#FFDD00",
+        "#00843D"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/ADO_Den_Haag",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:ajax": {
+    "titles": {
+      "value": 36,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#D2122E",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Ajax",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Feyenoord",
+        "node": "club:feyenoord"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/De_Klassieker"
+    }
+  },
+  "club:az": {
+    "stadium": {
+      "value": {
+        "name": "AFAS Stadion",
+        "capacity": 19500
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AZ_Alkmaar"
+    },
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#DB0021",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AZ_Alkmaar",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:groningen": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#00843D",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Groningen",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Heerenveen",
+        "node": "club:heerenveen"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Groningen"
+    }
+  },
+  "club:twente": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#E30613"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Twente",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Heracles"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Twente"
+    }
+  },
+  "club:utrecht": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#ED1A2F"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Utrecht",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Ajax",
+        "node": "club:ajax"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Ajax"
+    }
+  },
+  "club:feyenoord": {
+    "stadium": {
+      "value": {
+        "name": "De Kuip",
+        "capacity": 47500
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Feyenoord"
+    },
+    "titles": {
+      "value": 16,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "rival": {
+      "value": {
+        "name": "Ajax",
+        "node": "club:ajax"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/De_Klassieker"
+    }
+  },
+  "club:fortuna-sittard": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "rival": null
+  },
+  "club:go-ahead-eagles": {
+    "stadium": {
+      "value": {
+        "name": "De Adelaarshorst",
+        "capacity": 10400
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Go_Ahead_Eagles"
+    },
+    "titles": {
+      "value": 4,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#D2122E"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Go_Ahead_Eagles",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:nec": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#D2122E",
+        "#00843D"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/NEC_Nijmegen",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Vitesse"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/NEC_Nijmegen"
+    }
+  },
+  "club:pec-zwolle": {
+    "stadium": {
+      "value": {
+        "name": "MAC³PARK stadion",
+        "capacity": 14000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/PEC_Zwolle"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "rival": null
+  },
+  "club:psv": {
+    "stadium": {
+      "value": {
+        "name": "Philips Stadion",
+        "capacity": 35000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/PSV_Eindhoven"
+    },
+    "titles": {
+      "value": 27,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#ED1C24",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/PSV_Eindhoven",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Ajax",
+        "node": "club:ajax"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/AFC_Ajax%E2%80%93PSV_Eindhoven_rivalry"
+    }
+  },
+  "club:excelsior": {
+    "stadium": {
+      "value": {
+        "name": "Stadion Woudestein",
+        "capacity": 4500
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Excelsior_Rotterdam"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#D2122E",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Excelsior_Rotterdam",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:cambuur": {
+    "stadium": {
+      "value": {
+        "name": "Kooi Stadion",
+        "capacity": 15000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SC_Cambuur"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#FFE500",
+        "#0A4DA2"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SC_Cambuur",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Heerenveen",
+        "node": "club:heerenveen"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SC_Cambuur"
+    }
+  },
+  "club:heerenveen": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SC_Heerenveen",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Cambuur",
+        "node": "club:cambuur"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SC_Heerenveen"
+    }
+  },
+  "club:sparta-rotterdam": {
+    "titles": {
+      "value": 6,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#D2122E"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Sparta_Rotterdam",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Feyenoord",
+        "node": "club:feyenoord"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Rotterdam_derby"
+    }
+  },
+  "club:telstar": {
+    "stadium": {
+      "value": {
+        "name": "BUKO Stadion",
+        "capacity": 6000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SC_Telstar"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SC_Telstar",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:willem-ii": {
+    "titles": {
+      "value": 3,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "note": "Counts every national title, before and since the Eredivisie began."
+    },
+    "colours": {
+      "value": [
+        "#D2122E",
+        "#0A3A7E"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Willem_II_Tilburg",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "NAC Breda"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Willem_II_Tilburg"
+    }
+  },
+  "club:botafogo": {
+    "founded": {
+      "value": 1904,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Botafogo_FR",
+      "note": "The page gives 1894 for the rowing club it began as."
+    },
+    "titles": {
+      "value": 3,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "colours": {
+      "value": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Botafogo_FR",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Flamengo",
+        "node": "club:flamengo"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Botafogo_FR"
+    }
+  },
+  "club:atletico-mineiro": {
+    "stadium": {
+      "value": {
+        "name": "Arena MRV",
+        "capacity": 46000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro"
+    },
+    "titles": {
+      "value": 3,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "rival": {
+      "value": {
+        "name": "Cruzeiro",
+        "node": "club:cruzeiro"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Cl%C3%A1ssico_Mineiro"
+    }
+  },
+  "club:athletico-paranaense": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "rival": {
+      "value": {
+        "name": "Coritiba",
+        "node": "club:coritiba"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Athletiba"
+    }
+  },
+  "club:flamengo": {
+    "titles": {
+      "value": 9,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "colours": {
+      "value": [
+        "#C3281E",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CR_Flamengo",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Fluminense",
+        "node": "club:fluminense"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Fla%E2%80%93Flu"
+    }
+  },
+  "club:vasco-da-gama": {
+    "stadium": {
+      "value": {
+        "name": "Estádio São Januário",
+        "capacity": 21880
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CR_Vasco_da_Gama",
+      "note": "The club also uses the Maracanã."
+    },
+    "titles": {
+      "value": 4,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "rival": {
+      "value": {
+        "name": "Flamengo",
+        "node": "club:flamengo"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Cl%C3%A1ssico_dos_Milh%C3%B5es"
+    }
+  },
+  "club:chapecoense": {
+    "stadium": {
+      "value": {
+        "name": "Arena Condá",
+        "capacity": 20089
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "rival": null
+  },
+  "club:remo": {
+    "stadium": {
+      "value": {
+        "name": "Baenão",
+        "capacity": 14032
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Clube_do_Remo",
+      "note": "The club also uses the larger Mangueirão."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "colours": {
+      "value": [
+        "#111533",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Clube_do_Remo",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Paysandu"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Re-Pa"
+    }
+  },
+  "club:coritiba": {
+    "stadium": {
+      "value": {
+        "name": "Estádio Couto Pereira",
+        "capacity": 40502
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coritiba_Foot_Ball_Club"
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "colours": {
+      "value": [
+        "#00543D",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Coritiba_Foot_Ball_Club",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Athletico Paranaense",
+        "node": "club:athletico-paranaense"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Athletiba"
+    }
+  },
+  "club:cruzeiro": {
+    "stadium": {
+      "value": {
+        "name": "Mineirão",
+        "capacity": 62000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Cruzeiro_EC"
+    },
+    "titles": {
+      "value": 4,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "colours": {
+      "value": [
+        "#003A94",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Cruzeiro_EC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Atlético Mineiro",
+        "node": "club:atletico-mineiro"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Cl%C3%A1ssico_Mineiro"
+    }
+  },
+  "club:bahia": {
+    "stadium": {
+      "value": {
+        "name": "Arena Fonte Nova",
+        "capacity": 50025
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Esporte_Clube_Bahia"
+    },
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "rival": {
+      "value": {
+        "name": "Vitória",
+        "node": "club:vitoria"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Esporte_Clube_Vit%C3%B3ria"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q198032",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:vitoria": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "rival": {
+      "value": {
+        "name": "Bahia",
+        "node": "club:bahia"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Esporte_Clube_Vit%C3%B3ria"
+    }
+  },
+  "club:fluminense": {
+    "titles": {
+      "value": 4,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "colours": {
+      "value": [
+        "#870A28",
+        "#00613C"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Fluminense_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Flamengo",
+        "node": "club:flamengo"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Fla%E2%80%93Flu"
+    }
+  },
+  "club:gremio": {
+    "stadium": {
+      "value": {
+        "name": "Arena do Grêmio",
+        "capacity": 55662
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Gr%C3%AAmio_FBPA"
+    },
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "rival": {
+      "value": {
+        "name": "Internacional",
+        "node": "club:internacional"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Grenal"
+    },
+    "colours": {
+      "value": [
+        "#000000",
+        "#0000FF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q221695",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:mirassol": {
+    "stadium": {
+      "value": {
+        "name": "Estádio José Maria de Campos Maia",
+        "capacity": 15000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Mirassol_Futebol_Clube"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "colours": {
+      "value": [
+        "#FFD900",
+        "#00843D"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Mirassol_Futebol_Clube",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:bragantino": {
+    "founded": {
+      "value": 1928,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Red_Bull_Bragantino",
+      "note": "The page counts from 2020 instead."
+    },
+    "stadium": {
+      "value": {
+        "name": "Cícero de Souza Marques",
+        "capacity": 12000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Red_Bull_Bragantino"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#D2003C"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Red_Bull_Bragantino",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:corinthians": {
+    "titles": {
+      "value": 7,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SC_Corinthians_Paulista",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Palmeiras",
+        "node": "club:palmeiras"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_Paulista"
+    }
+  },
+  "club:internacional": {
+    "titles": {
+      "value": 3,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "rival": {
+      "value": {
+        "name": "Grêmio",
+        "node": "club:gremio"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Grenal"
+    }
+  },
+  "club:palmeiras": {
+    "titles": {
+      "value": 12,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "colours": {
+      "value": [
+        "#006437",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/SE_Palmeiras",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Corinthians",
+        "node": "club:corinthians"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_Paulista"
+    }
+  },
+  "club:santos": {
+    "titles": {
+      "value": 8,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Santos_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Corinthians",
+        "node": "club:corinthians"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Cl%C3%A1ssico_Alvinegro"
+    }
+  },
+  "club:sao-paulo": {
+    "stadium": {
+      "value": {
+        "name": "MorumBIS",
+        "capacity": 72039
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_FC"
+    },
+    "titles": {
+      "value": 6,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_football_champions",
+      "note": "Counts national titles, including the earlier cups later recognised as championships. State titles are not included."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#FE0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Corinthians",
+        "node": "club:corinthians"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_FC"
+    }
+  },
+  "club:aldosivi": {
+    "stadium": {
+      "value": {
+        "name": "Estadio José María Minella",
+        "capacity": 35354
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Aldosivi"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#00843D",
+        "#FFDF00"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Aldosivi",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:argentinos-juniors": {
+    "stadium": {
+      "value": {
+        "name": "Diego Armando Maradona Stadium",
+        "capacity": 26000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Argentinos_Juniors"
+    },
+    "titles": {
+      "value": 3,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#D71920",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Argentinos_Juniors",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:atletico-tucuman": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Monumental José Fierro",
+        "capacity": 35200
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Tucum%C3%A1n"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Tucum%C3%A1n",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "San Martín de Tucumán"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Tucum%C3%A1n"
+    }
+  },
+  "club:banfield": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Florencio Sola",
+        "capacity": 34901
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#007A3D",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Lanús",
+        "node": "club:lanus"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+    }
+  },
+  "club:barracas-central": {
+    "city": {
+      "value": "Buenos Aires",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Barracas_Central"
+    },
+    "stadium": {
+      "value": {
+        "name": "Estadio Claudio Fabián Tapia",
+        "capacity": 12000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Barracas_Central"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#D71920",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Barracas_Central",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:belgrano": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Julio César Villagra",
+        "capacity": 38000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": {
+      "value": {
+        "name": "Talleres",
+        "node": "club:talleres"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Cl%C3%A1sico_cordob%C3%A9s"
+    }
+  },
+  "club:boca-juniors": {
+    "titles": {
+      "value": 36,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#0B2A6F",
+        "#FFC72C"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Boca_Juniors",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "River Plate",
+        "node": "club:river-plate"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Supercl%C3%A1sico"
+    }
+  },
+  "club:central-cordoba": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Alfredo Terrera",
+        "capacity": 20000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Central_C%C3%B3rdoba_de_Santiago_del_Estero"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Central_C%C3%B3rdoba_de_Santiago_del_Estero",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:defensa-y-justicia": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Norberto Tomaghello",
+        "capacity": 20000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Defensa_y_Justicia"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": null
+  },
+  "club:deportivo-riestra": {
+    "city": {
+      "value": "Buenos Aires",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Deportivo_Riestra"
+    },
+    "stadium": {
+      "value": {
+        "name": "Estadio Guillermo Laza",
+        "capacity": 3000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Deportivo_Riestra"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Deportivo_Riestra",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:estudiantes": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Jorge Luis Hirschi",
+        "capacity": 32530
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Estudiantes_de_La_Plata"
+    },
+    "titles": {
+      "value": 7,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": {
+      "value": {
+        "name": "Gimnasia La Plata",
+        "node": "club:gimnasia-la-plata"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/La_Plata_derby"
+    }
+  },
+  "club:estudiantes-rio-cuarto": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Antonio Candini",
+        "capacity": 12000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#41B2F8",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:gimnasia-la-plata": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#14284B"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_de_Gimnasia_y_Esgrima_La_Plata",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Estudiantes de La Plata",
+        "node": "club:estudiantes"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/La_Plata_derby"
+    }
+  },
+  "club:gimnasia-mendoza": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": null
+  },
+  "club:huracan": {
+    "titles": {
+      "value": 5,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": {
+      "value": {
+        "name": "San Lorenzo",
+        "node": "club:san-lorenzo"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q327172",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:independiente": {
+    "titles": {
+      "value": 16,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": {
+      "value": {
+        "name": "Racing Club",
+        "node": "club:racing-club"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Avellaneda_derby"
+    }
+  },
+  "club:independiente-rivadavia": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Bautista Gargantini",
+        "capacity": 24000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Independiente_Rivadavia"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": null
+  },
+  "club:instituto": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Juan Domingo Perón",
+        "capacity": 22000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Instituto_Atl%C3%A9tico_Central_C%C3%B3rdoba"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q1421829",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:lanus": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Ciudad de Lanús Néstor Díaz Pérez",
+        "capacity": 47027
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Lan%C3%BAs"
+    },
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#7A1B2B"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Lan%C3%BAs",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Banfield",
+        "node": "club:banfield"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Lan%C3%BAs"
+    }
+  },
+  "club:newells": {
+    "titles": {
+      "value": 6,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": {
+      "value": {
+        "name": "Rosario Central",
+        "node": "club:rosario-central"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Rosario_derby"
+    },
+    "colours": {
+      "value": [
+        "#000000",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q221882",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:platense": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#5B3A1E"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Platense",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:racing-club": {
+    "titles": {
+      "value": 18,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#6CB6E6",
+        "#FFFFFF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Racing_Club_de_Avellaneda",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Independiente",
+        "node": "club:independiente"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Avellaneda_derby"
+    }
+  },
+  "club:river-plate": {
+    "titles": {
+      "value": 39,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#D71920"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Boca Juniors",
+        "node": "club:boca-juniors"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Supercl%C3%A1sico"
+    }
+  },
+  "club:rosario-central": {
+    "titles": {
+      "value": 5,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": {
+      "value": {
+        "name": "Newell's Old Boys",
+        "node": "club:newells"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Rosario_derby"
+    }
+  },
+  "club:san-lorenzo": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Pedro Bidegain",
+        "capacity": 47964
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/San_Lorenzo_de_Almagro"
+    },
+    "titles": {
+      "value": 15,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "colours": {
+      "value": [
+        "#0A2A6B",
+        "#C8102E"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/San_Lorenzo_de_Almagro",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Huracán",
+        "node": "club:huracan"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/San_Lorenzo_de_Almagro"
+    }
+  },
+  "club:sarmiento": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Eva Perón",
+        "capacity": 22000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": null
+  },
+  "club:talleres": {
+    "stadium": {
+      "value": {
+        "name": "Estadio Mario Alberto Kempes",
+        "capacity": 57000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Talleres_de_C%C3%B3rdoba"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": {
+      "value": {
+        "name": "Belgrano",
+        "node": "club:belgrano"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Cl%C3%A1sico_cordob%C3%A9s"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#0000FF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q1022939",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:tigre": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#0000FF",
+        "#FF0000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q80886",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:union-santa-fe": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": null
+  },
+  "club:velez-sarsfield": {
+    "titles": {
+      "value": 11,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_Argentine_Primera_Divisi%C3%B3n_champions",
+      "note": "Counts every top-division title. Many seasons had more than one champion."
+    },
+    "rival": null,
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#0000FF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q215163",
+      "note": "Shirt colour first, following the club page."
+    }
+  },
+  "club:atlanta-united": {
+    "stadium": {
+      "value": {
+        "name": "Mercedes-Benz Stadium",
+        "capacity": 42500
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Atlanta_United_FC",
+      "note": "Can be expanded to 71,000."
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#80000A",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Atlanta_United_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Orlando City",
+        "node": "club:orlando-city"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Atlanta_United_FC"
+    }
+  },
+  "club:austin": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#00B140",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Austin_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "FC Dallas",
+        "node": "club:fc-dallas"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Copa_Tejas"
+    }
+  },
+  "club:montreal": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#0033A1",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/CF_Montr%C3%A9al",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Toronto FC",
+        "node": "club:toronto"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Canadian_Classique"
+    }
+  },
+  "club:charlotte": {
+    "stadium": {
+      "value": {
+        "name": "Bank of America Stadium",
+        "capacity": 38000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Charlotte_FC",
+      "note": "Can be expanded to 74,867."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#1A85C8"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Charlotte_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:chicago-fire": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#C8102E",
+        "#0A174A"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Chicago_Fire_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:colorado-rapids": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#960A2C",
+        "#9CC2EA"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Colorado_Rapids",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Real Salt Lake",
+        "node": "club:real-salt-lake"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Rocky_Mountain_Cup"
+    }
+  },
+  "club:columbus-crew": {
+    "titles": {
+      "value": 3,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#FEDD00",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Columbus_Crew",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "FC Cincinnati",
+        "node": "club:cincinnati"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Hell_Is_Real_derby"
+    }
+  },
+  "club:dc-united": {
+    "stadium": {
+      "value": {
+        "name": "Audi Field",
+        "capacity": 20000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/D.C._United"
+    },
+    "titles": {
+      "value": 4,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#000000",
+        "#EF3E42"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/D.C._United",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "New York Red Bulls",
+        "node": "club:ny-red-bulls"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Atlantic_Cup_(Major_League_Soccer)"
+    }
+  },
+  "club:cincinnati": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#F05323",
+        "#263B80"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Cincinnati",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Columbus Crew",
+        "node": "club:columbus-crew"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Hell_Is_Real_derby"
+    }
+  },
+  "club:fc-dallas": {
+    "stadium": {
+      "value": {
+        "name": "Toyota Stadium",
+        "capacity": 10925
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Dallas",
+      "note": "Temporary capacity."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#E81F3E",
+        "#2A4076"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Dallas",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Houston Dynamo",
+        "node": "club:houston-dynamo"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Texas_Derby"
+    }
+  },
+  "club:houston-dynamo": {
+    "stadium": {
+      "value": {
+        "name": "Shell Energy Stadium",
+        "capacity": 20656
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Houston_Dynamo_FC"
+    },
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#FF6B00",
+        "#101820"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Houston_Dynamo_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "FC Dallas",
+        "node": "club:fc-dallas"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Texas_Derby"
+    }
+  },
+  "club:inter-miami": {
+    "stadium": {
+      "value": {
+        "name": "Nu Stadium",
+        "capacity": 26700
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Inter_Miami_CF"
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "rival": {
+      "value": {
+        "name": "Orlando City",
+        "node": "club:orlando-city"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Orlando_City_SC"
+    }
+  },
+  "club:la-galaxy": {
+    "founded": {
+      "value": 1994,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/LA_Galaxy"
+    },
+    "stadium": {
+      "value": {
+        "name": "Dignity Health Sports Park",
+        "capacity": 27000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/LA_Galaxy"
+    },
+    "titles": {
+      "value": 6,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#00245D"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/LA_Galaxy",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Los Angeles FC",
+        "node": "club:lafc"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/El_Tr%C3%A1fico"
+    }
+  },
+  "club:lafc": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#000000",
+        "#C39E6D"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Los_Angeles_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "LA Galaxy",
+        "node": "club:la-galaxy"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/El_Tr%C3%A1fico"
+    }
+  },
+  "club:minnesota-united": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#2C2526",
+        "#8CD2F4"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Minnesota_United_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:nashville": {
+    "founded": {
+      "value": 2016,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Nashville_SC",
+      "note": "It was granted a place in MLS in 2017."
+    },
+    "stadium": {
+      "value": {
+        "name": "Geodis Park",
+        "capacity": 30000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Nashville_SC"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#ECE83A",
+        "#1F1646"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Nashville_SC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:new-england": {
+    "stadium": {
+      "value": {
+        "name": "Gillette Stadium",
+        "capacity": 20000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/New_England_Revolution",
+      "note": "Can be expanded to 65,878."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#0A2240",
+        "#E51937"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/New_England_Revolution",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:nycfc": {
+    "stadium": {
+      "value": {
+        "name": "Yankee Stadium",
+        "capacity": 28743
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/New_York_City_FC",
+      "note": "The club also plays at Citi Field."
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#6CACE4",
+        "#041E42"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/New_York_City_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "New York Red Bulls",
+        "node": "club:ny-red-bulls"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Hudson_River_Derby"
+    }
+  },
+  "club:ny-red-bulls": {
+    "founded": {
+      "value": 1994,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/New_York_Red_Bulls",
+      "note": "Founded as the New York/New Jersey MetroStars."
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#ED1E36"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/New_York_Red_Bulls",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "New York City FC",
+        "node": "club:nycfc"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Hudson_River_Derby"
+    }
+  },
+  "club:orlando-city": {
+    "founded": {
+      "value": 2010,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Orlando_City_SC",
+      "note": "It was granted a place in MLS in 2013."
+    },
+    "stadium": {
+      "value": {
+        "name": "Inter&Co Stadium",
+        "capacity": 24453
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Orlando_City_SC"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#633492",
+        "#FDE192"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Orlando_City_SC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Inter Miami",
+        "node": "club:inter-miami"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Orlando_City_SC"
+    }
+  },
+  "club:philadelphia-union": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#071B2C",
+        "#B18500"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Philadelphia_Union",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:portland-timbers": {
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#004812",
+        "#EBE72B"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Portland_Timbers",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Seattle Sounders",
+        "node": "club:seattle-sounders"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Portland_Timbers%E2%80%93Seattle_Sounders_rivalry"
+    }
+  },
+  "club:real-salt-lake": {
+    "founded": {
+      "value": 2004,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Real_Salt_Lake"
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#B30838",
+        "#013A81"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Real_Salt_Lake",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Colorado Rapids",
+        "node": "club:colorado-rapids"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Rocky_Mountain_Cup"
+    }
+  },
+  "club:san-diego": {
+    "stadium": {
+      "value": {
+        "name": "Snapdragon Stadium",
+        "capacity": 35000
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/San_Diego_FC"
+    },
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#02152B"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/San_Diego_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": null
+  },
+  "club:san-jose": {
+    "founded": {
+      "value": 1994,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/San_Jose_Earthquakes"
+    },
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#0067B1",
+        "#000000"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/San_Jose_Earthquakes",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "LA Galaxy",
+        "node": "club:la-galaxy"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/California_Cl%C3%A1sico"
+    }
+  },
+  "club:seattle-sounders": {
+    "founded": {
+      "value": 2007,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Seattle_Sounders_FC",
+      "note": "It began playing in MLS in 2009."
+    },
+    "stadium": {
+      "value": {
+        "name": "Lumen Field",
+        "capacity": 37722
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Seattle_Sounders_FC",
+      "note": "Can be expanded to 68,740."
+    },
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#5D9741",
+        "#005595"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Seattle_Sounders_FC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Portland Timbers",
+        "node": "club:portland-timbers"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Portland_Timbers%E2%80%93Seattle_Sounders_rivalry"
+    }
+  },
+  "club:sporting-kc": {
+    "stadium": {
+      "value": {
+        "name": "Sporting Park",
+        "capacity": 18491
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Sporting_Kansas_City"
+    },
+    "titles": {
+      "value": 2,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#91B0D5",
+        "#002F65"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Sporting_Kansas_City",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "St. Louis City SC",
+        "node": "club:st-louis-city"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Sporting_Kansas_City%E2%80%93St._Louis_City_SC_rivalry"
+    }
+  },
+  "club:st-louis-city": {
+    "titles": {
+      "value": 0,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "colours": {
+      "value": [
+        "#EC1458"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/St._Louis_City_SC",
+      "note": "Hex values are our approximation of the club colours."
+    },
+    "rival": {
+      "value": {
+        "name": "Sporting Kansas City",
+        "node": "club:sporting-kc"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Sporting_Kansas_City%E2%80%93St._Louis_City_SC_rivalry"
+    }
+  },
+  "club:toronto": {
+    "founded": {
+      "value": 2005,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Toronto_FC"
+    },
+    "stadium": {
+      "value": {
+        "name": "BMO Field",
+        "capacity": 28351
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Toronto_FC"
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "rival": {
+      "value": {
+        "name": "CF Montréal",
+        "node": "club:montreal"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Canadian_Classique"
+    }
+  },
+  "club:vancouver-whitecaps": {
+    "stadium": {
+      "value": {
+        "name": "BC Place",
+        "capacity": 27695
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Vancouver_Whitecaps_FC",
+      "note": "Upper deck closed for most games. The full stadium holds 54,313."
+    },
+    "titles": {
+      "value": 1,
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/MLS_Cup",
+      "note": "Counts MLS Cups, won in the play-off final. Finishing first in the regular season is a separate prize."
+    },
+    "rival": {
+      "value": {
+        "name": "Seattle Sounders",
+        "node": "club:seattle-sounders"
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Cascadia_Cup"
+    },
+    "colours": {
+      "value": [
+        "#FFFFFF",
+        "#0000FF"
+      ],
+      "asOf": "2026-12-23",
+      "source": "https://www.wikidata.org/wiki/Q196107",
+      "note": "Shirt colour first, following the club page."
+    }
+  }
+}

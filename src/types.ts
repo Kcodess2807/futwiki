@@ -42,7 +42,7 @@ export interface Association extends NodeBase {
   confederation: Confed;
   fifaCode: string;
   topDivision: Known<string>;
-  status: Known<"active" | "suspended">;
+  restriction?: Fact<string>; // e.g. shut out of competitions
   depth: "full" | "listed";
 }
 export interface Competition extends NodeBase {
@@ -53,6 +53,7 @@ export interface Competition extends NodeBase {
   gender: Gender;
   state: "running" | "announced"; // announced: no edition has finished yet
   organiser: Id;
+  operator?: string | null; // the body that runs the league, when it is not the association
   country?: Id; // domestic only
   tier?: number; // domestic leagues only
   founded: Known<number>;
@@ -62,12 +63,13 @@ export interface Competition extends NodeBase {
   holder: Known<{ name: string; node?: Id; edition: string }>;
   howToQualify: Known<string>;
   movement?: Known<{ up: string; down: string }>;
+  reward?: Known<string>; // domestic cups: what the winner earns
   resultStatus?: "settled" | "disputed";
 }
 export interface Club extends NodeBase {
   kind: "club";
   fullName: Known<string>;
-  country: Id; // where the club is
+  country: string; // where the club is; Monaco is not a FIFA member, so this is a name and not a node
   leagueCountry: Id; // whose league it plays in
   continental: Confed | null; // whose competitions it can enter
   city: Known<string>;

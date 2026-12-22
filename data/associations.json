@@ -1,0 +1,3169 @@
+[
+  {
+    "id": "assoc:alb",
+    "kind": "association",
+    "name": "Albania",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "ALB",
+    "depth": "listed",
+    "summary": "This association runs football in Albania. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Kategoria Superiore",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:and",
+    "kind": "association",
+    "name": "Andorra",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "AND",
+    "depth": "listed",
+    "summary": "This association runs football in Andorra. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Primera Divisió",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:arm",
+    "kind": "association",
+    "name": "Armenia",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "ARM",
+    "depth": "listed",
+    "summary": "This association runs football in Armenia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Armenian Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:aut",
+    "kind": "association",
+    "name": "Austria",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "AUT",
+    "depth": "listed",
+    "summary": "This association runs football in Austria. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Austrian Football Bundesliga",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:aze",
+    "kind": "association",
+    "name": "Azerbaijan",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "AZE",
+    "depth": "listed",
+    "summary": "This association runs football in Azerbaijan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Azerbaijan Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:blr",
+    "kind": "association",
+    "name": "Belarus",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "BLR",
+    "depth": "listed",
+    "summary": "This association runs football in Belarus. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Belarusian Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:bel",
+    "kind": "association",
+    "name": "Belgium",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "BEL",
+    "depth": "listed",
+    "summary": "This association runs football in Belgium. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Belgian Pro League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:bih",
+    "kind": "association",
+    "name": "Bosnia and Herzegovina",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "BIH",
+    "depth": "listed",
+    "summary": "This association runs football in Bosnia and Herzegovina. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Premier League of Bosnia and Herzegovina",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:bul",
+    "kind": "association",
+    "name": "Bulgaria",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "BUL",
+    "depth": "listed",
+    "summary": "This association runs football in Bulgaria. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "First Professional Football League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:cro",
+    "kind": "association",
+    "name": "Croatia",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "CRO",
+    "depth": "listed",
+    "summary": "This association runs football in Croatia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Croatian Football League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:cyp",
+    "kind": "association",
+    "name": "Cyprus",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "CYP",
+    "depth": "listed",
+    "summary": "This association runs football in Cyprus. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Cypriot First Division",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:cze",
+    "kind": "association",
+    "name": "Czech Republic",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "CZE",
+    "depth": "listed",
+    "summary": "This association runs football in Czech Republic. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Czech First League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:den",
+    "kind": "association",
+    "name": "Denmark",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "DEN",
+    "depth": "listed",
+    "summary": "This association runs football in Denmark. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Danish Superliga",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:eng",
+    "kind": "association",
+    "name": "England",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "ENG",
+    "depth": "full",
+    "summary": "The Football Association, or FA, is the oldest national association in the world. It runs the England team and the FA Cup, while the top leagues run themselves.",
+    "topDivision": {
+      "value": "Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:est",
+    "kind": "association",
+    "name": "Estonia",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "EST",
+    "depth": "listed",
+    "summary": "This association runs football in Estonia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Meistriliiga",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:fro",
+    "kind": "association",
+    "name": "Faroe Islands",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "FRO",
+    "depth": "listed",
+    "summary": "This association runs football in Faroe Islands. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Faroe Islands Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:fin",
+    "kind": "association",
+    "name": "Finland",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "FIN",
+    "depth": "listed",
+    "summary": "This association runs football in Finland. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Veikkausliiga",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:fra",
+    "kind": "association",
+    "name": "France",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "FRA",
+    "depth": "full",
+    "summary": "The French federation runs the national team and the Coupe de France. A professional league body runs the top two divisions.",
+    "topDivision": {
+      "value": "Ligue 1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:geo",
+    "kind": "association",
+    "name": "Georgia",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "GEO",
+    "depth": "listed",
+    "summary": "This association runs football in Georgia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Erovnuli Liga",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:ger",
+    "kind": "association",
+    "name": "Germany",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "GER",
+    "depth": "full",
+    "summary": "The German association, the DFB, runs the national team and the German cup. The clubs' own league body runs the top two divisions.",
+    "topDivision": {
+      "value": "Bundesliga",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:gib",
+    "kind": "association",
+    "name": "Gibraltar",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "GIB",
+    "depth": "listed",
+    "summary": "This association runs football in Gibraltar. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Gibraltar Football League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:gre",
+    "kind": "association",
+    "name": "Greece",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "GRE",
+    "depth": "listed",
+    "summary": "This association runs football in Greece. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Super League Greece",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:hun",
+    "kind": "association",
+    "name": "Hungary",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "HUN",
+    "depth": "listed",
+    "summary": "This association runs football in Hungary. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Nemzeti Bajnokság I",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:isl",
+    "kind": "association",
+    "name": "Iceland",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "ISL",
+    "depth": "listed",
+    "summary": "This association runs football in Iceland. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Besta deild karla",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:isr",
+    "kind": "association",
+    "name": "Israel",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "ISR",
+    "depth": "listed",
+    "summary": "This association runs football in Israel. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Israeli Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:ita",
+    "kind": "association",
+    "name": "Italy",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "ITA",
+    "depth": "full",
+    "summary": "The Italian federation runs the national team. Separate league bodies run Serie A and Serie B.",
+    "topDivision": {
+      "value": "Serie A",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:kaz",
+    "kind": "association",
+    "name": "Kazakhstan",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "KAZ",
+    "depth": "listed",
+    "summary": "This association runs football in Kazakhstan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Kazakhstan Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:kos",
+    "kind": "association",
+    "name": "Kosovo",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "KOS",
+    "depth": "listed",
+    "summary": "This association runs football in Kosovo. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Football Superleague of Kosovo",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:lva",
+    "kind": "association",
+    "name": "Latvia",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "LVA",
+    "depth": "listed",
+    "summary": "This association runs football in Latvia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Latvian Higher League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:lie",
+    "kind": "association",
+    "name": "Liechtenstein",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "LIE",
+    "depth": "listed",
+    "summary": "This association runs football in Liechtenstein. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "None: its clubs play in the Swiss leagues",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:ltu",
+    "kind": "association",
+    "name": "Lithuania",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "LTU",
+    "depth": "listed",
+    "summary": "This association runs football in Lithuania. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "TOPLYGA",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:lux",
+    "kind": "association",
+    "name": "Luxembourg",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "LUX",
+    "depth": "listed",
+    "summary": "This association runs football in Luxembourg. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Luxembourg National Division",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:mlt",
+    "kind": "association",
+    "name": "Malta",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "MLT",
+    "depth": "listed",
+    "summary": "This association runs football in Malta. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Maltese Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:mda",
+    "kind": "association",
+    "name": "Moldova",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "MDA",
+    "depth": "listed",
+    "summary": "This association runs football in Moldova. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Moldovan Super Liga",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:mne",
+    "kind": "association",
+    "name": "Montenegro",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "MNE",
+    "depth": "listed",
+    "summary": "This association runs football in Montenegro. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Montenegrin First League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:ned",
+    "kind": "association",
+    "name": "Netherlands",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "NED",
+    "depth": "full",
+    "summary": "The Dutch association, the KNVB, runs the national team and the Dutch cup. The Eredivisie has its own organisation.",
+    "topDivision": {
+      "value": "Eredivisie",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:mkd",
+    "kind": "association",
+    "name": "North Macedonia",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "MKD",
+    "depth": "listed",
+    "summary": "This association runs football in North Macedonia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Macedonian First Football League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:nir",
+    "kind": "association",
+    "name": "Northern Ireland",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "NIR",
+    "depth": "listed",
+    "summary": "This association runs football in Northern Ireland. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "NIFL Premiership",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:nor",
+    "kind": "association",
+    "name": "Norway",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "NOR",
+    "depth": "listed",
+    "summary": "This association runs football in Norway. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Eliteserien",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:pol",
+    "kind": "association",
+    "name": "Poland",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "POL",
+    "depth": "listed",
+    "summary": "This association runs football in Poland. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Ekstraklasa",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:por",
+    "kind": "association",
+    "name": "Portugal",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "POR",
+    "depth": "full",
+    "summary": "The Portuguese federation runs the national team and the Taça de Portugal. A separate league body runs the top two divisions.",
+    "topDivision": {
+      "value": "Primeira Liga",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:irl",
+    "kind": "association",
+    "name": "Republic of Ireland",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "IRL",
+    "depth": "listed",
+    "summary": "This association runs football in Republic of Ireland. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "League of Ireland Premier Division",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:rou",
+    "kind": "association",
+    "name": "Romania",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "ROU",
+    "depth": "listed",
+    "summary": "This association runs football in Romania. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga I",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:rus",
+    "kind": "association",
+    "name": "Russia",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "RUS",
+    "depth": "listed",
+    "summary": "This association runs football in Russia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Russian Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    },
+    "restriction": {
+      "value": "Its national teams and clubs have been shut out of FIFA and UEFA competitions since February 2022.",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FIFA"
+    }
+  },
+  {
+    "id": "assoc:smr",
+    "kind": "association",
+    "name": "San Marino",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "SMR",
+    "depth": "listed",
+    "summary": "This association runs football in San Marino. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Campionato Sammarinese di Calcio",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:sco",
+    "kind": "association",
+    "name": "Scotland",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "SCO",
+    "depth": "listed",
+    "summary": "This association runs football in Scotland. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Scottish Premiership",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:srb",
+    "kind": "association",
+    "name": "Serbia",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "SRB",
+    "depth": "listed",
+    "summary": "This association runs football in Serbia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Serbian SuperLiga",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:svk",
+    "kind": "association",
+    "name": "Slovakia",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "SVK",
+    "depth": "listed",
+    "summary": "This association runs football in Slovakia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Slovak First Football League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:svn",
+    "kind": "association",
+    "name": "Slovenia",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "SVN",
+    "depth": "listed",
+    "summary": "This association runs football in Slovenia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Slovenian PrvaLiga",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:esp",
+    "kind": "association",
+    "name": "Spain",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "ESP",
+    "depth": "full",
+    "summary": "The Spanish federation runs the national team and the Copa del Rey. The two top divisions are run by a separate body, LaLiga.",
+    "topDivision": {
+      "value": "La Liga",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:swe",
+    "kind": "association",
+    "name": "Sweden",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "SWE",
+    "depth": "listed",
+    "summary": "This association runs football in Sweden. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Allsvenskan",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:sui",
+    "kind": "association",
+    "name": "Switzerland",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "SUI",
+    "depth": "listed",
+    "summary": "This association runs football in Switzerland. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Swiss Super League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:tur",
+    "kind": "association",
+    "name": "Turkey",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "TUR",
+    "depth": "listed",
+    "summary": "This association runs football in Turkey. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Süper Lig",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:ukr",
+    "kind": "association",
+    "name": "Ukraine",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "UKR",
+    "depth": "listed",
+    "summary": "This association runs football in Ukraine. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Ukrainian Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:wal",
+    "kind": "association",
+    "name": "Wales",
+    "parent": "conf:uefa",
+    "confederation": "uefa",
+    "fifaCode": "WAL",
+    "depth": "listed",
+    "summary": "This association runs football in Wales. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Cymru Premier",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_UEFA_countries"
+    }
+  },
+  {
+    "id": "assoc:arg",
+    "kind": "association",
+    "name": "Argentina",
+    "parent": "conf:conmebol",
+    "confederation": "conmebol",
+    "fifaCode": "ARG",
+    "depth": "full",
+    "summary": "The Argentine association, the AFA, runs the national team and oversees the professional leagues. Two league titles are decided in a normal year.",
+    "topDivision": {
+      "value": "Liga Profesional de Fútbol",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONMEBOL_countries"
+    }
+  },
+  {
+    "id": "assoc:bol",
+    "kind": "association",
+    "name": "Bolivia",
+    "parent": "conf:conmebol",
+    "confederation": "conmebol",
+    "fifaCode": "BOL",
+    "depth": "listed",
+    "summary": "This association runs football in Bolivia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "División Profesional",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONMEBOL_countries"
+    }
+  },
+  {
+    "id": "assoc:bra",
+    "kind": "association",
+    "name": "Brazil",
+    "parent": "conf:conmebol",
+    "confederation": "conmebol",
+    "fifaCode": "BRA",
+    "depth": "full",
+    "summary": "The Brazilian confederation, the CBF, runs both the national team and the national leagues. Each state also has its own championship, played alongside them.",
+    "topDivision": {
+      "value": "Campeonato Brasileiro Série A",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONMEBOL_countries"
+    }
+  },
+  {
+    "id": "assoc:chi",
+    "kind": "association",
+    "name": "Chile",
+    "parent": "conf:conmebol",
+    "confederation": "conmebol",
+    "fifaCode": "CHI",
+    "depth": "listed",
+    "summary": "This association runs football in Chile. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Chilean Primera División",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONMEBOL_countries"
+    }
+  },
+  {
+    "id": "assoc:col",
+    "kind": "association",
+    "name": "Colombia",
+    "parent": "conf:conmebol",
+    "confederation": "conmebol",
+    "fifaCode": "COL",
+    "depth": "listed",
+    "summary": "This association runs football in Colombia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Categoría Primera A",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONMEBOL_countries"
+    }
+  },
+  {
+    "id": "assoc:ecu",
+    "kind": "association",
+    "name": "Ecuador",
+    "parent": "conf:conmebol",
+    "confederation": "conmebol",
+    "fifaCode": "ECU",
+    "depth": "listed",
+    "summary": "This association runs football in Ecuador. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "LigaPro Serie A",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONMEBOL_countries"
+    }
+  },
+  {
+    "id": "assoc:par",
+    "kind": "association",
+    "name": "Paraguay",
+    "parent": "conf:conmebol",
+    "confederation": "conmebol",
+    "fifaCode": "PAR",
+    "depth": "listed",
+    "summary": "This association runs football in Paraguay. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Paraguayan Primera División",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONMEBOL_countries"
+    }
+  },
+  {
+    "id": "assoc:per",
+    "kind": "association",
+    "name": "Peru",
+    "parent": "conf:conmebol",
+    "confederation": "conmebol",
+    "fifaCode": "PER",
+    "depth": "listed",
+    "summary": "This association runs football in Peru. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga 1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONMEBOL_countries"
+    }
+  },
+  {
+    "id": "assoc:uru",
+    "kind": "association",
+    "name": "Uruguay",
+    "parent": "conf:conmebol",
+    "confederation": "conmebol",
+    "fifaCode": "URU",
+    "depth": "listed",
+    "summary": "This association runs football in Uruguay. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga AUF Uruguaya",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONMEBOL_countries"
+    }
+  },
+  {
+    "id": "assoc:ven",
+    "kind": "association",
+    "name": "Venezuela",
+    "parent": "conf:conmebol",
+    "confederation": "conmebol",
+    "fifaCode": "VEN",
+    "depth": "listed",
+    "summary": "This association runs football in Venezuela. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga FUTVE",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONMEBOL_countries"
+    }
+  },
+  {
+    "id": "assoc:aia",
+    "kind": "association",
+    "name": "Anguilla",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "AIA",
+    "depth": "listed",
+    "summary": "This association runs football in Anguilla. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "AFA Football League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:atg",
+    "kind": "association",
+    "name": "Antigua and Barbuda",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "ATG",
+    "depth": "listed",
+    "summary": "This association runs football in Antigua and Barbuda. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Antigua and Barbuda Premier Division",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:aru",
+    "kind": "association",
+    "name": "Aruba",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "ARU",
+    "depth": "listed",
+    "summary": "This association runs football in Aruba. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Aruban Division di Honor",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:bah",
+    "kind": "association",
+    "name": "Bahamas",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "BAH",
+    "depth": "listed",
+    "summary": "This association runs football in Bahamas. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "BFA Senior League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:brb",
+    "kind": "association",
+    "name": "Barbados",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "BRB",
+    "depth": "listed",
+    "summary": "This association runs football in Barbados. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Barbados Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:blz",
+    "kind": "association",
+    "name": "Belize",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "BLZ",
+    "depth": "listed",
+    "summary": "This association runs football in Belize. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Premier League of Belize",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:ber",
+    "kind": "association",
+    "name": "Bermuda",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "BER",
+    "depth": "listed",
+    "summary": "This association runs football in Bermuda. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Bermudian Premier Division",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:vgb",
+    "kind": "association",
+    "name": "British Virgin Islands",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "VGB",
+    "depth": "listed",
+    "summary": "This association runs football in British Virgin Islands. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "BVIFA National Football League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:can",
+    "kind": "association",
+    "name": "Canada",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "CAN",
+    "depth": "listed",
+    "summary": "This association runs football in Canada. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Canadian Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:cay",
+    "kind": "association",
+    "name": "Cayman Islands",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "CAY",
+    "depth": "listed",
+    "summary": "This association runs football in Cayman Islands. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Cayman Islands Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:crc",
+    "kind": "association",
+    "name": "Costa Rica",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "CRC",
+    "depth": "listed",
+    "summary": "This association runs football in Costa Rica. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga FPD",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:cub",
+    "kind": "association",
+    "name": "Cuba",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "CUB",
+    "depth": "listed",
+    "summary": "This association runs football in Cuba. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Campeonato Nacional de Fútbol de Cuba",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:cuw",
+    "kind": "association",
+    "name": "Curaçao",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "CUW",
+    "depth": "listed",
+    "summary": "This association runs football in Curaçao. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Curaçao Promé Divishon",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:dma",
+    "kind": "association",
+    "name": "Dominica",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "DMA",
+    "depth": "listed",
+    "summary": "This association runs football in Dominica. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Dominica Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:dom",
+    "kind": "association",
+    "name": "Dominican Republic",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "DOM",
+    "depth": "listed",
+    "summary": "This association runs football in Dominican Republic. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga Dominicana de Fútbol",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:slv",
+    "kind": "association",
+    "name": "El Salvador",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "SLV",
+    "depth": "listed",
+    "summary": "This association runs football in El Salvador. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Salvadoran Primera División",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:grn",
+    "kind": "association",
+    "name": "Grenada",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "GRN",
+    "depth": "listed",
+    "summary": "This association runs football in Grenada. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "GFA Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:gua",
+    "kind": "association",
+    "name": "Guatemala",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "GUA",
+    "depth": "listed",
+    "summary": "This association runs football in Guatemala. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga Nacional de Guatemala",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:guy",
+    "kind": "association",
+    "name": "Guyana",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "GUY",
+    "depth": "listed",
+    "summary": "This association runs football in Guyana. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "GFF Elite League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:hai",
+    "kind": "association",
+    "name": "Haiti",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "HAI",
+    "depth": "listed",
+    "summary": "This association runs football in Haiti. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Ligue Haïtienne",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:hon",
+    "kind": "association",
+    "name": "Honduras",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "HON",
+    "depth": "listed",
+    "summary": "This association runs football in Honduras. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga Nacional",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:jam",
+    "kind": "association",
+    "name": "Jamaica",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "JAM",
+    "depth": "listed",
+    "summary": "This association runs football in Jamaica. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "National Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:mex",
+    "kind": "association",
+    "name": "Mexico",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "MEX",
+    "depth": "listed",
+    "summary": "This association runs football in Mexico. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga MX",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:msr",
+    "kind": "association",
+    "name": "Montserrat",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "MSR",
+    "depth": "listed",
+    "summary": "This association runs football in Montserrat. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Montserrat Championship",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:nca",
+    "kind": "association",
+    "name": "Nicaragua",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "NCA",
+    "depth": "listed",
+    "summary": "This association runs football in Nicaragua. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Primera División de Nicaragua",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:pan",
+    "kind": "association",
+    "name": "Panama",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "PAN",
+    "depth": "listed",
+    "summary": "This association runs football in Panama. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga Panameña de Fútbol",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:pur",
+    "kind": "association",
+    "name": "Puerto Rico",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "PUR",
+    "depth": "listed",
+    "summary": "This association runs football in Puerto Rico. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga Puerto Rico",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:skn",
+    "kind": "association",
+    "name": "Saint Kitts and Nevis",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "SKN",
+    "depth": "listed",
+    "summary": "This association runs football in Saint Kitts and Nevis. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "SKNFA Super League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:lca",
+    "kind": "association",
+    "name": "Saint Lucia",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "LCA",
+    "depth": "listed",
+    "summary": "This association runs football in Saint Lucia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "SLFA First Division",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:vin",
+    "kind": "association",
+    "name": "Saint Vincent and the Grenadines",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "VIN",
+    "depth": "listed",
+    "summary": "This association runs football in Saint Vincent and the Grenadines. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "National League Championship",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:sur",
+    "kind": "association",
+    "name": "Suriname",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "SUR",
+    "depth": "listed",
+    "summary": "This association runs football in Suriname. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Suriname Major League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:tri",
+    "kind": "association",
+    "name": "Trinidad and Tobago",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "TRI",
+    "depth": "listed",
+    "summary": "This association runs football in Trinidad and Tobago. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "TT Premier Football League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:tca",
+    "kind": "association",
+    "name": "Turks and Caicos Islands",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "TCA",
+    "depth": "listed",
+    "summary": "This association runs football in Turks and Caicos Islands. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Provo Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:usa",
+    "kind": "association",
+    "name": "United States",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "USA",
+    "depth": "full",
+    "summary": "U.S. Soccer runs the national teams. Its top leagues work differently from most of the world: clubs do not move up or down between them.",
+    "topDivision": {
+      "value": "Major League Soccer",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CONCACAF_countries"
+    }
+  },
+  {
+    "id": "assoc:vir",
+    "kind": "association",
+    "name": "United States Virgin Islands",
+    "parent": "conf:concacaf",
+    "confederation": "concacaf",
+    "fifaCode": "VIR",
+    "depth": "listed",
+    "summary": "This association runs football in United States Virgin Islands. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": null
+  },
+  {
+    "id": "assoc:alg",
+    "kind": "association",
+    "name": "Algeria",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "ALG",
+    "depth": "listed",
+    "summary": "This association runs football in Algeria. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Algerian Ligue Professionnelle 1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:ang",
+    "kind": "association",
+    "name": "Angola",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "ANG",
+    "depth": "listed",
+    "summary": "This association runs football in Angola. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Girabola",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:ben",
+    "kind": "association",
+    "name": "Benin",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "BEN",
+    "depth": "listed",
+    "summary": "This association runs football in Benin. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Benin Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:bot",
+    "kind": "association",
+    "name": "Botswana",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "BOT",
+    "depth": "listed",
+    "summary": "This association runs football in Botswana. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Botswana Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:bfa",
+    "kind": "association",
+    "name": "Burkina Faso",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "BFA",
+    "depth": "listed",
+    "summary": "This association runs football in Burkina Faso. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Burkinabé Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:bdi",
+    "kind": "association",
+    "name": "Burundi",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "BDI",
+    "depth": "listed",
+    "summary": "This association runs football in Burundi. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Burundi Ligue A",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:cmr",
+    "kind": "association",
+    "name": "Cameroon",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "CMR",
+    "depth": "listed",
+    "summary": "This association runs football in Cameroon. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Elite One",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:cpv",
+    "kind": "association",
+    "name": "Cape Verde",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "CPV",
+    "depth": "listed",
+    "summary": "This association runs football in Cape Verde. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Cape Verdean Football Championship",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:cta",
+    "kind": "association",
+    "name": "Central African Republic",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "CTA",
+    "depth": "listed",
+    "summary": "This association runs football in Central African Republic. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Central African Republic League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:cha",
+    "kind": "association",
+    "name": "Chad",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "CHA",
+    "depth": "listed",
+    "summary": "This association runs football in Chad. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Chad Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:com",
+    "kind": "association",
+    "name": "Comoros",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "COM",
+    "depth": "listed",
+    "summary": "This association runs football in Comoros. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Comoros Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:cgo",
+    "kind": "association",
+    "name": "Congo",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "CGO",
+    "depth": "listed",
+    "summary": "This association runs football in Congo. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Congo Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:cod",
+    "kind": "association",
+    "name": "DR Congo",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "COD",
+    "depth": "listed",
+    "summary": "This association runs football in DR Congo. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Linafoot",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:dji",
+    "kind": "association",
+    "name": "Djibouti",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "DJI",
+    "depth": "listed",
+    "summary": "This association runs football in Djibouti. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Djibouti Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:egy",
+    "kind": "association",
+    "name": "Egypt",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "EGY",
+    "depth": "listed",
+    "summary": "This association runs football in Egypt. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Egyptian Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:eqg",
+    "kind": "association",
+    "name": "Equatorial Guinea",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "EQG",
+    "depth": "listed",
+    "summary": "This association runs football in Equatorial Guinea. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Equatoguinean Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:eri",
+    "kind": "association",
+    "name": "Eritrea",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "ERI",
+    "depth": "listed",
+    "summary": "This association runs football in Eritrea. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Eritrean Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:swz",
+    "kind": "association",
+    "name": "Eswatini",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "SWZ",
+    "depth": "listed",
+    "summary": "This association runs football in Eswatini. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Premier League of Eswatini",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:eth",
+    "kind": "association",
+    "name": "Ethiopia",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "ETH",
+    "depth": "listed",
+    "summary": "This association runs football in Ethiopia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Ethiopian Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:gab",
+    "kind": "association",
+    "name": "Gabon",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "GAB",
+    "depth": "listed",
+    "summary": "This association runs football in Gabon. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Gabon Championnat National D1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:gam",
+    "kind": "association",
+    "name": "Gambia",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "GAM",
+    "depth": "listed",
+    "summary": "This association runs football in Gambia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Championnat National D1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:gha",
+    "kind": "association",
+    "name": "Ghana",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "GHA",
+    "depth": "listed",
+    "summary": "This association runs football in Ghana. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Ghana Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:gui",
+    "kind": "association",
+    "name": "Guinea",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "GUI",
+    "depth": "listed",
+    "summary": "This association runs football in Guinea. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Guinée Championnat National",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:gnb",
+    "kind": "association",
+    "name": "Guinea-Bissau",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "GNB",
+    "depth": "listed",
+    "summary": "This association runs football in Guinea-Bissau. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Campeonato Nacional da Guiné-Bissau",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:civ",
+    "kind": "association",
+    "name": "Ivory Coast",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "CIV",
+    "depth": "listed",
+    "summary": "This association runs football in Ivory Coast. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Ligue 1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:ken",
+    "kind": "association",
+    "name": "Kenya",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "KEN",
+    "depth": "listed",
+    "summary": "This association runs football in Kenya. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Kenyan Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:les",
+    "kind": "association",
+    "name": "Lesotho",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "LES",
+    "depth": "listed",
+    "summary": "This association runs football in Lesotho. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Lesotho Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:lbr",
+    "kind": "association",
+    "name": "Liberia",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "LBR",
+    "depth": "listed",
+    "summary": "This association runs football in Liberia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "LFA First Division",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:lby",
+    "kind": "association",
+    "name": "Libya",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "LBY",
+    "depth": "listed",
+    "summary": "This association runs football in Libya. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Libyan Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:mad",
+    "kind": "association",
+    "name": "Madagascar",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "MAD",
+    "depth": "listed",
+    "summary": "This association runs football in Madagascar. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Malagasy Pro League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:mwi",
+    "kind": "association",
+    "name": "Malawi",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "MWI",
+    "depth": "listed",
+    "summary": "This association runs football in Malawi. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Super League of Malawi",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:mli",
+    "kind": "association",
+    "name": "Mali",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "MLI",
+    "depth": "listed",
+    "summary": "This association runs football in Mali. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Malian Première Division",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:mtn",
+    "kind": "association",
+    "name": "Mauritania",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "MTN",
+    "depth": "listed",
+    "summary": "This association runs football in Mauritania. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Super D1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:mri",
+    "kind": "association",
+    "name": "Mauritius",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "MRI",
+    "depth": "listed",
+    "summary": "This association runs football in Mauritius. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Mauritian Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:mar",
+    "kind": "association",
+    "name": "Morocco",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "MAR",
+    "depth": "listed",
+    "summary": "This association runs football in Morocco. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Botola",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:moz",
+    "kind": "association",
+    "name": "Mozambique",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "MOZ",
+    "depth": "listed",
+    "summary": "This association runs football in Mozambique. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Moçambola",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:nam",
+    "kind": "association",
+    "name": "Namibia",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "NAM",
+    "depth": "listed",
+    "summary": "This association runs football in Namibia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Namibia Premiership",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:nig",
+    "kind": "association",
+    "name": "Niger",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "NIG",
+    "depth": "listed",
+    "summary": "This association runs football in Niger. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Super Ligue",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:nga",
+    "kind": "association",
+    "name": "Nigeria",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "NGA",
+    "depth": "listed",
+    "summary": "This association runs football in Nigeria. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Nigeria Premier Football League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:rwa",
+    "kind": "association",
+    "name": "Rwanda",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "RWA",
+    "depth": "listed",
+    "summary": "This association runs football in Rwanda. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Rwanda Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:stp",
+    "kind": "association",
+    "name": "São Tomé and Príncipe",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "STP",
+    "depth": "listed",
+    "summary": "This association runs football in São Tomé and Príncipe. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "São Tomé and Príncipe Championship",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:sen",
+    "kind": "association",
+    "name": "Senegal",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "SEN",
+    "depth": "listed",
+    "summary": "This association runs football in Senegal. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Ligue 1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:sey",
+    "kind": "association",
+    "name": "Seychelles",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "SEY",
+    "depth": "listed",
+    "summary": "This association runs football in Seychelles. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Seychelles Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:sle",
+    "kind": "association",
+    "name": "Sierra Leone",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "SLE",
+    "depth": "listed",
+    "summary": "This association runs football in Sierra Leone. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Sierra Leone National Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:som",
+    "kind": "association",
+    "name": "Somalia",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "SOM",
+    "depth": "listed",
+    "summary": "This association runs football in Somalia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Somali National League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:rsa",
+    "kind": "association",
+    "name": "South Africa",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "RSA",
+    "depth": "listed",
+    "summary": "This association runs football in South Africa. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "South African Premiership",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:ssd",
+    "kind": "association",
+    "name": "South Sudan",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "SSD",
+    "depth": "listed",
+    "summary": "This association runs football in South Sudan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "South Sudan Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:sdn",
+    "kind": "association",
+    "name": "Sudan",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "SDN",
+    "depth": "listed",
+    "summary": "This association runs football in Sudan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Sudan Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:tan",
+    "kind": "association",
+    "name": "Tanzania",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "TAN",
+    "depth": "listed",
+    "summary": "This association runs football in Tanzania. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Tanzanian Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:tog",
+    "kind": "association",
+    "name": "Togo",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "TOG",
+    "depth": "listed",
+    "summary": "This association runs football in Togo. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Togolese Championnat National",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:tun",
+    "kind": "association",
+    "name": "Tunisia",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "TUN",
+    "depth": "listed",
+    "summary": "This association runs football in Tunisia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Tunisian Ligue Professionnelle 1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:uga",
+    "kind": "association",
+    "name": "Uganda",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "UGA",
+    "depth": "listed",
+    "summary": "This association runs football in Uganda. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Uganda Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:zam",
+    "kind": "association",
+    "name": "Zambia",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "ZAM",
+    "depth": "listed",
+    "summary": "This association runs football in Zambia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Zambia Super League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:zim",
+    "kind": "association",
+    "name": "Zimbabwe",
+    "parent": "conf:caf",
+    "confederation": "caf",
+    "fifaCode": "ZIM",
+    "depth": "listed",
+    "summary": "This association runs football in Zimbabwe. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Zimbabwe Premier Soccer League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_CAF_countries"
+    }
+  },
+  {
+    "id": "assoc:afg",
+    "kind": "association",
+    "name": "Afghanistan",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "AFG",
+    "depth": "listed",
+    "summary": "This association runs football in Afghanistan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Afghanistan Champions League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:aus",
+    "kind": "association",
+    "name": "Australia",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "AUS",
+    "depth": "listed",
+    "summary": "This association runs football in Australia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "A-League Men",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:bhr",
+    "kind": "association",
+    "name": "Bahrain",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "BHR",
+    "depth": "listed",
+    "summary": "This association runs football in Bahrain. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Bahraini Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:ban",
+    "kind": "association",
+    "name": "Bangladesh",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "BAN",
+    "depth": "listed",
+    "summary": "This association runs football in Bangladesh. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Bangladesh Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:bhu",
+    "kind": "association",
+    "name": "Bhutan",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "BHU",
+    "depth": "listed",
+    "summary": "This association runs football in Bhutan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Bhutan Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:bru",
+    "kind": "association",
+    "name": "Brunei",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "BRU",
+    "depth": "listed",
+    "summary": "This association runs football in Brunei. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Brunei Super League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:cam",
+    "kind": "association",
+    "name": "Cambodia",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "CAM",
+    "depth": "listed",
+    "summary": "This association runs football in Cambodia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Cambodian Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:chn",
+    "kind": "association",
+    "name": "China",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "CHN",
+    "depth": "listed",
+    "summary": "This association runs football in China. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Chinese Super League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:tpe",
+    "kind": "association",
+    "name": "Chinese Taipei",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "TPE",
+    "depth": "listed",
+    "summary": "This association runs football in Chinese Taipei. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Taiwan Football Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:prk",
+    "kind": "association",
+    "name": "North Korea",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "PRK",
+    "depth": "listed",
+    "summary": "This association runs football in North Korea. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "DPR Korea Premier Football League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:gum",
+    "kind": "association",
+    "name": "Guam",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "GUM",
+    "depth": "listed",
+    "summary": "This association runs football in Guam. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Guam Soccer League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:hkg",
+    "kind": "association",
+    "name": "Hong Kong",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "HKG",
+    "depth": "listed",
+    "summary": "This association runs football in Hong Kong. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Hong Kong Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:ind",
+    "kind": "association",
+    "name": "India",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "IND",
+    "depth": "listed",
+    "summary": "This association runs football in India. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Indian Super League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:idn",
+    "kind": "association",
+    "name": "Indonesia",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "IDN",
+    "depth": "listed",
+    "summary": "This association runs football in Indonesia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Super League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:irq",
+    "kind": "association",
+    "name": "Iraq",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "IRQ",
+    "depth": "listed",
+    "summary": "This association runs football in Iraq. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Iraq Stars League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:irn",
+    "kind": "association",
+    "name": "Iran",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "IRN",
+    "depth": "listed",
+    "summary": "This association runs football in Iran. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Persian Gulf Pro League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:jpn",
+    "kind": "association",
+    "name": "Japan",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "JPN",
+    "depth": "listed",
+    "summary": "This association runs football in Japan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "J1 League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:jor",
+    "kind": "association",
+    "name": "Jordan",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "JOR",
+    "depth": "listed",
+    "summary": "This association runs football in Jordan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Jordanian Pro League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:kor",
+    "kind": "association",
+    "name": "South Korea",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "KOR",
+    "depth": "listed",
+    "summary": "This association runs football in South Korea. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "K League 1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:kuw",
+    "kind": "association",
+    "name": "Kuwait",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "KUW",
+    "depth": "listed",
+    "summary": "This association runs football in Kuwait. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Kuwaiti Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:kgz",
+    "kind": "association",
+    "name": "Kyrgyzstan",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "KGZ",
+    "depth": "listed",
+    "summary": "This association runs football in Kyrgyzstan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Kyrgyz Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:lao",
+    "kind": "association",
+    "name": "Laos",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "LAO",
+    "depth": "listed",
+    "summary": "This association runs football in Laos. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Lao League 1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:lbn",
+    "kind": "association",
+    "name": "Lebanon",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "LBN",
+    "depth": "listed",
+    "summary": "This association runs football in Lebanon. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Lebanese Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:mac",
+    "kind": "association",
+    "name": "Macau",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "MAC",
+    "depth": "listed",
+    "summary": "This association runs football in Macau. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga de Elite",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:mas",
+    "kind": "association",
+    "name": "Malaysia",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "MAS",
+    "depth": "listed",
+    "summary": "This association runs football in Malaysia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Malaysia Super League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:mdv",
+    "kind": "association",
+    "name": "Maldives",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "MDV",
+    "depth": "listed",
+    "summary": "This association runs football in Maldives. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Dhivehi Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:mng",
+    "kind": "association",
+    "name": "Mongolia",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "MNG",
+    "depth": "listed",
+    "summary": "This association runs football in Mongolia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Mongolian Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:mya",
+    "kind": "association",
+    "name": "Myanmar",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "MYA",
+    "depth": "listed",
+    "summary": "This association runs football in Myanmar. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Myanmar National League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:nep",
+    "kind": "association",
+    "name": "Nepal",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "NEP",
+    "depth": "listed",
+    "summary": "This association runs football in Nepal. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Martyr's Memorial A-Division League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:oma",
+    "kind": "association",
+    "name": "Oman",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "OMA",
+    "depth": "listed",
+    "summary": "This association runs football in Oman. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Oman Professional League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:pak",
+    "kind": "association",
+    "name": "Pakistan",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "PAK",
+    "depth": "listed",
+    "summary": "This association runs football in Pakistan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Pakistan Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:ple",
+    "kind": "association",
+    "name": "Palestine",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "PLE",
+    "depth": "listed",
+    "summary": "This association runs football in Palestine. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "West Bank Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries",
+      "note": "The Gaza Strip has its own separate league."
+    }
+  },
+  {
+    "id": "assoc:phi",
+    "kind": "association",
+    "name": "Philippines",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "PHI",
+    "depth": "listed",
+    "summary": "This association runs football in Philippines. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Philippines Football League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:qat",
+    "kind": "association",
+    "name": "Qatar",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "QAT",
+    "depth": "listed",
+    "summary": "This association runs football in Qatar. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Qatar Stars League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:ksa",
+    "kind": "association",
+    "name": "Saudi Arabia",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "KSA",
+    "depth": "listed",
+    "summary": "This association runs football in Saudi Arabia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Saudi Pro League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:sgp",
+    "kind": "association",
+    "name": "Singapore",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "SGP",
+    "depth": "listed",
+    "summary": "This association runs football in Singapore. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Singapore Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:sri",
+    "kind": "association",
+    "name": "Sri Lanka",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "SRI",
+    "depth": "listed",
+    "summary": "This association runs football in Sri Lanka. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Sri Lanka Super League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:syr",
+    "kind": "association",
+    "name": "Syria",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "SYR",
+    "depth": "listed",
+    "summary": "This association runs football in Syria. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Syrian Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:tjk",
+    "kind": "association",
+    "name": "Tajikistan",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "TJK",
+    "depth": "listed",
+    "summary": "This association runs football in Tajikistan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Tajikistan Higher League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:tha",
+    "kind": "association",
+    "name": "Thailand",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "THA",
+    "depth": "listed",
+    "summary": "This association runs football in Thailand. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Thai League 1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:tls",
+    "kind": "association",
+    "name": "Timor-Leste",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "TLS",
+    "depth": "listed",
+    "summary": "This association runs football in Timor-Leste. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Liga Futebol Timor-Leste",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:tkm",
+    "kind": "association",
+    "name": "Turkmenistan",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "TKM",
+    "depth": "listed",
+    "summary": "This association runs football in Turkmenistan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Ýokary Liga",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:uae",
+    "kind": "association",
+    "name": "United Arab Emirates",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "UAE",
+    "depth": "listed",
+    "summary": "This association runs football in United Arab Emirates. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "UAE Pro League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:uzb",
+    "kind": "association",
+    "name": "Uzbekistan",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "UZB",
+    "depth": "listed",
+    "summary": "This association runs football in Uzbekistan. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Uzbekistan Super League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:vie",
+    "kind": "association",
+    "name": "Vietnam",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "VIE",
+    "depth": "listed",
+    "summary": "This association runs football in Vietnam. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "V.League 1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:yem",
+    "kind": "association",
+    "name": "Yemen",
+    "parent": "conf:afc",
+    "confederation": "afc",
+    "fifaCode": "YEM",
+    "depth": "listed",
+    "summary": "This association runs football in Yemen. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Yemeni League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_AFC_countries"
+    }
+  },
+  {
+    "id": "assoc:asa",
+    "kind": "association",
+    "name": "American Samoa",
+    "parent": "conf:ofc",
+    "confederation": "ofc",
+    "fifaCode": "ASA",
+    "depth": "listed",
+    "summary": "This association runs football in American Samoa. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "FFAS Senior League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_OFC_countries"
+    }
+  },
+  {
+    "id": "assoc:cok",
+    "kind": "association",
+    "name": "Cook Islands",
+    "parent": "conf:ofc",
+    "confederation": "ofc",
+    "fifaCode": "COK",
+    "depth": "listed",
+    "summary": "This association runs football in Cook Islands. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Cook Islands Round Cup",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_OFC_countries"
+    }
+  },
+  {
+    "id": "assoc:fij",
+    "kind": "association",
+    "name": "Fiji",
+    "parent": "conf:ofc",
+    "confederation": "ofc",
+    "fifaCode": "FIJ",
+    "depth": "listed",
+    "summary": "This association runs football in Fiji. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Fiji Premier League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_OFC_countries"
+    }
+  },
+  {
+    "id": "assoc:ncl",
+    "kind": "association",
+    "name": "New Caledonia",
+    "parent": "conf:ofc",
+    "confederation": "ofc",
+    "fifaCode": "NCL",
+    "depth": "listed",
+    "summary": "This association runs football in New Caledonia. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "New Caledonia Super Ligue",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_OFC_countries"
+    }
+  },
+  {
+    "id": "assoc:nzl",
+    "kind": "association",
+    "name": "New Zealand",
+    "parent": "conf:ofc",
+    "confederation": "ofc",
+    "fifaCode": "NZL",
+    "depth": "listed",
+    "summary": "This association runs football in New Zealand. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "New Zealand National League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_OFC_countries"
+    }
+  },
+  {
+    "id": "assoc:png",
+    "kind": "association",
+    "name": "Papua New Guinea",
+    "parent": "conf:ofc",
+    "confederation": "ofc",
+    "fifaCode": "PNG",
+    "depth": "listed",
+    "summary": "This association runs football in Papua New Guinea. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Papua New Guinea Premier Soccer League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_OFC_countries"
+    }
+  },
+  {
+    "id": "assoc:sam",
+    "kind": "association",
+    "name": "Samoa",
+    "parent": "conf:ofc",
+    "confederation": "ofc",
+    "fifaCode": "SAM",
+    "depth": "listed",
+    "summary": "This association runs football in Samoa. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Samoa National League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_OFC_countries"
+    }
+  },
+  {
+    "id": "assoc:sol",
+    "kind": "association",
+    "name": "Solomon Islands",
+    "parent": "conf:ofc",
+    "confederation": "ofc",
+    "fifaCode": "SOL",
+    "depth": "listed",
+    "summary": "This association runs football in Solomon Islands. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Solomon Islands S-League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_OFC_countries"
+    }
+  },
+  {
+    "id": "assoc:tah",
+    "kind": "association",
+    "name": "Tahiti",
+    "parent": "conf:ofc",
+    "confederation": "ofc",
+    "fifaCode": "TAH",
+    "depth": "listed",
+    "summary": "This association runs football in Tahiti. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Tahiti Ligue 1",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_OFC_countries"
+    }
+  },
+  {
+    "id": "assoc:tga",
+    "kind": "association",
+    "name": "Tonga",
+    "parent": "conf:ofc",
+    "confederation": "ofc",
+    "fifaCode": "TGA",
+    "depth": "listed",
+    "summary": "This association runs football in Tonga. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "Tonga Major League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_OFC_countries"
+    }
+  },
+  {
+    "id": "assoc:van",
+    "kind": "association",
+    "name": "Vanuatu",
+    "parent": "conf:ofc",
+    "confederation": "ofc",
+    "fifaCode": "VAN",
+    "depth": "listed",
+    "summary": "This association runs football in Vanuatu. It picks the national teams and oversees the country's leagues and cups.",
+    "topDivision": {
+      "value": "VFF Champions League",
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/List_of_top-division_football_clubs_in_OFC_countries"
+    }
+  }
+]

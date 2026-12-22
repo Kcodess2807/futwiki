@@ -2,8 +2,9 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import type { AtlasNode, Kind } from "../src/types.ts";
+import { clubs } from "./clubs.ts";
 
-const NODE_FILES = ["bodies", "confederations", "competitions", "associations", "leagues", "clubs"];
+const NODE_FILES = ["bodies", "confederations", "competitions", "associations", "leagues"];
 
 const TEXT: Record<Kind, string[]> = {
   body: [],
@@ -15,7 +16,7 @@ const TEXT: Record<Kind, string[]> = {
 const FACTS: Record<Kind, string[]> = {
   body: ["members", "founded"],
   confederation: ["members", "fifaMembers"],
-  association: ["topDivision", "status"],
+  association: ["topDivision"],
   competition: ["founded", "format", "frequency", "fieldSize", "holder", "howToQualify"],
   club: ["fullName", "city", "founded", "stadium", "colours", "titles", "rival"],
 };
@@ -49,6 +50,8 @@ export function validate(nodes: AtlasNode[]): { errors: string[]; gaps: Gap[] } 
 
     const facts = [...FACTS[n.kind]];
     if (n.kind === "competition" && n.scope === "domestic" && n.form === "league") facts.push("movement");
+    if (n.kind === "competition" && n.scope === "domestic" && n.form === "cup") facts.push("reward");
+    if (rec.restriction) facts.push("restriction");
     for (const f of facts) {
       const fact = rec[f];
       if (fact === undefined) { bad(`missing ${f} (use null if unknown)`); continue; }
@@ -67,7 +70,7 @@ export function validate(nodes: AtlasNode[]): { errors: string[]; gaps: Gap[] } 
     if (n.kind === "competition" && n.resultStatus === "disputed" && !n.holder?.note) bad("disputed holder needs a note");
 
     const refs: [string, unknown][] = [
-      ["parent", n.parent], ["organiser", rec.organiser], ["country", rec.country],
+      ["parent", n.parent], ["organiser", rec.organiser], ["country", n.kind === "competition" ? rec.country : null],
       ["leagueCountry", rec.leagueCountry], ["holder", rec.holder?.value?.node], ["rival", rec.rival?.value?.node],
     ];
     for (const [f, ref] of refs) if (ref != null && !byId.has(ref as string)) bad(`${f} points to missing node "${ref}"`);
@@ -96,6 +99,13 @@ export function validate(nodes: AtlasNode[]): { errors: string[]; gaps: Gap[] } 
       if (c.fifaMembers && got !== c.fifaMembers.value) errors.push(`${c.id}: ${got} associations, expected ${c.fifaMembers.value}`);
     }
   }
+
+  // Every top flight holds as many clubs as its own card says.
+  for (const l of nodes)
+    if (l.kind === "competition" && l.tier === 1) {
+      const got = nodes.filter((n) => n.kind === "club" && n.parent === l.id).length;
+      if (got !== l.fieldSize?.value) errors.push(`${l.id}: ${got} clubs, expected ${l.fieldSize?.value}`);
+    }
   return { errors, gaps };
 }
 
@@ -103,7 +113,7 @@ export function loadNodes(): AtlasNode[] {
   return NODE_FILES.flatMap((f) => {
     const url = new URL(`../data/${f}.json`, import.meta.url);
     return existsSync(url) ? JSON.parse(readFileSync(url, "utf8")) : [];
-  });
+  }).concat(clubs());
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

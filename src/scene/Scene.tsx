@@ -54,11 +54,13 @@ function Flight() {
 
 const RANK: Record<Role, number> = { selected: 0, child: 1, pillar: 1, ancestor: 2, sibling: 3 };
 const MAX_LABELS = 40;
+/** Among equals, countries covered in depth get their label first. */
+const minor = (id: string) => { const n = graph.byId.get(id)!; return n.kind === "association" && n.depth === "listed" ? 1 : 0; };
 
 /** Moves the HTML labels each frame and hides any that would overlap a more important one. */
 function LabelDriver() {
   const selected = useAtlas((s) => s.selected);
-  const order = useMemo(() => [...visibleSet(graph, selected)].sort((a, b) => RANK[a[1]] - RANK[b[1]]), [selected]);
+  const order = useMemo(() => [...visibleSet(graph, selected)].sort((a, b) => RANK[a[1]] - RANK[b[1]] || minor(a[0]) - minor(b[0])), [selected]);
   const v = useMemo(() => new THREE.Vector3(), []);
   useFrame(({ camera, size }) => {
     const taken: [number, number, number, number][] = [];

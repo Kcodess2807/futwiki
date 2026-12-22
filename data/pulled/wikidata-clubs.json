@@ -1,0 +1,4218 @@
+{
+ "pulled": "2026-12-22",
+ "clubs": {
+  "Q9617": {
+   "founded": [
+    1886
+   ],
+   "city": [
+    "London"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Emirates Stadium",
+     "id": "Q163995",
+     "since": "2006-07-22",
+     "capacity": 60338,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q18711": {
+   "founded": [
+    1874
+   ],
+   "city": [
+    "Aston"
+   ],
+   "colours": [
+    "#800032",
+    "#B2FFFF",
+    "#77B5FE",
+    "#007FFF"
+   ],
+   "venues": [
+    {
+     "name": "Villa Park",
+     "id": "Q175339",
+     "since": null,
+     "capacity": 42640,
+     "capacityDate": "2021-01-01"
+    }
+   ]
+  },
+  "Q19568": {
+   "founded": [
+    1899
+   ],
+   "city": [
+    "Bournemouth"
+   ],
+   "colours": [
+    "#FF0000",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Dean Court",
+     "id": "Q619094",
+     "since": null,
+     "capacity": 12000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q19571": {
+   "founded": [
+    1889
+   ],
+   "city": [
+    "London"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Griffin Park",
+     "id": "Q1546623",
+     "since": null,
+     "capacity": 14863,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q19453": {
+   "founded": [
+    1901
+   ],
+   "city": [
+    "Brighton and Hove"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Brighton Community Stadium",
+     "id": "Q619409",
+     "since": null,
+     "capacity": 31800,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q9616": {
+   "founded": [
+    1905
+   ],
+   "city": [
+    "London"
+   ],
+   "colours": [
+    "#002366"
+   ],
+   "venues": [
+    {
+     "name": "Stamford Bridge",
+     "id": "Q171458",
+     "since": null,
+     "capacity": 41875,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q19580": {
+   "founded": [
+    1883
+   ],
+   "city": [
+    "Coventry"
+   ],
+   "colours": [
+    "#B2FFFF",
+    "#77B5FE",
+    "#007FFF"
+   ],
+   "venues": [
+    {
+     "name": "Coventry Building Society Arena",
+     "id": "Q842077",
+     "since": null,
+     "capacity": 32609,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q19467": {
+   "founded": [
+    1905
+   ],
+   "city": [
+    "London"
+   ],
+   "colours": [
+    "#FF0000",
+    "#0000FF"
+   ],
+   "venues": [
+    {
+     "name": "Selhurst Park",
+     "id": "Q1066373",
+     "since": "1924-01-01",
+     "capacity": 26255,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q5794": {
+   "founded": [
+    1878
+   ],
+   "city": [
+    "Liverpool"
+   ],
+   "colours": [
+    "#002366"
+   ],
+   "venues": [
+    {
+     "name": "Hill Dickinson Stadium",
+     "id": "Q29347805",
+     "since": null,
+     "capacity": 52769,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q18708": {
+   "founded": [
+    1879
+   ],
+   "city": [
+    "London"
+   ],
+   "colours": [
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Craven Cottage",
+     "id": "Q318043",
+     "since": null,
+     "capacity": 25700,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q19477": {
+   "founded": [
+    1904
+   ],
+   "city": [
+    "Kingston upon Hull"
+   ],
+   "colours": [
+    "#FFBF00",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "MKM Stadium",
+     "id": "Q630160",
+     "since": null,
+     "capacity": 25400,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q9653": {
+   "founded": [
+    1878
+   ],
+   "city": [
+    "Ipswich"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Portman Road",
+     "id": "Q619558",
+     "since": null,
+     "capacity": 30311,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1128631": {
+   "founded": [
+    1919
+   ],
+   "city": [
+    "Leeds"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF",
+    "#FFFF00"
+   ],
+   "venues": [
+    {
+     "name": "Elland Road",
+     "id": "Q619505",
+     "since": null,
+     "capacity": 37792,
+     "capacityDate": "2021-01-01"
+    }
+   ]
+  },
+  "Q1130849": {
+   "founded": [
+    1892
+   ],
+   "city": [
+    "Liverpool"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Anfield",
+     "id": "Q45671",
+     "since": null,
+     "capacity": 61276,
+     "capacityDate": "2024-01-01"
+    }
+   ]
+  },
+  "Q50602": {
+   "founded": [
+    1894
+   ],
+   "city": [
+    "Manchester"
+   ],
+   "colours": [
+    "#007FFF",
+    "#FFFFFF",
+    "#B2FFFF",
+    "#77B5FE"
+   ],
+   "venues": [
+    {
+     "name": "Etihad Stadium",
+     "id": "Q48159",
+     "since": null,
+     "capacity": 61038,
+     "capacityDate": "2026-01-01"
+    }
+   ]
+  },
+  "Q18656": {
+   "founded": [
+    1878
+   ],
+   "city": [
+    "Manchester"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Old Trafford",
+     "id": "Q83457",
+     "since": null,
+     "capacity": 75731,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q18716": {
+   "founded": [
+    1892
+   ],
+   "city": [
+    "Newcastle upon Tyne"
+   ],
+   "colours": [
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "St James’ Park",
+     "id": "Q191774",
+     "since": null,
+     "capacity": 52305,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q19490": {
+   "founded": [
+    1865
+   ],
+   "city": [
+    "West Bridgford"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "City Ground",
+     "id": "Q593446",
+     "since": null,
+     "capacity": 30404,
+     "capacityDate": "2023-01-01"
+    }
+   ]
+  },
+  "Q18739": {
+   "founded": [
+    1879
+   ],
+   "city": [
+    "Sunderland"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Stadium of Light",
+     "id": "Q31969",
+     "since": null,
+     "capacity": 48339,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q18741": {
+   "founded": [
+    1882
+   ],
+   "city": [
+    "London Borough of Haringey"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Tottenham Hotspur Stadium",
+     "id": "Q55074091",
+     "since": "2019-04-03",
+     "capacity": 62850,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q8687": {
+   "founded": [
+    1898
+   ],
+   "city": [
+    "Ibaigane Palace"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "San Mamés Stadium",
+     "id": "Q182864",
+     "since": "2013-09-16",
+     "capacity": 53289,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q8701": {
+   "founded": [
+    1903
+   ],
+   "city": [
+    "Madrid"
+   ],
+   "colours": [
+    "#FF0000",
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Metropolitano Stadium",
+     "id": "Q1369687",
+     "since": "2017-01-01",
+     "capacity": 70813,
+     "capacityDate": "2026-01-01"
+    }
+   ]
+  },
+  "Q10286": {
+   "founded": [
+    1920
+   ],
+   "city": [
+    "Pamplona"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "El Sadar Stadium",
+     "id": "Q735783",
+     "since": null,
+     "capacity": 23576,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q223620": {
+   "founded": [
+    1921
+   ],
+   "city": [
+    "Vitoria-Gasteiz"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Mendizorrotza Stadium",
+     "id": "Q1369390",
+     "since": null,
+     "capacity": 19840,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q7156": {
+   "founded": [
+    1899
+   ],
+   "city": [
+    "Barcelona"
+   ],
+   "colours": [
+    "#FF0000",
+    "#0000FF"
+   ],
+   "venues": [
+    {
+     "name": "Camp Nou",
+     "id": "Q159848",
+     "since": "2025-11-22",
+     "capacity": 105000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q8723": {
+   "founded": [
+    1907
+   ],
+   "city": [
+    "Seville"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estadio Benito Villamarín",
+     "id": "Q126844",
+     "since": null,
+     "capacity": 60721,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q8749": {
+   "founded": [
+    1923
+   ],
+   "city": [
+    "Vigo"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Abanca Balaídos Stadium",
+     "id": "Q1326578",
+     "since": null,
+     "capacity": 31000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q8760": {
+   "founded": [
+    1906
+   ],
+   "city": [
+    "A Coruña"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estadio Municipal de Abanca Riazor",
+     "id": "Q22130",
+     "since": null,
+     "capacity": 32490,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q10512": {
+   "founded": [
+    1923
+   ],
+   "city": [
+    "Elche"
+   ],
+   "colours": [
+    "#00FF00",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Estadio Manuel Martínez Valero",
+     "id": "Q953600",
+     "since": null,
+     "capacity": 31388,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q8780": {
+   "founded": [
+    1900
+   ],
+   "city": [
+    "Cornellà de Llobregat"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "RCDE Stadium",
+     "id": "Q473223",
+     "since": null,
+     "capacity": 40500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q8806": {
+   "founded": [
+    1983
+   ],
+   "city": [
+    "Getafe"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Estadio Coliseum",
+     "id": "Q929109",
+     "since": null,
+     "capacity": 16500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q8823": {
+   "founded": [
+    1909,
+    1939
+   ],
+   "city": [
+    "Valencia"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estadi Ciutat de València",
+     "id": "Q1122715",
+     "since": null,
+     "capacity": 26354,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q8857": {
+   "founded": [
+    1904
+   ],
+   "city": [
+    "Málaga"
+   ],
+   "colours": [
+    "#FFFFFF",
+    "#B2FFFF",
+    "#77B5FE",
+    "#007FFF"
+   ],
+   "venues": [
+    {
+     "name": "La Rosaleda Stadium",
+     "id": "Q695879",
+     "since": null,
+     "capacity": 30778,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q12236": {
+   "founded": [
+    1913
+   ],
+   "city": [
+    "Santander"
+   ],
+   "colours": [
+    "#00FF00"
+   ],
+   "venues": [
+    {
+     "name": "Campos de Sport de El Sardinero",
+     "id": "Q195391",
+     "since": null,
+     "capacity": 23051,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q10300": {
+   "founded": [
+    1924
+   ],
+   "city": [
+    "Madrid"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Campo de Fútbol de Vallecas",
+     "id": "Q983806",
+     "since": null,
+     "capacity": 14708,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q8682": {
+   "founded": [
+    1902
+   ],
+   "city": [
+    "Madrid"
+   ],
+   "colours": [
+    "#800080",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Bernabéu",
+     "id": "Q164027",
+     "since": null,
+     "capacity": 83186,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q10315": {
+   "founded": [
+    1909
+   ],
+   "city": [
+    "San Sebastián"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Anoeta Stadium",
+     "id": "Q917845",
+     "since": "1993-08-13",
+     "capacity": 42247,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q10329": {
+   "founded": [
+    1890,
+    1905
+   ],
+   "city": [
+    "Seville"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Ramón Sánchez Pizjuán Stadium",
+     "id": "Q275429",
+     "since": null,
+     "capacity": 43751,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q10333": {
+   "founded": [
+    1919
+   ],
+   "city": [
+    "Valencia"
+   ],
+   "colours": [
+    "#FFFFFF",
+    "#000000",
+    "#FFA500"
+   ],
+   "venues": [
+    {
+     "name": "Mestalla Stadium",
+     "id": "Q202762",
+     "since": "1923-05-20",
+     "capacity": 49430,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q12297": {
+   "founded": [
+    1923
+   ],
+   "city": [
+    "Vila-real"
+   ],
+   "colours": [
+    "#FFFF00"
+   ],
+   "venues": [
+    {
+     "name": "Estadio de la Cerámica",
+     "id": "Q741157",
+     "since": null,
+     "capacity": 23173,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q104770": {
+   "founded": [
+    1948
+   ],
+   "city": [
+    "Cologne"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "RheinEnergie Stadion",
+     "id": "Q151893",
+     "since": null,
+     "capacity": 46195,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q141971": {
+   "founded": [
+    1966
+   ],
+   "city": [
+    "Berlin"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Stadion An der Alten Försterei",
+     "id": "Q749172",
+     "since": null,
+     "capacity": 21704,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q105254": {
+   "founded": [
+    1905
+   ],
+   "city": [
+    "Mainz"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Mewa Arena",
+     "id": "Q392494",
+     "since": null,
+     "capacity": 34034,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q104761": {
+   "founded": [
+    1904
+   ],
+   "city": [
+    "Leverkusen"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "BayArena",
+     "id": "Q156630",
+     "since": null,
+     "capacity": 30210,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q41420": {
+   "founded": [
+    1909
+   ],
+   "city": [
+    "Dortmund"
+   ],
+   "colours": [
+    "#FFFF00"
+   ],
+   "venues": [
+    {
+     "name": "Westfalenstadion",
+     "id": "Q150928",
+     "since": null,
+     "capacity": 81359,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q101959": {
+   "founded": [
+    1900
+   ],
+   "city": [
+    "Mönchengladbach"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "ista-Borussia-Park",
+     "id": "Q154074",
+     "since": null,
+     "capacity": 59749,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q38245": {
+   "founded": [
+    1899
+   ],
+   "city": [
+    "Frankfurt"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Waldstadion",
+     "id": "Q157273",
+     "since": "1925-05-21",
+     "capacity": 51500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q15755": {
+   "founded": [
+    1907
+   ],
+   "city": [
+    "Augsburg"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "WWK Arena",
+     "id": "Q167418",
+     "since": null,
+     "capacity": 30660,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q15789": {
+   "founded": [
+    1900
+   ],
+   "city": [
+    "Munich"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Allianz Arena",
+     "id": "Q127429",
+     "since": "2005-07-26",
+     "capacity": 75024,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q32494": {
+   "founded": [
+    1904
+   ],
+   "city": [
+    "Gelsenkirchen"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Arena AufSchalke",
+     "id": "Q150961",
+     "since": null,
+     "capacity": 62271,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q51974": {
+   "founded": [
+    1887
+   ],
+   "city": [
+    "Hamburg"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Volksparkstadion",
+     "id": "Q150933",
+     "since": null,
+     "capacity": 57000,
+     "capacityDate": null
+    },
+    {
+     "name": "Volksparkstadion",
+     "id": "Q150933",
+     "since": null,
+     "capacity": 51500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q702455": {
+   "founded": [
+    2009
+   ],
+   "city": [
+    "Leipzig"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Red Bull Arena",
+     "id": "Q210466",
+     "since": null,
+     "capacity": 42000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q106394": {
+   "founded": [
+    1904
+   ],
+   "city": [
+    "Freiburg im Breisgau"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Europa-Park-Stadion",
+     "id": "Q64586775",
+     "since": null,
+     "capacity": 34700,
+     "capacityDate": null
+    },
+    {
+     "name": "Dreisamstadion",
+     "id": "Q311458",
+     "since": null,
+     "capacity": 24000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q160532": {
+   "founded": [
+    1907
+   ],
+   "city": [
+    "Paderborn"
+   ],
+   "colours": [
+    "#0000FF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Home Deluxe Arena",
+     "id": "Q567402",
+     "since": null,
+     "capacity": 15000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q692691": {
+   "founded": [
+    1907
+   ],
+   "city": [
+    "Spiesen-Elversberg"
+   ],
+   "colours": [
+    "#FFD700",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Waldstadion an der Kaiserlinde",
+     "id": "Q474858",
+     "since": null,
+     "capacity": 10000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q51976": {
+   "founded": [
+    1899
+   ],
+   "city": [
+    "Bremen"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Weserstadion",
+     "id": "Q154475",
+     "since": null,
+     "capacity": 42500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q22707": {
+   "founded": [
+    1899
+   ],
+   "city": [
+    "Sinsheim"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "SNP Arena",
+     "id": "Q129870",
+     "since": null,
+     "capacity": 30150,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q4512": {
+   "founded": [
+    1893
+   ],
+   "city": [
+    "Stuttgart"
+   ],
+   "colours": [
+    "#FF0000"
+   ],
+   "venues": [
+    {
+     "name": "MHPArena",
+     "id": "Q152349",
+     "since": null,
+     "capacity": 60058,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1543": {
+   "founded": [
+    1899
+   ],
+   "city": [
+    "Milan"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Giuseppe Meazza Stadium",
+     "id": "Q133566",
+     "since": null,
+     "capacity": 75817,
+     "capacityDate": "2022-09-25"
+    }
+   ]
+  },
+  "Q289482": {
+   "founded": [
+    1912,
+    2004,
+    2015
+   ],
+   "city": [
+    "Monza"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Stadio Brianteo",
+     "id": "Q1851616",
+     "since": null,
+     "capacity": 17102,
+     "capacityDate": "2024-03-01"
+    }
+   ]
+  },
+  "Q2052": {
+   "founded": [
+    1926,
+    2002
+   ],
+   "city": [
+    "Florence"
+   ],
+   "colours": [
+    "#800080",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Stadio Artemio Franchi",
+     "id": "Q270474",
+     "since": null,
+     "capacity": 43325,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q2739": {
+   "founded": [
+    1927
+   ],
+   "city": [
+    "Rome"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFF00"
+   ],
+   "venues": [
+    {
+     "name": "Stadio Olimpico",
+     "id": "Q159884",
+     "since": null,
+     "capacity": 70634,
+     "capacityDate": "2018-01-01"
+    }
+   ]
+  },
+  "Q1886": {
+   "founded": [
+    1907,
+    1920
+   ],
+   "city": [
+    "Bergamo"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stadio Atleti Azzurri d'Italia",
+     "id": "Q780526",
+     "since": null,
+     "capacity": 24950,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1893": {
+   "founded": [
+    1909,
+    1993
+   ],
+   "city": [
+    "Bologna"
+   ],
+   "colours": [
+    "#808080",
+    "#FF0000",
+    "#0000FF"
+   ],
+   "venues": [
+    {
+     "name": "Stadio Renato Dall'Ara",
+     "id": "Q757182",
+     "since": null,
+     "capacity": 36462,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1900": {
+   "founded": [
+    1920
+   ],
+   "city": [
+    "CRAI Sport Center"
+   ],
+   "colours": [
+    "#FF0000",
+    "#0000FF"
+   ],
+   "venues": [
+    {
+     "name": "Unipol Domus",
+     "id": "Q30880646",
+     "since": "2017-09-10",
+     "capacity": 16416,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1120838": {
+   "founded": [
+    1907
+   ],
+   "city": [
+    "Como"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stadio Giuseppe Sinigaglia",
+     "id": "Q115372",
+     "since": null,
+     "capacity": 13602,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q631": {
+   "founded": [
+    1908
+   ],
+   "city": [
+    "Milan"
+   ],
+   "colours": [
+    "#0000FF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Giuseppe Meazza Stadium",
+     "id": "Q133566",
+     "since": null,
+     "capacity": 75817,
+     "capacityDate": "2022-09-25"
+    }
+   ]
+  },
+  "Q845043": {
+   "founded": [
+    1928
+   ],
+   "city": [
+    "Frosinone"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFF00"
+   ],
+   "venues": [
+    {
+     "name": "Benito Stirpe Stadium",
+     "id": "Q29655396",
+     "since": "2017-01-01",
+     "capacity": 16227,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q2074": {
+   "founded": [
+    1893
+   ],
+   "city": [
+    "Genoa"
+   ],
+   "colours": [
+    "#FF0000",
+    "#0000FF"
+   ],
+   "venues": [
+    {
+     "name": "Stadio Luigi Ferraris",
+     "id": "Q271568",
+     "since": null,
+     "capacity": 33205,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1422": {
+   "founded": [
+    1897
+   ],
+   "city": [
+    "Turin"
+   ],
+   "colours": [
+    "#FFC0DB",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Juventus Stadium",
+     "id": "Q62149",
+     "since": "2011-01-01",
+     "capacity": 41700,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q2693": {
+   "founded": [
+    1913,
+    1969,
+    1970,
+    2004,
+    2015
+   ],
+   "city": [
+    "Parma"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stadio Ennio Tardini",
+     "id": "Q610546",
+     "since": null,
+     "capacity": 22352,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q2609": {
+   "founded": [
+    1900
+   ],
+   "city": [
+    "Formello"
+   ],
+   "colours": [
+    "#000080",
+    "#FFFFFF",
+    "#B2FFFF",
+    "#77B5FE",
+    "#007FFF"
+   ],
+   "venues": [
+    {
+     "name": "Stadio Olimpico",
+     "id": "Q159884",
+     "since": null,
+     "capacity": 70634,
+     "capacityDate": "2018-01-01"
+    }
+   ]
+  },
+  "Q2641": {
+   "founded": [
+    1926,
+    2004
+   ],
+   "city": [
+    "Naples"
+   ],
+   "colours": [
+    "#FFFFFF",
+    "#B2FFFF",
+    "#77B5FE",
+    "#007FFF"
+   ],
+   "venues": [
+    {
+     "name": "Stadio Diego Armando Maradona",
+     "id": "Q82709",
+     "since": null,
+     "capacity": 54726,
+     "capacityDate": "2019-01-01"
+    }
+   ]
+  },
+  "Q2768": {
+   "founded": [
+    2005
+   ],
+   "city": [
+    "Turin"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stadio Olimpico Grande Torino",
+     "id": "Q214629",
+     "since": null,
+     "capacity": 28177,
+     "capacityDate": "2024-01-01"
+    }
+   ]
+  },
+  "Q13391": {
+   "founded": [
+    1908,
+    1923,
+    1927,
+    1932,
+    1934
+   ],
+   "city": [
+    "Lecce"
+   ],
+   "colours": [
+    "#000080",
+    "#FF0000",
+    "#FFFF00"
+   ],
+   "venues": [
+    {
+     "name": "Stadio Via del Mare",
+     "id": "Q684727",
+     "since": null,
+     "capacity": 31461,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q8603": {
+   "founded": [
+    1920,
+    1974
+   ],
+   "city": [
+    "Sassuolo"
+   ],
+   "colours": [
+    "#00FF00",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Mapei Stadium - Città del Tricolore",
+     "id": "Q1887221",
+     "since": "2013-01-01",
+     "capacity": 21525,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q2798": {
+   "founded": [
+    1896
+   ],
+   "city": [
+    "Udine"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stadio Friuli",
+     "id": "Q640031",
+     "since": null,
+     "capacity": 25312,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q501245": {
+   "founded": [
+    1907
+   ],
+   "city": [
+    "Venice"
+   ],
+   "colours": [
+    "#00FF00",
+    "#000000",
+    "#FFA500"
+   ],
+   "venues": [
+    {
+     "name": "Stadio Pierluigi Penzo",
+     "id": "Q588926",
+     "since": null,
+     "capacity": 10500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q182876": {
+   "founded": [
+    1905
+   ],
+   "city": [
+    "Auxerre"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stade de l'Abbé-Deschamps",
+     "id": "Q1347183",
+     "since": null,
+     "capacity": 18541,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q180305": {
+   "founded": [
+    1924
+   ],
+   "city": [
+    "Commune of Monaco"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Stade Louis II",
+     "id": "Q318851",
+     "since": null,
+     "capacity": 18523,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q845137": {
+   "founded": [
+    1919
+   ],
+   "city": [
+    "Angers"
+   ],
+   "colours": [
+    "#FFD700",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Stade Raymond Kopa",
+     "id": "Q387213",
+     "since": null,
+     "capacity": 18000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q501693": {
+   "founded": [
+    1986
+   ],
+   "city": [
+    "Troyes"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stade de l'Aube",
+     "id": "Q2001732",
+     "since": null,
+     "capacity": 20400,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q48911": {
+   "founded": [
+    1926
+   ],
+   "city": [
+    "Lorient"
+   ],
+   "colours": [
+    "#000000",
+    "#FFA500"
+   ],
+   "venues": [
+    {
+     "name": "Stade du Moustoir",
+     "id": "Q39189",
+     "since": null,
+     "capacity": 18970,
+     "capacityDate": null
+    },
+    {
+     "name": "Stade du Moustoir",
+     "id": "Q39189",
+     "since": null,
+     "capacity": 18500,
+     "capacityDate": null
+    },
+    {
+     "name": "Stade du Moustoir",
+     "id": "Q39189",
+     "since": null,
+     "capacity": 19010,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q328658": {
+   "founded": [
+    1884
+   ],
+   "city": [
+    "Le Havre"
+   ],
+   "colours": [
+    "#000080",
+    "#77B5FE",
+    "#007FFF",
+    "#B2FFFF"
+   ],
+   "venues": [
+    {
+     "name": "Stade Océane",
+     "id": "Q219462",
+     "since": null,
+     "capacity": 33000,
+     "capacityDate": null
+    },
+    {
+     "name": "Stade Océane",
+     "id": "Q219462",
+     "since": null,
+     "capacity": 25178,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q210864": {
+   "founded": [
+    1985
+   ],
+   "city": [
+    "Le Mans"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "stade Marie-Marvingt",
+     "id": "Q1862372",
+     "since": null,
+     "capacity": 25000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q19516": {
+   "founded": [
+    1944
+   ],
+   "city": [
+    "domaine de Luchin"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Pierre Mauroy Stadium",
+     "id": "Q1410402",
+     "since": null,
+     "capacity": 50000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q185163": {
+   "founded": [
+    1904
+   ],
+   "city": [
+    "Nice"
+   ],
+   "colours": [
+    "#FF0000"
+   ],
+   "venues": [
+    {
+     "name": "Allianz Riviera",
+     "id": "Q127372",
+     "since": null,
+     "capacity": 36178,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q704": {
+   "founded": [
+    1950
+   ],
+   "city": [
+    "siège de l'Olympique lyonnais"
+   ],
+   "colours": [
+    "#FF0000",
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Parc Olympique Lyonnais",
+     "id": "Q8507",
+     "since": "2016-01-01",
+     "capacity": 59286,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q132885": {
+   "founded": [
+    1899
+   ],
+   "city": [
+    "Marseille",
+    "Centre d'entraînement Robert Louis-Dreyfus"
+   ],
+   "colours": [
+    "#77B5FE",
+    "#007FFF",
+    "#FFFFFF",
+    "#B2FFFF"
+   ],
+   "venues": [
+    {
+     "name": "Stade Vélodrome",
+     "id": "Q202150",
+     "since": null,
+     "capacity": 67394,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1051013": {
+   "founded": [
+    1969
+   ],
+   "city": [
+    "Paris",
+    "Orly"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stade Charléty",
+     "id": "Q541391",
+     "since": null,
+     "capacity": 20000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q483020": {
+   "founded": [
+    1970
+   ],
+   "city": [
+    "Paris"
+   ],
+   "colours": [
+    "#000080",
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Parc des Princes",
+     "id": "Q193431",
+     "since": null,
+     "capacity": 47930,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q126334": {
+   "founded": [
+    1906
+   ],
+   "city": [
+    "Strasbourg"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stade de la Meinau",
+     "id": "Q374883",
+     "since": null,
+     "capacity": 26109,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q191843": {
+   "founded": [
+    1906
+   ],
+   "city": [
+    "Lens",
+    "Avion"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stade Bollaert-Delelis",
+     "id": "Q854122",
+     "since": null,
+     "capacity": 38223,
+     "capacityDate": "2025-01-01"
+    }
+   ]
+  },
+  "Q218372": {
+   "founded": [
+    1950
+   ],
+   "city": [
+    "Brest"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stade Francis-Le Blé",
+     "id": "Q1432517",
+     "since": null,
+     "capacity": 15097,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q19509": {
+   "founded": [
+    1901
+   ],
+   "city": [
+    "Centre d'entraînement Henri-Guérin"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Roazhon Park",
+     "id": "Q1121760",
+     "since": null,
+     "capacity": 31127,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q19518": {
+   "founded": [
+    1970
+   ],
+   "city": [
+    "Toulouse"
+   ],
+   "colours": [
+    "#7F00FF"
+   ],
+   "venues": [
+    {
+     "name": "Stadium Municipal",
+     "id": "Q738044",
+     "since": null,
+     "capacity": 33150,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q2410944": {
+   "founded": [
+    1974
+   ],
+   "city": [
+    "Viseu"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio do Fontelo",
+     "id": "Q1369675",
+     "since": null,
+     "capacity": 6912,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q216459": {
+   "founded": [
+    1910
+   ],
+   "city": [
+    "Funchal"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio da Madeira",
+     "id": "Q1370765",
+     "since": null,
+     "capacity": 5200,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q740637": {
+   "founded": [
+    1927
+   ],
+   "city": [
+    "Ponta Delgada"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio de São Miguel",
+     "id": "Q3514858",
+     "since": null,
+     "capacity": 12500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q838134": {
+   "founded": [
+    1932
+   ],
+   "city": [
+    "Amadora"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio José Gomes",
+     "id": "Q3059095",
+     "since": null,
+     "capacity": 9288,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q216503": {
+   "founded": [
+    1910
+   ],
+   "city": [
+    "Funchal"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio do Marítimo",
+     "id": "Q1272724",
+     "since": null,
+     "capacity": 10600,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1046440": {
+   "founded": [
+    1920
+   ],
+   "city": [
+    "Lisbon"
+   ],
+   "colours": [],
+   "venues": []
+  },
+  "Q1386850": {
+   "founded": [
+    1939
+   ],
+   "city": [
+    "Alverca do Ribatejo"
+   ],
+   "colours": [],
+   "venues": []
+  },
+  "Q1386869": {
+   "founded": [
+    1951
+   ],
+   "city": [
+    "Arouca"
+   ],
+   "colours": [
+    "#FFFF00"
+   ],
+   "venues": [
+    {
+     "name": "Estádio Municipal de Arouca",
+     "id": "Q1370706",
+     "since": null,
+     "capacity": 5600,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1387105": {
+   "founded": [
+    1931
+   ],
+   "city": [
+    "Vila Nova de Famalicão"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio Municipal 22 de Junho",
+     "id": "Q1293399",
+     "since": null,
+     "capacity": 5186,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q128446": {
+   "founded": [
+    1893
+   ],
+   "city": [
+    "Porto"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Estádio do Dragão",
+     "id": "Q271454",
+     "since": "2003-11-16",
+     "capacity": 50033,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q634829": {
+   "founded": [
+    1939
+   ],
+   "city": [
+    "Estoril"
+   ],
+   "colours": [
+    "#0000FF"
+   ],
+   "venues": [
+    {
+     "name": "Estádio António Coimbra da Mota",
+     "id": "Q1370647",
+     "since": null,
+     "capacity": 5094,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q926438": {
+   "founded": [
+    1924
+   ],
+   "city": [
+    "Barcelos"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio Cidade de Barcelos",
+     "id": "Q1167583",
+     "since": null,
+     "capacity": 12046,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1346314": {
+   "founded": [
+    1938
+   ],
+   "city": [
+    "Moreira de Cónegos"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Parque de Jogos Comendador Joaquim de Almeida Freitas",
+     "id": "Q256588",
+     "since": null,
+     "capacity": 6150,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q622432": {
+   "founded": [
+    1939
+   ],
+   "city": [
+    "Vila do Conde"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio do Rio Ave FC",
+     "id": "Q550041",
+     "since": null,
+     "capacity": 5300,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q131499": {
+   "founded": [
+    1904
+   ],
+   "city": [
+    "Lisbon"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Estádio da Luz",
+     "id": "Q7875112",
+     "since": "2003-01-01",
+     "capacity": 68100,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q75684": {
+   "founded": [
+    1921
+   ],
+   "city": [
+    "Braga"
+   ],
+   "colours": [
+    "#FF0000"
+   ],
+   "venues": [
+    {
+     "name": "Estádio Municipal de Braga",
+     "id": "Q849239",
+     "since": null,
+     "capacity": 30286,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q75729": {
+   "founded": [
+    1906
+   ],
+   "city": [
+    "Lisbon"
+   ],
+   "colours": [
+    "#00FF00",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Estádio José Alvalade",
+     "id": "Q287359",
+     "since": "2003-01-01",
+     "capacity": 52095,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q223450": {
+   "founded": [
+    1922
+   ],
+   "city": [
+    "Guimarães"
+   ],
+   "colours": [
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Estádio D. Afonso Henriques",
+     "id": "Q1057274",
+     "since": null,
+     "capacity": 30029,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q24904": {
+   "founded": [
+    1905
+   ],
+   "city": [
+    "The Hague"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "WerkTalent Stadion",
+     "id": "Q720978",
+     "since": "2007-01-01",
+     "capacity": 15000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q81888": {
+   "founded": [
+    1900
+   ],
+   "city": [
+    "Amsterdam"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Johan Cruyff Arena",
+     "id": "Q207109",
+     "since": "1996-01-01",
+     "capacity": 54990,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q191264": {
+   "founded": [
+    1967
+   ],
+   "city": [
+    "Alkmaar"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "AFAS Stadion",
+     "id": "Q291590",
+     "since": "2006-01-01",
+     "capacity": 17023,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q24711": {
+   "founded": [
+    1971
+   ],
+   "city": [
+    "Groningen"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Euroborg",
+     "id": "Q1374804",
+     "since": "2006-01-13",
+     "capacity": 22550,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q19603": {
+   "founded": [
+    1965
+   ],
+   "city": [
+    "Enschede"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "De Grolsch Veste",
+     "id": "Q727389",
+     "since": null,
+     "capacity": 30000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q24680": {
+   "founded": [
+    1970
+   ],
+   "city": [
+    "Utrecht"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stadion Galgenwaard",
+     "id": "Q1675996",
+     "since": "1970-01-01",
+     "capacity": 23750,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q134241": {
+   "founded": [
+    1908
+   ],
+   "city": [
+    "Rotterdam"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "De Kuip",
+     "id": "Q330298",
+     "since": null,
+     "capacity": 51577,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q854167": {
+   "founded": [
+    1968
+   ],
+   "city": [
+    "Sittard"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Fortuna Sittard Stadion",
+     "id": "Q1569222",
+     "since": "1999-01-01",
+     "capacity": 12500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q749589": {
+   "founded": [
+    1902
+   ],
+   "city": [
+    "Deventer"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "De Adelaarshorst",
+     "id": "Q777926",
+     "since": null,
+     "capacity": 6700,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q318348": {
+   "founded": [
+    1900
+   ],
+   "city": [
+    "Nijmegen"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stadion de Goffert",
+     "id": "Q720983",
+     "since": null,
+     "capacity": 12500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q269151": {
+   "founded": [
+    1910
+   ],
+   "city": [
+    "Zwolle"
+   ],
+   "colours": [
+    "#0000FF"
+   ],
+   "venues": [
+    {
+     "name": "MAC³PARK stadion",
+     "id": "Q1141104",
+     "since": "2009-01-01",
+     "capacity": 12500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q11938": {
+   "founded": [
+    1913
+   ],
+   "city": [
+    "Eindhoven"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Philips Stadion",
+     "id": "Q500972",
+     "since": null,
+     "capacity": 36500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q370712": {
+   "founded": [
+    1902
+   ],
+   "city": [
+    "Rotterdam"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stadion Woudestein",
+     "id": "Q2298643",
+     "since": null,
+     "capacity": 3531,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q875120": {
+   "founded": [
+    1964
+   ],
+   "city": [
+    "Leeuwarden"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Cambuur Stadion",
+     "id": "Q1028392",
+     "since": null,
+     "capacity": 10500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q200321": {
+   "founded": [
+    1920
+   ],
+   "city": [
+    "Heerenveen"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Abe Lenstra Stadion",
+     "id": "Q318125",
+     "since": "1999-01-01",
+     "capacity": 26100,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q209895": {
+   "founded": [
+    1888
+   ],
+   "city": [
+    "Rotterdam"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Sparta Stadion Het Kasteel",
+     "id": "Q668094",
+     "since": null,
+     "capacity": 11026,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1071713": {
+   "founded": [
+    1963
+   ],
+   "city": [
+    "Velsen"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "BUKO Stadion",
+     "id": "Q1851894",
+     "since": null,
+     "capacity": 5200,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q332664": {
+   "founded": [
+    1896
+   ],
+   "city": [
+    "Tilburg"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Koning Willem II Stadion",
+     "id": "Q1408176",
+     "since": null,
+     "capacity": 14637,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q80958": {
+   "founded": [
+    1904
+   ],
+   "city": [
+    "Rio de Janeiro"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio Nilton Santos",
+     "id": "Q17489",
+     "since": null,
+     "capacity": 46931,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q270995": {
+   "founded": [
+    1908
+   ],
+   "city": [
+    "Belo Horizonte"
+   ],
+   "colours": [
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Arena MRV",
+     "id": "Q97177489",
+     "since": null,
+     "capacity": null,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q506832": {
+   "founded": [
+    1924
+   ],
+   "city": [
+    "Curitiba"
+   ],
+   "colours": [
+    "#FF0000",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Arena da Baixada",
+     "id": "Q606803",
+     "since": null,
+     "capacity": 42372,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q17479": {
+   "founded": [
+    1895
+   ],
+   "city": [
+    "Rio de Janeiro"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Maracanã Stadium",
+     "id": "Q155174",
+     "since": null,
+     "capacity": 78838,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q5014111": {
+   "founded": [
+    1898
+   ],
+   "city": [
+    "Rio de Janeiro"
+   ],
+   "colours": [
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Estádio São Januário",
+     "id": "Q721419",
+     "since": null,
+     "capacity": 25000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q2536715": {
+   "founded": [
+    1973
+   ],
+   "city": [
+    "Chapecó"
+   ],
+   "colours": [
+    "#00FF00"
+   ],
+   "venues": [
+    {
+     "name": "Arena Condá",
+     "id": "Q14928349",
+     "since": null,
+     "capacity": 22600,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q2552872": {
+   "founded": [
+    1905
+   ],
+   "city": [
+    "Belém"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Baenão",
+     "id": "Q4841281",
+     "since": null,
+     "capacity": 17518,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q478317": {
+   "founded": [
+    1909
+   ],
+   "city": [
+    "Curitiba"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio Couto Pereira",
+     "id": "Q1327235",
+     "since": null,
+     "capacity": 34872,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q188277": {
+   "founded": [
+    1921
+   ],
+   "city": [
+    "Belo Horizonte"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Mineirão",
+     "id": "Q910370",
+     "since": null,
+     "capacity": 66658,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q198032": {
+   "founded": [
+    1931
+   ],
+   "city": [
+    "Salvador"
+   ],
+   "colours": [
+    "#FF0000",
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Arena Fonte Nova",
+     "id": "Q6499360",
+     "since": null,
+     "capacity": 47915,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q274465": {
+   "founded": [
+    1899
+   ],
+   "city": [
+    "Salvador"
+   ],
+   "colours": [
+    "#FF0000",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Barradão",
+     "id": "Q176157",
+     "since": null,
+     "capacity": 35632,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q80987": {
+   "founded": [
+    1902
+   ],
+   "city": [
+    "Rio de Janeiro"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Maracanã Stadium",
+     "id": "Q155174",
+     "since": null,
+     "capacity": 78838,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q221695": {
+   "founded": [
+    1903
+   ],
+   "city": [
+    "Porto Alegre"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Arena do Grêmio",
+     "id": "Q655753",
+     "since": null,
+     "capacity": 60540,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q2622870": {
+   "founded": [
+    1925
+   ],
+   "city": [
+    "Mirassol"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio Municipal José Maria de Campos Maia",
+     "id": "Q10277233",
+     "since": null,
+     "capacity": null,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q541744": {
+   "founded": [
+    1928
+   ],
+   "city": [
+    "Bragança Paulista"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio Nabi Abi Chedid",
+     "id": "Q5402133",
+     "since": null,
+     "capacity": 21209,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q35933": {
+   "founded": [
+    1910
+   ],
+   "city": [
+    "São Paulo"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Neo Química Arena",
+     "id": "Q1362236",
+     "since": "2020-05-18",
+     "capacity": 47252,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q80845": {
+   "founded": [
+    1909
+   ],
+   "city": [
+    "Porto Alegre"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Estádio Beira-Rio",
+     "id": "Q1050224",
+     "since": null,
+     "capacity": 49055,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q80964": {
+   "founded": [
+    1914
+   ],
+   "city": [
+    "São Paulo"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Allianz Parque",
+     "id": "Q4788902",
+     "since": "2014-11-19",
+     "capacity": 43713,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q80955": {
+   "founded": [
+    1912
+   ],
+   "city": [
+    "Santos"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio Urbano Caldeira",
+     "id": "Q741755",
+     "since": "1916-10-12",
+     "capacity": 16068,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q38568": {
+   "founded": [
+    1930
+   ],
+   "city": [
+    "São Paulo"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estádio do Morumbi",
+     "id": "Q821761",
+     "since": "1960-10-02",
+     "capacity": 120000,
+     "capacityDate": null
+    },
+    {
+     "name": "Estádio do Morumbi",
+     "id": "Q821761",
+     "since": "1960-10-02",
+     "capacity": 71200,
+     "capacityDate": null
+    },
+    {
+     "name": "Estádio do Morumbi",
+     "id": "Q821761",
+     "since": "1960-10-02",
+     "capacity": 67052,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q971490": {
+   "founded": [
+    1913
+   ],
+   "city": [
+    "Mar del Plata"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "José María Minella Stadium",
+     "id": "Q1369282",
+     "since": null,
+     "capacity": 50180,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q220621": {
+   "founded": [
+    1904
+   ],
+   "city": [
+    "Buenos Aires"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Diego Armando Maradona Stadium",
+     "id": "Q1369186",
+     "since": null,
+     "capacity": 24000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q757470": {
+   "founded": [
+    1902
+   ],
+   "city": [
+    "San Miguel de Tucumán"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estadio Monumental José Fierro",
+     "id": "Q1369432",
+     "since": null,
+     "capacity": 40000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q692646": {
+   "founded": [
+    1896
+   ],
+   "city": [
+    "Banfield"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estadio Florencio Sola",
+     "id": "Q599468",
+     "since": null,
+     "capacity": 23101,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q2469894": {
+   "founded": [
+    1904
+   ],
+   "city": [
+    "Barracas"
+   ],
+   "colours": [],
+   "venues": []
+  },
+  "Q59962": {
+   "founded": [
+    1905
+   ],
+   "city": [
+    "Córdoba"
+   ],
+   "colours": [
+    "#007FFF",
+    "#000000",
+    "#B2FFFF",
+    "#77B5FE"
+   ],
+   "venues": [
+    {
+     "name": "Julio Cesar Villagra Stadium",
+     "id": "Q1369290",
+     "since": null,
+     "capacity": 34830,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q170703": {
+   "founded": [
+    1905
+   ],
+   "city": [
+    "Buenos Aires"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "La Bombonera",
+     "id": "Q499855",
+     "since": "1940-05-25",
+     "capacity": 58840,
+     "capacityDate": "2026-02-02"
+    }
+   ]
+  },
+  "Q5060684": {
+   "founded": [
+    1919
+   ],
+   "city": [
+    "Santiago del Estero"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Alfredo Terrera Stadium",
+     "id": "Q5847753",
+     "since": null,
+     "capacity": 16000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1024338": {
+   "founded": [
+    1935
+   ],
+   "city": [
+    "Florencio Varela"
+   ],
+   "colours": [
+    "#00FF00",
+    "#FFFF00"
+   ],
+   "venues": [
+    {
+     "name": "Norberto Tomaghello Stadium",
+     "id": "Q5400433",
+     "since": null,
+     "capacity": 18700,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q4382304": {
+   "founded": [
+    1931
+   ],
+   "city": [
+    "A Capital Federal"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Guillermo Laza stadium",
+     "id": "Q18682950",
+     "since": null,
+     "capacity": null,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q214940": {
+   "founded": [
+    1905
+   ],
+   "city": [
+    "La Plata"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Estadio Jorge Luis Hirschi",
+     "id": "Q678824",
+     "since": null,
+     "capacity": 30018,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q8206935": {
+   "founded": [
+    1912
+   ],
+   "city": [
+    "Río Cuarto"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "City of Río Cuarto Stadium",
+     "id": "Q5847863",
+     "since": null,
+     "capacity": 12000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q18640": {
+   "founded": [
+    1887
+   ],
+   "city": [
+    "La Plata"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Juan Carmelo Zerillo Stadium",
+     "id": "Q1194137",
+     "since": null,
+     "capacity": 30973,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q2707037": {
+   "founded": [
+    1908
+   ],
+   "city": [
+    "Mendoza"
+   ],
+   "colours": [
+    "#FFFFFF",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Víctor Legrotaglie Stadium",
+     "id": "Q5392228",
+     "since": null,
+     "capacity": 11500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q327172": {
+   "founded": [
+    1908
+   ],
+   "city": [
+    "Buenos Aires"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Estadio Tomás Adolfo Ducó",
+     "id": "Q280141",
+     "since": null,
+     "capacity": 48314,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q214978": {
+   "founded": [
+    1905
+   ],
+   "city": [
+    "Avellaneda"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Libertadores de América Stadium",
+     "id": "Q1192458",
+     "since": null,
+     "capacity": 43364,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q2454482": {
+   "founded": [
+    1913
+   ],
+   "city": [
+    "Mendoza"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "autista Tragantini Stadium",
+     "id": "Q5400104",
+     "since": null,
+     "capacity": 14000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1421829": {
+   "founded": [
+    1918
+   ],
+   "city": [
+    "Córdoba"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Juan Domingo Perón Stadium",
+     "id": "Q3495828",
+     "since": null,
+     "capacity": 32535,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q324589": {
+   "founded": [
+    1915
+   ],
+   "city": [
+    "Lanús"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estadio Ciudad de Lanús Néstor Díaz Pérez",
+     "id": "Q533015",
+     "since": null,
+     "capacity": 49584,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q221882": {
+   "founded": [
+    1903
+   ],
+   "city": [
+    "Rosario"
+   ],
+   "colours": [
+    "#FF0000",
+    "#000000"
+   ],
+   "venues": [
+    {
+     "name": "Marcelo Bielsa Stadium",
+     "id": "Q1369357",
+     "since": null,
+     "capacity": 49000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q151907": {
+   "founded": [
+    1905
+   ],
+   "city": [
+    "Florida"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "City of Vicente López Stadium",
+     "id": "Q1159010",
+     "since": null,
+     "capacity": 28530,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q276533": {
+   "founded": [
+    1903
+   ],
+   "city": [
+    "Avellaneda"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "El Cilindro",
+     "id": "Q1196031",
+     "since": null,
+     "capacity": 55880,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q15799": {
+   "founded": [
+    1901
+   ],
+   "city": [
+    "Buenos Aires"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Monumental Stadium, Buenos Aires",
+     "id": "Q276354",
+     "since": null,
+     "capacity": 84567,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q318307": {
+   "founded": [
+    1889
+   ],
+   "city": [
+    "Rosario"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Gigante de Arroyito Stadium",
+     "id": "Q713597",
+     "since": null,
+     "capacity": 46000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q218282": {
+   "founded": [
+    1908
+   ],
+   "city": [
+    "Buenos Aires"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Estadio Pedro Bidegain",
+     "id": "Q1192472",
+     "since": "1993-01-01",
+     "capacity": 50000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q519966": {
+   "founded": [
+    1911
+   ],
+   "city": [
+    "Junín"
+   ],
+   "colours": [
+    "#00FF00",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Eva Perón Stadium",
+     "id": "Q5400194",
+     "since": null,
+     "capacity": 23000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1022939": {
+   "founded": [
+    1913
+   ],
+   "city": [
+    "Córdoba"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Mario Alberto Kempes Stadium",
+     "id": "Q1062157",
+     "since": null,
+     "capacity": 60000,
+     "capacityDate": null
+    },
+    {
+     "name": "Estadio La Boutique",
+     "id": "Q1369082",
+     "since": null,
+     "capacity": 16500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q80886": {
+   "founded": [
+    1902
+   ],
+   "city": [
+    "Victoria"
+   ],
+   "colours": [
+    "#FF0000",
+    "#0000FF"
+   ],
+   "venues": [
+    {
+     "name": "Estadio José Dellagiovanna",
+     "id": "Q1067384",
+     "since": null,
+     "capacity": 26282,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q80899": {
+   "founded": [
+    1907
+   ],
+   "city": [
+    "Santa Fe"
+   ],
+   "colours": [
+    "#FF0000",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "Estadio 15 de Abril",
+     "id": "Q1369026",
+     "since": null,
+     "capacity": 30000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q215163": {
+   "founded": [
+    1910
+   ],
+   "city": [
+    "Buenos Aires"
+   ],
+   "colours": [
+    "#0000FF",
+    "#FFFFFF"
+   ],
+   "venues": [
+    {
+     "name": "José Amalfitani Stadium",
+     "id": "Q1196603",
+     "since": null,
+     "capacity": 50000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q16836317": {
+   "founded": [
+    2014
+   ],
+   "city": [
+    "Atlanta"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Mercedes-Benz Stadium",
+     "id": "Q7007552",
+     "since": "2017-09-10",
+     "capacity": 71000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q60643348": {
+   "founded": [
+    2018
+   ],
+   "city": [
+    "Austin"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Q2 Stadium",
+     "id": "Q56278477",
+     "since": null,
+     "capacity": 20500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q167615": {
+   "founded": [
+    2010
+   ],
+   "city": [
+    "Montreal"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Saputo Stadium",
+     "id": "Q2093647",
+     "since": null,
+     "capacity": 19619,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q78944434": {
+   "founded": [
+    2019
+   ],
+   "city": [
+    "Charlotte"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Bank of America Stadium",
+     "id": "Q806673",
+     "since": null,
+     "capacity": 73778,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q308683": {
+   "founded": [
+    1997
+   ],
+   "city": [
+    "Chicago"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Soldier Field",
+     "id": "Q1132413",
+     "since": "2020-01-01",
+     "capacity": 61500,
+     "capacityDate": null
+    },
+    {
+     "name": "Soldier Field",
+     "id": "Q1132413",
+     "since": "2020-01-01",
+     "capacity": 63500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q642408": {
+   "founded": [
+    1995
+   ],
+   "city": [
+    "Commerce City"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Dick's Sporting Goods Park",
+     "id": "Q1210268",
+     "since": null,
+     "capacity": 17424,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q457163": {
+   "founded": [
+    1994
+   ],
+   "city": [
+    "Columbus"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "ScottsMiracle-Gro Field",
+     "id": "Q65045869",
+     "since": "2021-07-03",
+     "capacity": 20139,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q238593": {
+   "founded": [
+    1994
+   ],
+   "city": [
+    "Washington, D.C."
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Audi Field",
+     "id": "Q5203387",
+     "since": "2018-07-09",
+     "capacity": 24000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q20855983": {
+   "founded": [
+    2015
+   ],
+   "city": [
+    "Cincinnati"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "TQL Stadium",
+     "id": "Q54465634",
+     "since": "2021-01-01",
+     "capacity": 26000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q642291": {
+   "founded": [
+    1995
+   ],
+   "city": [
+    "Frisco"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Toyota Stadium",
+     "id": "Q1140457",
+     "since": null,
+     "capacity": 20500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q328313": {
+   "founded": [
+    2005
+   ],
+   "city": [
+    "Houston"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Shell Energy Stadium",
+     "id": "Q176460",
+     "since": null,
+     "capacity": 22039,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q16844931": {
+   "founded": [
+    2018
+   ],
+   "city": [
+    "Miami"
+   ],
+   "colours": [
+    "#FFC0DB"
+   ],
+   "venues": [
+    {
+     "name": "Inter Miami CF Stadium",
+     "id": "Q65240568",
+     "since": null,
+     "capacity": 18000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q204357": {
+   "founded": [
+    1995
+   ],
+   "city": [
+    "Los Angeles"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Dignity Health Sports Park",
+     "id": "Q200684",
+     "since": null,
+     "capacity": 30510,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q18380286": {
+   "founded": [
+    2014
+   ],
+   "city": [
+    "Los Angeles"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "BMO Stadium",
+     "id": "Q22096111",
+     "since": null,
+     "capacity": 22000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q19828435": {
+   "founded": [
+    2015
+   ],
+   "city": [
+    "Minneapolis"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Allianz Field",
+     "id": "Q22096631",
+     "since": "2019-01-01",
+     "capacity": 19400,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q47518754": {
+   "founded": [
+    2017
+   ],
+   "city": [
+    "Nashville"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Geodis Park",
+     "id": "Q47528203",
+     "since": "2022-01-01",
+     "capacity": null,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q309095": {
+   "founded": [
+    1995
+   ],
+   "city": [
+    "Foxborough"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Gillette Stadium",
+     "id": "Q373355",
+     "since": null,
+     "capacity": 68756,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q13361030": {
+   "founded": [
+    2013
+   ],
+   "city": [
+    "New York City"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Yankee Stadium",
+     "id": "Q753529",
+     "since": null,
+     "capacity": 49642,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q204220": {
+   "founded": [
+    1995
+   ],
+   "city": [
+    "Harrison"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Sports Illustrated Stadium",
+     "id": "Q761682",
+     "since": "2010-01-01",
+     "capacity": 25189,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q15214308": {
+   "founded": [
+    2013
+   ],
+   "city": [
+    "Orlando"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Inter&Co Stadium",
+     "id": "Q16846942",
+     "since": "2017-01-01",
+     "capacity": 25500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q689874": {
+   "founded": [
+    2008
+   ],
+   "city": [
+    "Chester"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Subaru Park",
+     "id": "Q1637843",
+     "since": null,
+     "capacity": 18500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q1031200": {
+   "founded": [
+    2009
+   ],
+   "city": [
+    "Portland"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Providence Park",
+     "id": "Q262291",
+     "since": null,
+     "capacity": 25218,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q391353": {
+   "founded": [
+    2005
+   ],
+   "city": [
+    "Salt Lake City"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "America First Field",
+     "id": "Q1514798",
+     "since": null,
+     "capacity": 20213,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q118945347": {
+   "founded": [
+    2023
+   ],
+   "city": [
+    "San Diego"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Snapdragon Stadium",
+     "id": "Q100272042",
+     "since": "2025-01-01",
+     "capacity": null,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q575370": {
+   "founded": [
+    1995
+   ],
+   "city": [
+    "San Jose"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Stevens Stadium",
+     "id": "Q999392",
+     "since": null,
+     "capacity": 11500,
+     "capacityDate": null
+    },
+    {
+     "name": "PayPal Park",
+     "id": "Q3046470",
+     "since": "2014-01-01",
+     "capacity": 18000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q632511": {
+   "founded": [
+    2009
+   ],
+   "city": [
+    "Seattle"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Lumen Field",
+     "id": "Q612736",
+     "since": null,
+     "capacity": 67000,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q329812": {
+   "founded": [
+    1995
+   ],
+   "city": [
+    "Kansas City"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Sporting Park",
+     "id": "Q1787141",
+     "since": "2011-01-01",
+     "capacity": 25000,
+     "capacityDate": null
+    },
+    {
+     "name": "Sporting Park",
+     "id": "Q1787141",
+     "since": "2011-01-01",
+     "capacity": 18467,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q66642491": {
+   "founded": [
+    2019
+   ],
+   "city": [
+    "St. Louis"
+   ],
+   "colours": [],
+   "venues": [
+    {
+     "name": "Energizer Park",
+     "id": "Q30591730",
+     "since": "2023-01-01",
+     "capacity": 22500,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q327238": {
+   "founded": [
+    2006
+   ],
+   "city": [
+    "Toronto"
+   ],
+   "colours": [
+    "#FF0000"
+   ],
+   "venues": [
+    {
+     "name": "BMO Field",
+     "id": "Q796351",
+     "since": null,
+     "capacity": 21566,
+     "capacityDate": null
+    }
+   ]
+  },
+  "Q196107": {
+   "founded": [
+    2009
+   ],
+   "city": [
+    "Vancouver"
+   ],
+   "colours": [
+    "#0000FF"
+   ],
+   "venues": [
+    {
+     "name": "BC Place",
+     "id": "Q612227",
+     "since": "2011-01-01",
+     "capacity": 54500,
+     "capacityDate": null
+    }
+   ]
+  }
+ }
+}

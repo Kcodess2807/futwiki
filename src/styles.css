@@ -74,3 +74,6 @@ a { color: inherit; text-underline-offset: 2px; }
   .label.sibling, .label.ancestor { font-size: 1rem; }
   .links button { min-height: 44px; }
 }
+.mono { display: inline-grid; place-items: center; min-width: 2.1em; height: 1.7em; padding: 0 .3em; margin-right: .4em; border-bottom: .16em solid; border-radius: 3px 3px 9px 9px; font-size: .72em; vertical-align: .12em; }
+.swatches { display: inline-flex; gap: 6px; vertical-align: middle; }
+.swatches i { width: 30px; height: 18px; border-radius: 3px; box-shadow: 0 0 0 1px rgb(238 243 236 / .35); }
