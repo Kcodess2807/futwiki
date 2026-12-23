@@ -35,27 +35,6 @@ licence, the Commons page and what was changed; the site shows the same under "P
 A free licence covers the photograph only. **Players' rights to their image, and the trade marks and designs on shirts, trophies and boards,
 are separate and should be checked before a public launch.**
 
-## Stadium
-
-| File | What | Source | Terms |
-|---|---|---|---|
-| `public/stadium/pitch-8k.webp`, `pitch-4k.webp`, `pitch-2k.webp` | 360° photograph of Orlando Stadium, Soweto, taken from the centre spot | [Poly Haven: Orlando Stadium](https://polyhaven.com/a/orlando_stadium) | CC0 |
-| `public/stadium/light-1k.hdr` | The same capture with its full range of light; it lights the 3D objects | same | CC0 |
-| `public/stadium/grass.webp` | A patch of the pitch cut from the photograph, used to keep the grass sharp | same | CC0 |
-
-Changed by `scripts/stadium-photo.cjs`: a club's crests and name on the main stand, a company name and the lettering on the
-advertising ribbon were painted over, because this atlas shows no club marks and no advertising. Nothing else was retouched.
-
-## Museum hall
-
-| File | What | Source | Terms |
-|---|---|---|---|
-| `public/museum/hall-8k.webp`, `hall-4k.webp` | 360° photograph of a music hall | [Poly Haven: Music Hall 02](https://polyhaven.com/a/music_hall_02) | CC0 |
-| `public/museum/light-1k.hdr` | The same capture with its full range of light | same | CC0 |
-
-Changed by `scripts/hall-photo.cjs`: framed photographs of real people on the two end walls were painted over. The hall belongs to no
-football club; every museum in the atlas uses the same one.
-
 ## Flags
 
 `public/flags.webp` (and the smaller `flags-small.webp`) holds one flag per FIFA member. `scripts/pull-marks.cjs` finds each member's country on Wikidata (CC0)

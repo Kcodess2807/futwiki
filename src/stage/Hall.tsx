@@ -43,8 +43,10 @@ function wall({ club, big, lines = [], photo }: Wall, ratio: number) {
   })());
   return made.get(key)!;
 }
+/** Gives the graphics memory back when the visitor leaves. */
+export const tidy = () => { for (const t of made.values()) t.then((t) => t.dispose(), () => {}); made.clear(); };
 /** A few white words on nothing. */
-function label(lines: [string, number][]) {
+export function label(lines: [string, number][]) {
   const key = JSON.stringify(lines);
   if (!made.has(key)) made.set(key, font.load().then((f) => {
     document.fonts.add(f); const c = document.createElement("canvas"), g = c.getContext("2d")!; c.width = 900; c.height = 260; g.fillStyle = "#fff"; g.textAlign = "center"; g.textBaseline = "top"; let y = 6;
@@ -53,10 +55,11 @@ function label(lines: [string, number][]) {
   }));
   return made.get(key)!;
 }
-const cutout = (file: string) => { const key = `cut ${file}`; if (!made.has(key)) made.set(key, image(file).then((i) => { const c = document.createElement("canvas"); c.width = i.width; c.height = i.height; c.getContext("2d")!.drawImage(i, 0, 0); return finish(c); })); return made.get(key)!; };
+/** `cropped`: the photograph ends above the feet, so it melts into the dark instead of stopping. */
+export const cutout = (file: string, cropped = false) => { const key = `cut ${file}${cropped}`; if (!made.has(key)) made.set(key, image(file).then((i) => { const c = document.createElement("canvas"); c.width = i.width; c.height = i.height; const g = c.getContext("2d")!; g.drawImage(i, 0, 0); if (cropped) { const d = g.createLinearGradient(0, c.height * 0.72, 0, c.height); d.addColorStop(0, "rgb(0 0 0 / 0)"); d.addColorStop(1, "#000"); g.globalCompositeOperation = "destination-out"; g.fillStyle = d; g.fillRect(0, 0, c.width, c.height); } return finish(c); })); return made.get(key)!; };
 
 /** Rendered twice, once upside down under the floor, so both share one picture. */
-function Sheet({ map, h, at, turn = 0, frame }: { map: () => Promise<THREE.Texture>; h: number; at: [number, number, number]; turn?: number; frame?: THREE.Color }) {
+export function Sheet({ map, h, at, turn = 0, frame }: { map: () => Promise<THREE.Texture>; h: number; at: [number, number, number]; turn?: number; frame?: THREE.Color }) {
   const gl = useThree((s) => s.gl), [t, setT] = useState<THREE.Texture>();
   useEffect(() => { let live = true; map().then((t) => { if (live) { gl.initTexture(t); setT(t); } }, (e) => console.warn("An exhibit did not load.", e)); return () => { live = false; }; }, []);
   if (!t) return null;
@@ -109,10 +112,11 @@ const Mirrored = ({ children }: { children: ReactNode }) => <><group scale-y={-1
 
 function Scene({ stops, step, club }: { stops: Stop[]; step: number; club: string }) {
   const { gl, scene, camera, size } = useThree(), cam = camera as THREE.PerspectiveCamera, tall = size.width / size.height < 0.8, light = useMemo(() => lightOf(club), [club]);
-  const half = AWAY * Math.tan((FOV * Math.PI) / 360) * (size.width / size.height), at = useRef(step + (still.matches ? 0 : -0.55)), speed = useRef(0), look = useRef({ x: 0, y: 0, sx: 0, sy: 0 }), [near, setNear] = useState(step);
+  const half = AWAY * Math.tan((FOV * Math.PI) / 360) * (size.width / size.height), at = useRef(step + (still.matches ? 0 : -0.55)), speed = useRef(0), look = useRef({ x: 0, y: 0, sx: 0, sy: 0 }), [near, setNear] = useState(step), [ahead, setAhead] = useState(0);
+  useEffect(() => { const t = [setTimeout(() => setAhead(1), 700), setTimeout(() => setAhead(2), 1100)]; return () => t.forEach(clearTimeout); }, []); // the door opens on one station; the next ones follow
   const glow = useMemo(() => (LITE ? null : glowPass(gl, scene, cam, 0.55, 0.5, 1)), []);
   useEffect(() => { glow?.setPixelRatio(gl.getPixelRatio()); glow?.setSize(size.width, size.height); cam.setViewOffset(size.width, size.height, 0, size.height * (tall ? 0.14 : 0.08), size.width, size.height); }, [size, glow]); // the horizon sits above the middle: the words stand on the floor below
-  useEffect(() => () => { glow?.dispose(); for (const t of made.values()) t.then((t) => t.dispose(), () => {}); made.clear(); }, []);
+  useEffect(() => () => { glow?.dispose(); tidy(); }, []);
   useEffect(() => { const move = (e: PointerEvent) => { if (e.pointerType === "mouse") { look.current.x = e.clientX / innerWidth - 0.5; look.current.y = e.clientY / innerHeight - 0.5; } }; addEventListener("pointermove", move); return () => removeEventListener("pointermove", move); }, []);
   useFrame((_, delta) => {
     const dt = Math.min(delta, 0.05), l = look.current, k = 14;
@@ -134,7 +138,7 @@ function Scene({ stops, step, club }: { stops: Stop[]; step: number; club: strin
       <Lightformer form="rect" intensity={0.7} color={light} position={[0, -3, 4]} rotation-x={-Math.PI / 2} scale={[12, 5, 1]} />
     </Environment>
     <Mirrored>
-      {stops.map((s, i) => i >= Math.min(near, step) - (near === step ? 0 : 1) && i <= near + 2 && <group key={i} position-z={-i * STEP}><Exhibits stop={s} club={club} half={half} tall={tall} here={i === step} flip={stops.slice(0, i).filter((t) => t.room === s.room).length % 2 === 1} /></group>)}
+      {stops.map((s, i) => i >= Math.min(near, step) - (near === step ? 0 : 1) && i <= near + ahead && <group key={i} position-z={-i * STEP}><Exhibits stop={s} club={club} half={half} tall={tall} here={i === step} flip={stops.slice(0, i).filter((t) => t.room === s.room).length % 2 === 1} /></group>)}
     </Mirrored>
     <mesh rotation-x={-Math.PI / 2} position={[0, 0, mid]} renderOrder={-1}><planeGeometry args={[80, long]} /><meshBasicMaterial color="#03040b" transparent opacity={0.8} depthWrite={false} fog={false} /></mesh>
     {stops.map((_, i) => Math.abs(i - near) < 2 && <mesh key={i} rotation-x={-Math.PI / 2} position={[0, 0.004, -i * STEP]}><planeGeometry args={[half * 2.8, 7]} /><meshBasicMaterial map={glowMap} color={light} transparent opacity={0.35} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} /></mesh>)}

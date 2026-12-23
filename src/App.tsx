@@ -125,10 +125,11 @@ function Links({ title, nodes }: { title: string; nodes: PlacedNode[] }) {
   );
 }
 
+const pageName = (url: string) => { const u = new URL(url), last = decodeURIComponent(u.pathname.split("/").filter(Boolean).pop() ?? ""); return !last || /^\d+$/.test(last) ? u.hostname.replace(/^www\./, "") : last.replace(/[_-]/g, " "); };
 /** One line for several sources: "Checked 23 Dec 2026, wikipedia.org, 2, 3". */
 export const Sources = ({ list }: { list: Pick<Fact<unknown>, "asOf" | "source">[] }) => list.length ? (
   <p className="source">
-    Checked {day(list[0].asOf)}, sources: {list.slice(0, 6).map((e, i) => <span key={e.source}>{i > 0 && ", "}<a href={e.source} target="_blank" rel="noreferrer">{decodeURIComponent(e.source.split("/").pop()!).replace(/_/g, " ")}</a></span>)}
+    Checked {day(list[0].asOf)}, sources: {list.slice(0, 6).map((e, i) => <span key={e.source}>{i > 0 && ", "}<a href={e.source} target="_blank" rel="noreferrer">{pageName(e.source)}</a></span>)}
   </p>
 ) : null;
 
@@ -245,7 +246,7 @@ export function App() {
   const facts = useAtlas((s) => s.facts), staged = !list && !learn, plain = list;
   useEffect(() => { document.title = learn ? "How the game works, Football Atlas" : node ? `${node.name}, Football Atlas` : "Football Atlas"; }, [node, learn]);
   return (
-    <main className={learn ? "reading" : plain ? "listing" : staged ? "staged" : undefined}>
+    <main className={learn ? (plain ? "reading" : "reading staged") : plain ? "listing" : staged ? "staged" : undefined}>
       {staged && <Unless3D><Suspense fallback={null}>{inside ? <MuseumPanel key={selected} /> : story ? <Tale /> : <Journey />}</Suspense></Unless3D>}
       {plain && !learn && <Outline />}
       <Bar selected={selected} list={plain && !learn} />

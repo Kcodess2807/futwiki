@@ -262,7 +262,6 @@ main.reading { background: #14181d; }
 .staged .tools button { background: none; } .staged .tools button:hover { background: #fff; }
 .staged .search { width: 220px; } .staged .search input { background: rgb(0 0 0 / .22); border-color: rgb(255 255 255 / .28); backdrop-filter: none; }
 .staged .trail button { color: #fff; }
-main.reading { background: radial-gradient(ellipse 70% 80% at 40% 30%, #0d7a4e, #07573a 48%, #03281c); }
 .steer { position: absolute; z-index: 2; inset: auto auto 30px 44px !important; display: flex; align-items: center; gap: 26px; }
 .steer .controls { margin: 0; gap: 10px; } .steer .controls button { min-height: 54px; padding: 0 28px; border-radius: 99px; font-size: 1.1rem; font-weight: 700; background: rgb(0 0 0 / .28); box-shadow: inset 0 0 0 2px rgb(255 255 255 / .5); }
 .steer .controls .next { background: #fff; box-shadow: none; } .steer .controls span { margin-left: 8px; color: #fff; font-weight: 600; }
@@ -363,3 +362,21 @@ main.reading { background: radial-gradient(ellipse 70% 80% at 40% 30%, #0d7a4e, 
 .museum .head { border: 0; background: none; } .museum .links button { background: none !important; padding: 0; box-shadow: none; }
 .museum .head::before { content: none; }
 @media (min-width: 720px) { .journey .tally { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+.museum > div:has(> div > canvas) { animation: told .5s both; } @media (prefers-reduced-motion: reduce) { .museum > div:has(> div > canvas) { animation: none; } }
+
+/* How the game works: words on the left, the pitch behind them */
+.lit { inset: 0; display: block; } .lit > .field { position: absolute; inset: 0; } .lit::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgb(2 5 10 / .92) 24%, rgb(2 5 10 / .5) 38%, transparent 52%), linear-gradient(rgb(2 5 10 / .8), transparent 20%); }
+.lit > nav { position: absolute; z-index: 2; inset: 84px 44px auto; padding: 0; border-radius: 0; background: none; backdrop-filter: none; } .lit > nav h2 { display: none; } .lit > nav ol { display: flex; gap: 28px; overflow-x: auto; scrollbar-width: none; }
+.lit > nav button { width: auto; min-height: 44px; padding: 0; border-radius: 0; white-space: nowrap; font-size: 1.02rem; font-weight: 650; color: rgb(255 255 255 / .74); } .lit > nav button:hover { background: none; color: #fff; } .lit > nav button[aria-current] { background: none; color: #fff; box-shadow: inset 0 -3px #fff; }
+.lit > article { position: absolute; z-index: 1; left: 44px; top: 150px; bottom: 0; width: min(35vw, 34rem); padding: 14px 14px 40px 0; border-radius: 0; background: none; backdrop-filter: none; scrollbar-width: none; mask-image: linear-gradient(transparent, #000 16px, #000 calc(100% - 50px), transparent); }
+.lit h1 { font-size: clamp(2.4rem, 4.5vw, 4.6rem); font-weight: 820; font-stretch: 112%; letter-spacing: -.05em; line-height: .98; text-wrap: balance; } .lit p { font-size: 1.06rem; line-height: 1.5; color: rgb(255 255 255 / .86); } .lit h1 + p { font-size: clamp(1.15rem, 1.5vw, 1.5rem); line-height: 1.4; font-weight: 550; color: #fff; } .lit .close { display: none; } .lit table { background: rgb(255 255 255 / .07); } .lit th, .lit td { padding: 8px 8px; font-size: .92rem; }
+.lit .go { min-height: 52px; padding: 0 26px; border-radius: 99px; }
+@media (max-width: 719px) {
+  .lit::after { background: linear-gradient(rgb(2 5 10 / .8), transparent 18%, transparent 34%, rgb(2 5 10 / .94) 50%); }
+  .lit > nav { inset: 100px 0 auto; } .lit > nav ol { gap: 22px; padding: 0 20px; } .lit > nav button { background: none; padding: 0; font-size: 1rem; }
+  .lit > article { left: 0; right: 0; top: 47%; width: auto; padding: 14px 20px 34px; } .lit h1 { font-size: 2.3rem; margin-bottom: 14px; }
+}
+.lit > article { mask-image: linear-gradient(transparent, #000 16px); padding-bottom: 0; } .lit .actions { position: sticky; bottom: 0; margin: 0; padding: 26px 0 28px; background: linear-gradient(transparent, #02050a 30%); } .lit .drawing { width: auto; } .lit .credits ul { bottom: auto; top: 34px; position: static; margin-bottom: 12px; }
+.staged .tools button[aria-current] { color: #fff; box-shadow: inset 0 -3px #fff; border-radius: 0; } .staged .tools button[aria-current]:hover { color: var(--ink); }
+@media (max-width: 719px) { .staged .tools button[aria-current] { box-shadow: none; background: rgb(255 255 255 / .18); border-radius: 10px; } }
+@media (min-width: 720px) { .lit::after { background: linear-gradient(90deg, #02050a 37%, transparent 52%), linear-gradient(rgb(2 5 10 / .8), transparent 20%); } }

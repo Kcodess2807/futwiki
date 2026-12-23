@@ -1,8 +1,11 @@
-// "How the game works": eight short reads beside the atlas, each with a drawing where one helps.
-import { useEffect, useRef } from "react";
+// "How the game works": eight short reads beside a pitch drawn in light. Without 3D, each has a plain drawing instead.
+import { lazy, Suspense, useEffect, useRef } from "react";
 import topics from "../data/learn.json";
 import { Sources } from "./App";
+import { Credits } from "./stage/Flight";
 import { openLearn, openStory, select, stories, useAtlas } from "./store";
+
+const Field = lazy(() => import("./stage/Pitch"));
 
 const LINE = { fill: "none", stroke: "#fff", strokeWidth: 1.2, opacity: 0.75 };
 /** A pitch seen from above, 105 by 68 metres, attacking to the right. */
@@ -40,20 +43,22 @@ const PICTURES: Record<string, () => React.ReactNode> = {
 };
 
 export function Learn() {
-  const id = useAtlas((s) => s.learn), i = Math.max(0, topics.findIndex((t) => t.id === id)), now = topics[i], next = topics[i + 1], ref = useRef<HTMLElement>(null);
+  const id = useAtlas((s) => s.learn), list = useAtlas((s) => s.list), i = Math.max(0, topics.findIndex((t) => t.id === id)), now = topics[i], next = topics[i + 1], ref = useRef<HTMLElement>(null);
   useEffect(() => { ref.current?.scrollTo(0, 0); }, [i]);
   const story = now.story && stories.find((s) => s.id === now.story);
   return (
-    <section className="reader" aria-label="How the game works">
+    <section className={list ? "reader" : "reader lit"} aria-label="How the game works">
+      {!list && <div className="field"><Suspense fallback={null}><Field id={now.id} /></Suspense></div>}
       <nav aria-label="Topics"><h2>How the game works</h2><ol>{topics.map((t) => <li key={t.id}><button aria-current={t === now ? "true" : undefined} onClick={() => openLearn(t.id)}>{t.title}</button></li>)}</ol></nav>
       <article ref={ref} tabIndex={-1}>
         <button className="close" onClick={() => select(null)} aria-label="Close and go back to the world">
           <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
         </button>
         <h1>{now.title}</h1>
-        {now.picture && PICTURES[now.picture]()}
+        {now.picture && (list || now.picture === "table") && PICTURES[now.picture]()}
         {now.text.map((t) => <p key={t}>{t}</p>)}
         <Sources list={now.sources.map((source) => ({ source, asOf: now.asOf }))} />
+        {!list && now.id === "country" && <Credits photos={["saka-ars", "saka-eng"]} earth={false} />}
         <div className="actions">
           {next ? <button className="go" onClick={() => openLearn(next.id)}>Next: {next.title}</button> : <button className="go" onClick={() => select("body:fifa")}>Explore the atlas</button>}
           {story && <button className="go quiet" onClick={() => openStory(story.id)}>See it as a story</button>}

@@ -279,7 +279,8 @@ A club's card offers "Enter the museum". It opens a real hall (a 360° photograp
 - Six countries and a few competitions have a real player or trophy in front of their place.
 - The three stories keep their full-screen photographs, one scene per step.
 - The list is the fallback for screen readers and for devices without 3D, and one button away for everyone.
-- Still in the older look: the museums and "How the game works".
+- A museum (`src/stage/Hall.tsx`) is one long dark hall with a mirror for a floor and lines of light in the club's colour. Each stop of the tour is a station; scrolling, swiping or the arrow keys walk to the next. Trophies are real photographs only where the real one already looked like that at the time.
+- "How the game works" (`src/stage/Pitch.tsx`) is a pitch drawn in light. The same 22 players walk to new places for every topic. Without 3D, plain drawings take over.
 
 ## 7. Guided stories
 
