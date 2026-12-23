@@ -224,10 +224,10 @@ function Names({ view, place, box }: { view: View; place: Id | null; box: React.
   );
 }
 
-export function Planet({ place, card, star }: { place: Id | null; card: boolean; star: boolean /* a person or trophy stands on the right */ }) {
+export function Planet({ place, card, star, asleep }: { place: Id | null; card: boolean; star: boolean /* a person or trophy stands on the right */; asleep: boolean /* fully covered by a photograph */ }) {
   const view = useMemo(() => viewAt(graph, place), [place]), names = useRef<HTMLElement>(null);
   return <>
-    <Canvas dpr={[1, LITE ? 1.5 : 2]} camera={{ fov: FOV, near: 0.05, far: 400, position: [0, 0, 40] }} gl={{ antialias: LITE, powerPreference: "high-performance" }} aria-hidden="true"><color attach="background" args={["#02040b"]} /><Scene view={view} place={place} labels={names} card={card} star={star} /></Canvas>
+    <Canvas frameloop={asleep ? "never" : "always"} dpr={[1, LITE ? 1.5 : 2]} camera={{ fov: FOV, near: 0.05, far: 400, position: [0, 0, 40] }} gl={{ antialias: LITE, powerPreference: "high-performance" }} aria-hidden="true"><color attach="background" args={["#02040b"]} /><Scene view={view} place={place} labels={names} card={card} star={star} /></Canvas>
     <Names view={view} place={place} box={names} />
   </>;
 }

@@ -323,7 +323,7 @@ main.reading { background: radial-gradient(ellipse 70% 80% at 40% 30%, #0d7a4e, 
 .planet .low nav { width: min(39vw, 41rem); mask-image: linear-gradient(90deg, #000 88%, transparent); }
 .planet .low dl { display: flex; flex-wrap: wrap; gap: 14px 40px; } .planet .low dd { font-size: clamp(1.9rem, 3.1vw, 3.3rem); font-weight: 800; font-stretch: 112%; letter-spacing: -.045em; line-height: 1; } .planet .low dt { margin-top: 6px; font-weight: 600; } .planet .low dl div { display: flex; flex-direction: column; justify-content: flex-end; }
 .planet .held dd { font-size: clamp(1.3rem, 1.9vw, 2rem); letter-spacing: -.035em; } .held button { font: inherit; letter-spacing: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
-.planet .clubs { gap: 26px; align-items: center; } .planet .clubs button { font-size: 1.15rem; min-height: 44px; } .planet .clubs li:first-child button { box-shadow: none; color: rgb(255 255 255 / .78); } .planet .clubs button:hover { color: #fff; } .clubs .lead { line-height: 44px; font-weight: 550; white-space: nowrap; color: rgb(255 255 255 / .7); }
+.planet .clubs { gap: 26px; align-items: center; } .planet .clubs button { font-size: 1.15rem; min-height: 44px; } .planet .clubs li:first-child button { box-shadow: none; color: rgb(255 255 255 / .78); } .planet .clubs button:hover { color: #fff; } .planet .clubs li { display: flex; align-items: center; } .clubs .lead { font-weight: 550; white-space: nowrap; color: rgb(255 255 255 / .7); }
 .planet .star { position: absolute; right: 3vw; bottom: 0; height: min(86vh, 54vw); max-width: 40vw; object-fit: contain; object-position: 50% 100%; pointer-events: none; filter: drop-shadow(0 0 60px rgb(0 0 0 / .7)); animation: arrive .9s cubic-bezier(.2, .8, .2, 1); }
 .planet .star.wc, .planet .star.ucl, .planet .star.euro, .planet .star.fa-cup { height: min(68vh, 44vw); bottom: 9vh; right: 7vw; }
 @keyframes arrive { from { opacity: 0; transform: translateY(46px) scale(.97); } }
@@ -337,3 +337,14 @@ main.reading { background: radial-gradient(ellipse 70% 80% at 40% 30%, #0d7a4e, 
   .planet .star, .planet .star.wc, .planet .star.ucl, .planet .star.euro, .planet .star.fa-cup { height: 36vh; max-width: 48vw; right: 4px; bottom: 52vh; z-index: -0; }
 }
 @media (prefers-reduced-motion: reduce) { .planet .star { animation: none; } .names button { transition: none; } }
+
+/* A club with a photograph of its ground */
+.journey > .ground { position: absolute !important; inset: 0; pointer-events: none; }
+.planet.photo { cursor: default; } .photo > .names { opacity: 0; } .photo > .names button { pointer-events: none !important; }
+.planet .over { right: 44px; width: auto; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 18px 40px; }
+.over > p { grid-column: 1; max-width: 36em !important; } .over > dl { grid-column: 1; } .over > .does { grid-column: 2; grid-row: 2 / span 2; justify-content: flex-end; max-width: 46rem; } .over > nav { grid-column: 1; } .over .credits { grid-column: 1; }
+.over dd { font-size: clamp(2.2rem, 4.2vw, 4.4rem) !important; }
+.photo > .shade { background: linear-gradient(rgb(2 4 11 / .55), transparent 15%, transparent 48%, rgb(2 4 11 / .55)); z-index: 0; }
+@media (max-width: 719px) { .planet .over { display: grid; grid-template-columns: minmax(0, 1fr); right: 20px; } .over > .does { grid-column: 1; grid-row: auto; justify-content: flex-start; } .over dd { font-size: 1.9rem !important; } .photo > .shade { background: linear-gradient(rgb(2 4 11 / .55), transparent 15%, transparent 40%, rgb(2 4 11 / .8) 66%); } }
+.planet .low .clubs { align-items: baseline; }
+@media (max-width: 719px) { .planet .low .does { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -20px; padding-right: 20px; pointer-events: auto; touch-action: pan-x; } .planet .low .pill { flex: none; width: auto; } }

@@ -1,11 +1,13 @@
 // The planet with its words: every place in the atlas gets a name, one short text, a few numbers and somewhere to go next.
 import { useEffect, useState, type ReactNode } from "react";
+import groundData from "../../data/grounds.json";
 import type { PlacedNode } from "../nav";
 import { Planet } from "../planet/Planet";
 import { CONTINENT } from "../planet/views";
 import { graph, openMuseum, openStory, select, stories, useAtlas } from "../store";
 import type { Fact, Id, Known } from "../types";
 import { Credits } from "./Flight";
+import { Ground } from "./Ground";
 
 /** Real people and trophies with a photograph of their own, standing in front of their place. */
 const STAR: Record<Id, string> = {
@@ -13,6 +15,9 @@ const STAR: Record<Id, string> = {
   "assoc:arg": "messi", "assoc:usa": "pulisic", "assoc:mar": "hakimi", "assoc:jpn": "kubo", "assoc:nzl": "wood", "assoc:eng": "saka-eng", "club:arsenal": "saka-ars",
 };
 const TELLS: Record<Id, string[]> = { "club:arsenal": ["club-season", "club-versus-country"], "comp:uefa-champions-league": ["reach-champions-league"] };
+
+/** A photograph of the ground, for the clubs that have a good free one. The others are shown on the map. */
+const GROUNDS = groundData as Record<Id, { file: string; author: string; licence: string; source: string } | undefined>;
 
 type Figure = [string, Known<unknown>, ReactNode?];
 const count = (n: number) => n.toLocaleString("en-GB"), short = (n: PlacedNode) => n.name.replace(/^(UEFA|FIFA|AFC|CAF|OFC|Concacaf|CONMEBOL) /, "");
@@ -32,7 +37,7 @@ function onward(n: PlacedNode): PlacedNode[] {
   return kids.filter((k) => k.kind === "competition");
 }
 
-function Words({ node }: { node?: PlacedNode }) {
+function Words({ node, map, turn }: { node?: PlacedNode; map: boolean /* the map is showing, not the photograph */; turn: () => void }) {
   if (!node) return (
     <div className="low home">
       <h1>The whole game on one planet</h1>
@@ -45,8 +50,8 @@ function Words({ node }: { node?: PlacedNode }) {
   const held = node.kind === "competition" && node.state !== "announced" ? node.holder : null, name = node.kind === "confederation" ? CONTINENT[node.code].name : short(node);
   const hover = (id: Id | null) => () => useAtlas.setState({ hovered: id });
   return (
-    <div className="low">
-      <h1 style={{ "--n": Math.max(...name.split(" ").map((w) => w.length)) } as React.CSSProperties}>{name}</h1>
+    <div className={map ? "low" : "low over"}>
+      <h1 className={map ? undefined : "sr"} style={{ "--n": Math.max(...name.split(" ").map((w) => w.length)) } as React.CSSProperties}>{name}</h1>
       <p>{node.summary}</p>
       {(stats.length > 0 || held) && <dl>
         {stats.map(([label, f, show]) => <div key={label}><dd>{show ?? String(f.value)}</dd><dt>{label}</dt></div>)}
@@ -55,24 +60,31 @@ function Words({ node }: { node?: PlacedNode }) {
       <div className="does">
         {node.kind === "club" && <button className="pill" onClick={() => openMuseum(node.id)}>Enter the museum</button>}
         <button className={node.kind === "club" ? "pill line" : "pill"} onClick={() => useAtlas.setState({ facts: true })}>All the facts</button>
+        {node.kind === "club" && GROUNDS[node.id] && <button className="pill line" onClick={turn}>{map ? "See the ground" : "Rivals on the map"}</button>}
         {(TELLS[node.id] ?? []).map((id) => <button key={id} className="pill line" onClick={() => openStory(id)}>{stories.find((t) => t.id === id)!.title}</button>)}
       </div>
       {next.length > 0 && <nav aria-label={node.kind === "club" ? "Plays in this season" : node.kind === "competition" ? "Clubs" : "Competitions"}><ul className="clubs">{node.kind === "club" && <li className="lead">Plays in</li>}{next.map((c) => <li key={c.id}><button onClick={() => select(c.id)} onPointerEnter={hover(c.id)} onPointerLeave={hover(null)}>{short(c)}</button></li>)}</ul></nav>}
-      <Credits photos={star ? [star] : []} facts={[...stats.map(([l, f]) => [l[0].toUpperCase() + l.slice(1), f] as [string, Fact<unknown>]), ...(held ? [["Winner", held] as [string, Fact<unknown>]] : [])]} />
+      <Credits photos={star ? [star] : []} ground={GROUNDS[node.id]} facts={[...stats.map(([l, f]) => [l[0].toUpperCase() + l.slice(1), f] as [string, Fact<unknown>]), ...(held ? [["Winner", held] as [string, Fact<unknown>]] : [])]} />
     </div>
   );
 }
 
 export default function Journey() {
-  const place = useAtlas((s) => s.selected), card = useAtlas((s) => s.facts), node = place ? graph.byId.get(place) : undefined, star = place ? STAR[place] : undefined;
+  const place = useAtlas((s) => s.selected), card = useAtlas((s) => s.facts), node = place ? graph.byId.get(place) : undefined;
+  const ground = place ? GROUNDS[place] : undefined, [onMap, setOnMap] = useState(false), [landed, setLanded] = useState<string>(), [covered, setCovered] = useState(false), photo = !!ground && !onMap && landed === place;
+  useEffect(() => { setOnMap(false); setCovered(false); }, [place]);
+  useEffect(() => { setLanded(undefined); const t = setTimeout(() => setLanded(place ?? undefined), matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 1250); return () => clearTimeout(t); }, [place]); // the flight comes down first
+  useEffect(() => { if (!photo) setCovered(false); }, [photo]);
+  const star = ground && !onMap ? undefined : place ? STAR[place] : undefined;
   const [seen, setSeen] = useState<string>(); // the figure waits for the flight to land
   useEffect(() => { setSeen(undefined); const t = setTimeout(() => setSeen(star), 700); return () => clearTimeout(t); }, [star]);
   return (
-    <div className={`journey planet${card && node ? " told" : ""}`}>
-      <Planet place={place} card={card && !!node} star={!!star} />
+    <div className={`journey planet${card && node ? " told" : ""}${ground && !onMap ? " photo" : ""}`}>
+      <Planet place={place} card={card && !!node} star={!!star} asleep={covered} />
+      {photo && node && <Ground key={place} file={ground!.file} name={node.name} tone={(node.kind === "club" && node.colours?.value[0]) || "#10141c"} onReady={() => setTimeout(() => setCovered(true), 1000)} />}
       <div className="shade" />
       {seen && <img key={seen} className={`star ${seen}`} src={`${import.meta.env.BASE_URL}photos/${seen}.webp`} alt="" draggable={false} />}
-      <div className="copy"><div key={place}><Words node={node} /></div></div>
+      <div className="copy"><div key={place}><Words node={node} map={!ground || onMap} turn={() => setOnMap(!onMap)} /></div></div>
     </div>
   );
 }

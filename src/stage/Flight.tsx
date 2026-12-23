@@ -6,12 +6,13 @@ import World, { SCENES } from "./World";
 
 const day = (iso: string) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 
-export function Credits({ photos: ids, facts = [] }: { photos: string[]; facts?: [string, { source: string; asOf: string }][] }) {
+export function Credits({ photos: ids, ground, facts = [] }: { photos: string[]; ground?: { author: string; licence: string; source: string }; facts?: [string, { source: string; asOf: string }][] }) {
   return (
     <details className="credits"><summary>Photos and sources</summary>
       <ul>
         {photos.filter((p) => ids.includes(p.id)).map((p) => <li key={p.id}>{p.shows}. Photo by {p.author}, <a href={p.source} target="_blank" rel="noreferrer">{p.licence}</a>. {p.changes}.</li>)}
         {facts.map(([what, f]) => <li key={what}>{what}: <a href={f.source} target="_blank" rel="noreferrer">{new URL(f.source).hostname}</a>, checked {day(f.asOf)}.</li>)}
+        {ground && <li>The ground. Photo by {ground.author}, <a href={ground.source} target="_blank" rel="noreferrer">{ground.licence}</a>. Resized, darkened and tinted.</li>}
         <li>Earth by day and by night: NASA, public domain. Places: <a href="https://www.wikidata.org" target="_blank" rel="noreferrer">Wikidata</a>, CC0.</li>
         <li>An independent guide, not connected with FIFA or any confederation, league, club or player. Names and marks belong to their owners.</li>
       </ul>

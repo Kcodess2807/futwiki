@@ -6,11 +6,11 @@ import wide from "@fontsource-variable/archivo/files/archivo-latin-wdth-normal.w
 import { between, coverAt, glide, pos } from "./stages";
 
 const FOV = 35, REST = 10, still = matchMedia("(prefers-reduced-motion: reduce)");
-const seen = (z = 0) => 2 * (REST - z) * Math.tan((FOV * Math.PI) / 360); // height in view at depth z
+export const seen = (z = 0) => 2 * (REST - z) * Math.tan((FOV * Math.PI) / 360); // height in view at depth z
 
 /* ---------- pictures ---------- */
 const cache = new Map<string, Promise<THREE.Texture>>();
-const picture = (file: string) => {
+export const picture = (file: string) => {
   if (!cache.has(file)) cache.set(file, (async () => {
     const r = await fetch(`/photos/${file}.webp`); if (!r.ok) throw new Error(`${file}: ${r.status}`);
     // decoded, turned and premultiplied away from the main thread, so a flight does not stutter
@@ -19,7 +19,7 @@ const picture = (file: string) => {
   return cache.get(file)!;
 };
 const font = new FontFace("Archivo Wide", `url(${wide})`, { weight: "100 900", stretch: "118%" });
-const word = (text: string, colour: string, size = 400, weight = 850) => {
+export const word = (text: string, colour: string, size = 400, weight = 850) => {
   const key = text + colour + size;
   if (!cache.has(key)) cache.set(key, font.load().then((f) => {
     document.fonts.add(f);
@@ -29,7 +29,7 @@ const word = (text: string, colour: string, size = 400, weight = 850) => {
   }));
   return cache.get(key)!;
 };
-const BLANK = new THREE.DataTexture(new Uint8Array([128, 128, 128, 255]), 1, 1); BLANK.needsUpdate = true;
+export const BLANK = new THREE.DataTexture(new Uint8Array([128, 128, 128, 255]), 1, 1); BLANK.needsUpdate = true;
 
 /* Points move towards the camera along its line of sight, so from the resting place the photograph is exactly as taken. */
 const VERT = `uniform sampler2D depth; uniform float relief; uniform float away; uniform float shade; uniform float framed; varying vec2 vUv; varying vec2 vAt;

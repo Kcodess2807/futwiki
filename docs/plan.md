@@ -270,15 +270,16 @@ A club's card offers "Enter the museum". It opens a real hall (a 360° photograp
 - **URLs:** `#/node/club:arsenal`, `#/story/club-season/3`, `#/learn/offside`. Hash URLs work on any static host with no server rules.
 - **State:** one Zustand store holding the selected node, story step and view. The URL and both views follow it.
 
-**Look: real photographs in 3D, one thing at a time.** The user approved the pictures in `docs/design` before this was built. It replaces the daylight stadium.
+**Look: the whole game on one planet.** The user approved the pictures in `docs/design/planet` on 23 December 2026. It replaces the photo journey and the plain list pages.
 
-- Each place is one full-screen scene with one subject: a trophy, a team, a player. One short sentence, at most about seven choices.
-- Every photograph has a depth map and stands in relief, so the camera can move through it. Scrolling, arrow keys or a click fly from one scene into the next.
-- Each scene has its own colour: green for the world, night blue for Europe, purple for the Premier League, red for Arsenal.
-- Archivo throughout, very large and wide for titles.
-- Built so far: World, Europe, Premier League, Arsenal, and all three guided stories, one photograph per step. Other places open in the list. The museums still have the earlier look.
-
-**Libraries:** Vite 8, React 19.3, TypeScript 7, three 0.188, react-three-fiber 9.8, drei 10.7, Zustand 5. Their published version requirements are compatible. Nothing else ships to the visitor.
+- One real Earth (NASA, by day and by night). Every country and club is a beam of light where it really is (`data/places.json`, Wikidata). `src/planet/views.ts` says what each place shows; `src/planet/Planet.tsx` draws it.
+- One camera flies between world, continent, country, league, competition and club. Drag turns, the wheel or two fingers zoom, and zooming on goes in or out one level. The names on the map are real buttons.
+- Lines on the map are always real links: rivalries, or the clubs of a competition reaching for its last winner.
+- A club with a good free photograph opens on its own ground (`src/stage/Ground.tsx`), in relief, with its name standing in it. The others open on the map in their colours. No American-football or baseball pictures for shared grounds.
+- Six countries and a few competitions have a real player or trophy in front of their place.
+- The three stories keep their full-screen photographs, one scene per step.
+- The list is the fallback for screen readers and for devices without 3D, and one button away for everyone.
+- Still in the older look: the museums and "How the game works".
 
 ## 7. Guided stories
 
