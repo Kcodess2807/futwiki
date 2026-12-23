@@ -183,7 +183,11 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   errors.push(...validateLinks(nodes, loadEdges(nodes), loadStories()));
   const read = (f: string) => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), "utf8"));
   const outside = validateMarks(nodes, read("flags"), read("marks"), (f) => existsSync(new URL(`../public/${f}`, import.meta.url)));
-  errors.push(...outside.errors, ...validateMuseums(nodes, read("museums"), read("rivalries"))); gaps.push(...outside.gaps);
+  errors.push(...outside.errors, ...validateMuseums(nodes, read("museums"), read("rivalries")));
+  for (const t of read("learn") as { id: string; asOf: string; sources: string[]; story?: string; text: string[] }[]) {
+    if (!isDate(t.asOf) || !t.sources.length || !t.sources.every(isUrl)) errors.push(`learn ${t.id}: needs asOf and sources`);
+    if (!t.text.length || (t.story && !loadStories().some((s) => s.id === t.story))) errors.push(`learn ${t.id}: no text, or an unknown story`);
+  } gaps.push(...outside.gaps);
   for (const e of errors) console.error(`✗ ${e}`);
   const rows = gaps.map((g) => `| ${g.name} | \`${g.id}\` | ${g.field} |`).join("\n");
   writeFileSync(

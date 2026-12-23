@@ -1,10 +1,12 @@
-import { lazy, Suspense, useEffect, useRef } from "react";
+import { Component, lazy, Suspense, useEffect, useRef } from "react";
 import { ink } from "./club";
+import { Learn } from "./Learn";
 import { logoOf, Mark } from "./marks";
+import { Outline } from "./Outline";
 import { arcsOf, confedOf, trail, type PlacedNode } from "./nav";
 import { Scene } from "./scene/Scene";
 import { Search } from "./Search";
-import { ACCENT, CHALK, graph, openStory, select, stories, useAtlas, useView, openMuseum } from "./store";
+import { ACCENT, CHALK, graph, openStory, select, stories, useAtlas, useView, openMuseum, openLearn, has3D } from "./store";
 import { StoryPanel } from "./Story";
 import type { Edge, Fact, Id, Known } from "./types";
 
@@ -12,7 +14,7 @@ const accentOf = (id: Id) => { const c = confedOf(graph, id); return c ? ACCENT[
 const day = (iso: string) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 
 function Bar({ selected }: { selected: Id | null }) {
-  const path = trail(graph, selected), inside = useAtlas((s) => s.museum !== null);
+  const path = trail(graph, selected), inside = useAtlas((s) => s.museum !== null), learn = useAtlas((s) => s.learn), list = useAtlas((s) => s.list);
   const ref = useRef<HTMLOListElement>(null);
   useEffect(() => { ref.current?.scrollTo(ref.current.scrollWidth, 0); }, [selected, inside]); // on a narrow screen, keep "here" in view
   return (
@@ -23,13 +25,18 @@ function Bar({ selected }: { selected: Id | null }) {
       </button>
       <nav className="trail" aria-label="Where you are">
         <ol ref={ref}>
-          <li>{selected ? <button onClick={() => select(null)}>World</button> : <span aria-current="page">World</span>}</li>
+          <li>{selected || learn ? <button onClick={() => select(null)}>World</button> : <span aria-current="page">World</span>}</li>
           {path.map((n) => (
             <li key={n.id}>{n.id === selected && !inside ? <span aria-current="page">{n.name}</span> : <button onClick={() => select(n.id)}>{n.name}</button>}</li>
           ))}
           {inside && <li><span aria-current="page">Museum</span></li>}
+          {learn && <li><span aria-current="page">How the game works</span></li>}
         </ol>
       </nav>
+      <div className="tools">
+        <button aria-current={learn ? "true" : undefined} onClick={() => openLearn()} aria-label="How the game works"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><path d="M10 5C8 3.6 5.4 3.2 2.5 3.4v12c2.9-.2 5.5.2 7.5 1.6 2-1.4 4.6-1.8 7.5-1.600v-12C14.6 3.2 12 3.6 10 5zM10 5v12" /></svg><span>How the game works</span></button>
+        {has3D && <button aria-pressed={list} onClick={() => { if (learn) select(null); useAtlas.setState({ list: !list }); }} aria-label={list ? "Show in 3D" : "Show as a list"}><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{list ? <path d="M10 2l7 4v8l-7 4-7-4V6zM3 6l7 4 7-4M10 10v8" /> : <path d="M3 5h2M8 5h9M3 10h2M8 10h9M3 15h2M8 15h9" />}</svg><span>{list ? "3D" : "List"}</span></button>}
+      </div>
       <Search />
     </header>
   );
@@ -231,22 +238,31 @@ function Card({ node }: { node: PlacedNode }) {
   );
 }
 
+/** If the 3D view breaks, for example because the graphics driver gives up, the list takes over. */
+class Unless3D extends Component<{ children: React.ReactNode }> {
+  state = { broken: false };
+  static getDerivedStateFromError() { return { broken: true }; }
+  componentDidCatch(e: unknown) { console.warn("3D view failed, showing the list instead.", e); useAtlas.setState({ list: true }); }
+  render() { return this.state.broken ? null : this.props.children; }
+}
+
 export function App() {
   const selected = useAtlas((s) => s.selected);
-  const story = useAtlas((s) => s.story), inside = useAtlas((s) => s.museum !== null);
+  const story = useAtlas((s) => s.story), inside = useAtlas((s) => s.museum !== null), learn = useAtlas((s) => s.learn), list = useAtlas((s) => s.list);
   const node = selected ? graph.byId.get(selected) : undefined;
   useEffect(() => {
     const esc = (e: KeyboardEvent) => { if (e.key === "Escape") { const s = useAtlas.getState(); select(s.museum !== null ? s.selected : null); } }; // out of the museum first, then back to the world
     addEventListener("keydown", esc);
     return () => removeEventListener("keydown", esc);
   }, []);
-  useEffect(() => { document.title = node ? `${node.name}, Football Atlas` : "Football Atlas"; }, [node]);
+  useEffect(() => { document.title = learn ? "How the game works, Football Atlas" : node ? `${node.name}, Football Atlas` : "Football Atlas"; }, [node, learn]);
   return (
-    <main className={node ? undefined : "home"}>
-      <Suspense fallback={null}><Scene /></Suspense>
-      {!inside && <Labels />}
+    <main className={learn ? "reading" : list ? "listing" : node ? undefined : "home"}>
+      {!list && <Unless3D><Suspense fallback={null}><Scene /></Suspense></Unless3D>}
+      {!list && !inside && !learn && <Labels />}
+      {list && !learn && <Outline />}
       <Bar selected={selected} />
-      {story ? <StoryPanel /> : inside ? <Suspense fallback={null}><MuseumPanel key={selected} /></Suspense> : node ? <Card key={node.id} node={node} /> : (
+      {learn ? <Learn /> : story ? <StoryPanel /> : inside ? <Suspense fallback={null}><MuseumPanel key={selected} /></Suspense> : node ? <Card key={node.id} node={node} /> : !list && (
         <section className="intro">
           <h1>Football Atlas</h1>
           <div className="lead">
@@ -256,7 +272,7 @@ export function App() {
               <button className="go quiet" onClick={() => select("body:fifa")}>Explore from the top</button>
             </div>
           </div>
-          <ul className="features">{stories.map((s) => <li key={s.id}><button onClick={() => openStory(s.id)}><strong>{s.title}</strong><span>{s.blurb}</span></button></li>)}</ul>
+          <ul className="features">{stories.map((s) => <li key={s.id}><button onClick={() => openStory(s.id)}><strong>{s.title}</strong><span>{s.blurb}</span></button></li>)}<li><button onClick={() => openLearn()}><strong>How the game works</strong><span>Eight short reads, from offside to transfers.</span></button></li></ul>
           <p className="legal">An independent guide, not connected with FIFA or any confederation, league or club. Logos and names belong to their owners and are shown only to identify them. Stadium photograph: Orlando Stadium, by Poly Haven.</p>
         </section>
       )}

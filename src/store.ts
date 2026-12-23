@@ -18,19 +18,23 @@ export const ARC: Record<Edge["type"], string> = {
   "qualifies-for": LIGHT, feeds: LIGHT, represents: LIGHT, "plays-in": CHALK, "promotes-to": "#8CF0B4", "relegates-to": "#FF9A86", "rival-of": "#FF6B5E",
 };
 
-interface State { selected: Id | null; hovered: Id | null; story: { id: string; step: number } | null; museum: number | null /* the stop on the tour, when inside the selected club's museum */ }
+interface State { selected: Id | null; hovered: Id | null; story: { id: string; step: number } | null; museum: number | null /* the stop on the tour, when inside the selected club's museum */; learn: string | null; list: boolean /* the plain list instead of 3D */ }
 
-const fromHash = (): Omit<State, "hovered"> => {
+const fromHash = (): Omit<State, "hovered" | "list"> => {
   const [, kind, id, n] = decodeURIComponent(location.hash).split("/");
+  if (kind === "learn") return { selected: null, story: null, museum: null, learn: id || "match" };
   if (kind === "story") {
     const story = stories.find((s) => s.id === id), step = Math.max(0, Math.min((Number(n) || 1) - 1, (story?.steps.length ?? 1) - 1));
-    if (story) return { selected: story.steps[step].focus, story: { id, step }, museum: null };
+    if (story) return { selected: story.steps[step].focus, story: { id, step }, museum: null, learn: null };
   }
-  if (kind === "museum" && graph.byId.get(id)?.kind === "club") return { selected: id, story: null, museum: Math.max(0, Math.floor(Number(n) || 1) - 1) };
-  return { selected: kind === "node" && graph.byId.has(id) ? id : null, story: null, museum: null };
+  if (kind === "museum" && graph.byId.get(id)?.kind === "club") return { selected: id, story: null, museum: Math.max(0, Math.floor(Number(n) || 1) - 1), learn: null };
+  return { selected: kind === "node" && graph.byId.has(id) ? id : null, story: null, museum: null, learn: null };
 };
 
-export const useAtlas = create<State>(() => ({ ...fromHash(), hovered: null }));
+/** Without WebGL there is no 3D view, so the atlas opens as a list. */
+export const has3D = (() => { try { return !!document.createElement("canvas").getContext("webgl2"); } catch { return false; } })();
+export const useAtlas = create<State>(() => ({ ...fromHash(), hovered: null, list: !has3D }));
+export const openLearn = (id = "match") => { location.hash = `/learn/${id}`; };
 
 /** The URL is the source of truth, so back, forward and shared links all work. */
 export const select = (id: Id | null) => { location.hash = id ? `/node/${id}` : "/"; };

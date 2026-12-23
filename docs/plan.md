@@ -265,18 +265,17 @@ A club's card offers "Enter the museum". It opens a real hall (a 360° photograp
 
 - **Breadcrumb**, always visible: `World › UEFA › England › Premier League › Arsenal`. "World" returns to the overview, as does `Esc`.
 - **Info card:** two-sentence explanation, key facts with "as of" dates and source links, then connected nodes. Side panel on desktop, bottom sheet on phones. Missing facts say "Not verified yet".
-- **Outline view:** the same tree as nested expandable lists with the same card. It opens automatically if WebGL fails and is one tap away everywhere.
+- **Outline view:** the same tree as nested expandable lists with the same card. It opens by itself when 3D is not available and is one tap away everywhere.
 - **Search:** ignores accents and matches aliases ("Bayern", "Munchen").
 - **URLs:** `#/node/club:arsenal`, `#/story/club-season/3`, `#/learn/offside`. Hash URLs work on any static host with no server rules.
 - **State:** one Zustand store holding the selected node, story step and view. The URL and both views follow it.
 
-**Look: a stadium at night.** This replaces the planetarium direction but keeps its calm.
+**Look: a real stadium by day.** This replaces the night stadium, at the user's request for real pictures.
 
-- The atlas hangs above a floodlit pitch. Governing bodies sit up among the lights and the players' level is the grass, so height still carries meaning.
-- Palette: night sky `#10182B`, turf `#1F5A3C`, mown stripe `#276B47`, chalk `#F2F0E6`, floodlight `#FFE9B8`, old ball leather `#B5703C`.
-- Football's own markings do the work: chalk lines for links, a centre circle for the selected node, shirt-style lettering for headings and monograms.
-- Six confederation accents, chosen in milestone 2 and checked for contrast and colour-blind separation.
-- The pitch and lights are the one bold element. Cards and text stay quiet.
+- The atlas stands in a 360° photograph of a real ground, lit by the light captured with it. The bodies hang above the pitch, highest at the top; countries, leagues and clubs stand on the grass.
+- Real national flags. Official logos for governing bodies and international competitions where a free file exists. No club crests and no player photos.
+- Inter throughout, white on dark glass, one white button per panel. Labels never overlap; the less important one hides.
+- Six confederation accents, on the balls and at the top of each card.
 
 **Libraries:** Vite 8, React 19.3, TypeScript 7, three 0.188, react-three-fiber 9.8, drei 10.7, Zustand 5. Their published version requirements are compatible. Nothing else ships to the visitor.
 
