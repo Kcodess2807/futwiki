@@ -270,12 +270,13 @@ A club's card offers "Enter the museum". It opens a real hall (a 360° photograp
 - **URLs:** `#/node/club:arsenal`, `#/story/club-season/3`, `#/learn/offside`. Hash URLs work on any static host with no server rules.
 - **State:** one Zustand store holding the selected node, story step and view. The URL and both views follow it.
 
-**Look: a real stadium by day.** This replaces the night stadium, at the user's request for real pictures.
+**Look: real photographs in 3D, one thing at a time.** The user approved the pictures in `docs/design` before this was built. It replaces the daylight stadium.
 
-- The atlas stands in a 360° photograph of a real ground, lit by the light captured with it. The bodies hang above the pitch, highest at the top; countries, leagues and clubs stand on the grass.
-- Real national flags. Official logos for governing bodies and international competitions where a free file exists. No club crests and no player photos.
-- Inter throughout, white on dark glass, one white button per panel. Labels never overlap; the less important one hides.
-- Six confederation accents, on the balls and at the top of each card.
+- Each place is one full-screen scene with one subject: a trophy, a team, a player. One short sentence, at most about seven choices.
+- Every photograph has a depth map and stands in relief, so the camera can move through it. Scrolling, arrow keys or a click fly from one scene into the next.
+- Each scene has its own colour: green for the world, night blue for Europe, purple for the Premier League, red for Arsenal.
+- Archivo throughout, very large and wide for titles.
+- Built so far: World, Europe, Premier League, Arsenal. Other places open in the list. Stories, museums and the remaining places still have the earlier look.
 
 **Libraries:** Vite 8, React 19.3, TypeScript 7, three 0.188, react-three-fiber 9.8, drei 10.7, Zustand 5. Their published version requirements are compatible. Nothing else ships to the visitor.
 

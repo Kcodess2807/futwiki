@@ -1,0 +1,92 @@
+[
+  {
+    "id": "wc",
+    "shows": "World Cup trophy, National Football Museum",
+    "author": "Ank Kumar",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_at_National_Football_Museum,_Manchester_02.jpg",
+    "changes": "Background removed; the lower right corner of the base, hidden in the photo, filled in from the left",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "ucls",
+    "shows": "European Cups in the Real Madrid museum",
+    "author": "Daniel from Calgary, Canada",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bernab%C3%A9u_Tour_(6)_(16618219209).jpg",
+    "changes": "Resized",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "champs",
+    "shows": "Arsenal lifting the Premier League title, 2026",
+    "author": "Chensiyuan",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_arsenal_crystal_palace_epl_champions_2026.jpg",
+    "changes": "Resized",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "saka-ars",
+    "shows": "Bukayo Saka, Arsenal",
+    "author": "Chensiyuan",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_bukayo_saka_arsenal_2025.jpg",
+    "changes": "Background removed",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "saka-eng",
+    "shows": "Bukayo Saka, England",
+    "author": "Bryan Berlin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Panama_27_June_26-108.jpg",
+    "changes": "Background removed",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "messi",
+    "shows": "Lionel Messi, Argentina",
+    "author": "Hossein Zohrevand",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lionel-Messi-Argentina-2022-FIFA-World-Cup_sharpness.jpg",
+    "changes": "Background removed",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "pulisic",
+    "shows": "Christian Pulisic, United States",
+    "author": "Bryan Berlin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christian_Pulisic_USMNT_v_Portugal_Mar_31_2026-99.jpg",
+    "changes": "Background removed",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "hakimi",
+    "shows": "Achraf Hakimi, Morocco",
+    "author": "MFonzatti",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Achraf_Hakimi_2024.jpg",
+    "changes": "Background removed",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "wood",
+    "shows": "Chris Wood, Nottingham Forest and New Zealand",
+    "author": "Sebalston",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chris_Wood_(cropped).jpg",
+    "changes": "Background removed",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "kubo",
+    "shows": "Takefusa Kubo, Japan",
+    "author": "Ali Mohammed Mahdi",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Takefusa_Kubo.jpg",
+    "changes": "Background removed",
+    "asOf": "2026-12-23"
+  }
+]

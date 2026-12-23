@@ -3,6 +3,20 @@
 Everything here was made by someone else. Each entry says where it came from, under what terms, and what was changed.
 Checked 23 December 2026.
 
+## Photographs on the journey
+
+`public/photos/` holds photographs from Wikimedia Commons. `data/photos.json` records, for each one, what it shows, the author, the
+licence, the Commons page and what was changed; the site shows the same under "Photos and sources".
+
+- Players were cut out of their backgrounds. No face, body, shirt or action was altered, and each stands on a separate panel.
+- The cut-out photographs under CC BY-SA are shared on the same licence.
+- `*-depth.webp` says how near each point of a photo is. It was estimated on this computer with Depth Anything V2 Small (Apache 2.0).
+  The site ships only the resulting pictures, not the model.
+- Oceania is shown by Chris Wood in his club shirt, because no large free photo in New Zealand's was found.
+
+A free licence covers the photograph only. **Players' rights to their image, and the trade marks and designs on shirts, trophies and boards,
+are separate and should be checked before a public launch.**
+
 ## Stadium
 
 | File | What | Source | Terms |
@@ -45,4 +59,4 @@ Bodies and competitions without a file on Commons show no logo. Club crests and 
 
 ## Typeface
 
-Inter, SIL Open Font License, from the `@fontsource-variable/inter` package.
+Archivo, SIL Open Font License, from the `@fontsource-variable/archivo` package.

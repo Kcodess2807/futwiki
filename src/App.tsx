@@ -4,9 +4,9 @@ import { Learn } from "./Learn";
 import { logoOf, Mark } from "./marks";
 import { Outline } from "./Outline";
 import { arcsOf, confedOf, trail, type PlacedNode } from "./nav";
-import { Scene } from "./scene/Scene";
 import { Search } from "./Search";
-import { ACCENT, CHALK, graph, openStory, select, stories, useAtlas, useView, openMuseum, openLearn, has3D } from "./store";
+import { ACCENT, CHALK, graph, select, useAtlas, useView, openMuseum, openLearn, has3D } from "./store";
+import { stageOf } from "./stage/stages";
 import { StoryPanel } from "./Story";
 import type { Edge, Fact, Id, Known } from "./types";
 
@@ -246,6 +246,8 @@ class Unless3D extends Component<{ children: React.ReactNode }> {
   render() { return this.state.broken ? null : this.props.children; }
 }
 
+const Journey = lazy(() => import("./stage/Journey")), Scene = lazy(() => import("./scene/Scene").then((m) => ({ default: m.Scene })));
+
 export function App() {
   const selected = useAtlas((s) => s.selected);
   const story = useAtlas((s) => s.story), inside = useAtlas((s) => s.museum !== null), learn = useAtlas((s) => s.learn), list = useAtlas((s) => s.list);
@@ -255,27 +257,15 @@ export function App() {
     addEventListener("keydown", esc);
     return () => removeEventListener("keydown", esc);
   }, []);
+  const staged = !list && !learn && !story && !inside && stageOf(selected) >= 0;
   useEffect(() => { document.title = learn ? "How the game works, Football Atlas" : node ? `${node.name}, Football Atlas` : "Football Atlas"; }, [node, learn]);
   return (
-    <main className={learn ? "reading" : list ? "listing" : node ? undefined : "home"}>
-      {!list && <Unless3D><Suspense fallback={null}><Scene /></Suspense></Unless3D>}
-      {!list && !inside && !learn && <Labels />}
+    <main className={learn ? "reading" : list ? "listing" : staged ? "staged" : undefined}>
+      {!list && !learn && <Unless3D><Suspense fallback={null}>{staged ? <Journey /> : <Scene />}</Suspense></Unless3D>}
+      {!list && !inside && !learn && !staged && <Labels />}
       {list && !learn && <Outline />}
       <Bar selected={selected} />
-      {learn ? <Learn /> : story ? <StoryPanel /> : inside ? <Suspense fallback={null}><MuseumPanel key={selected} /></Suspense> : node ? <Card key={node.id} node={node} /> : !list && (
-        <section className="intro">
-          <h1>Football Atlas</h1>
-          <div className="lead">
-            <p>See how world football fits together, from the people who run it down to the clubs on the grass.</p>
-            <div className="actions">
-              <button className="go" onClick={() => openStory(stories[0].id)}>Start here</button>
-              <button className="go quiet" onClick={() => select("body:fifa")}>Explore from the top</button>
-            </div>
-          </div>
-          <ul className="features">{stories.map((s) => <li key={s.id}><button onClick={() => openStory(s.id)}><strong>{s.title}</strong><span>{s.blurb}</span></button></li>)}<li><button onClick={() => openLearn()}><strong>How the game works</strong><span>Eight short reads, from offside to transfers.</span></button></li></ul>
-          <p className="legal">An independent guide, not connected with FIFA or any confederation, league or club. Logos and names belong to their owners and are shown only to identify them. Stadium photograph: Orlando Stadium, by Poly Haven.</p>
-        </section>
-      )}
+      {staged ? null : learn ? <Learn /> : story ? <StoryPanel /> : inside ? <Suspense fallback={null}><MuseumPanel key={selected} /></Suspense> : node ? <Card key={node.id} node={node} /> : null}
     </main>
   );
 }
