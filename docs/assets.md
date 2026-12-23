@@ -36,6 +36,7 @@ licence, the Commons page and what was changed; the site shows the same under "P
 - `*-depth.webp` says how near each point of a photo is. It was estimated on this computer with Depth Anything V2 Small (Apache 2.0).
   The site ships only the resulting pictures, not the model.
 - New Zealand is shown by Chris Wood in his club shirt, because no large free photo in New Zealand's was found.
+- `public/photos/glory/` holds pictures of the great seasons told in the museums. `data/glory.json` records what each shows, its author and licence. Resized; three were cropped.
 
 A free licence covers the photograph only. **Players' rights to their image, and the trade marks and designs on shirts, trophies and boards,
 are separate and should be checked before a public launch.**

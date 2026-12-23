@@ -6,5 +6,117 @@
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:1_arsenal_crystal_palace_epl_champions_2026.jpg",
   "asOf": "2026-12-23"
+ },
+ "club:manchester-united/0": {
+  "file": "glory/manchester-united-0",
+  "shows": "The Manchester United team of 1957, with Matt Busby on the right",
+  "author": "Eskil Malmberg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Manchester_United_FC_1957.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:manchester-united/2": {
+  "file": "glory/manchester-united-2",
+  "shows": "United attacking in the 2008 Champions League final in Moscow",
+  "author": "nathan17",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2008_Champions_League_final_second_half.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:bayern-munich/2": {
+  "file": "glory/bayern-munich-2",
+  "shows": "The opening ceremony of the 2013 final at Wembley",
+  "author": "Radoslaw Rafael Zak",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Er%C3%B6ffnungszeremonie_Wembley_2013.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:dortmund/2": {
+  "file": "glory/dortmund-2",
+  "shows": "Dortmund players with the league shield, May 2011",
+  "author": "Steffen Flor",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Championship_celebration_Borussia_Dortmund_2011.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:inter-milan/1": {
+  "file": "glory/inter-milan-1",
+  "shows": "Inter fans at the 2010 Champions League final in Madrid",
+  "author": "Johnny Vulkan from New York, East Village, USA",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Forza_Inter!.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:ac-milan/2": {
+  "file": "glory/ac-milan-2",
+  "shows": "Milan lifting the European Cup in Manchester, 2003",
+  "author": "Soccer illustrated",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A.C._Milan_lifting_the_European_Cup_after_winning_the_2002%E2%80%9303_UEFA_Champions_League_-_20030528.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:marseille/0": {
+  "file": "glory/marseille-0",
+  "shows": "Coach Lucien Leduc and Josip Skoblar on the way to play Ajax, 1971",
+  "author": "Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersb",
+  "licence": "CC BY-SA 3.0 nl",
+  "source": "https://commons.wikimedia.org/wiki/File:Lucien_Leduc,_Josip_Skoblar.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:porto/0": {
+  "file": "glory/porto-0",
+  "shows": "The 1987 European Cup in the club’s own museum",
+  "author": "Threeohsix",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:1987_European_Cup_trophy_at_Museu_FC_Porto.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:porto/2": {
+  "file": "glory/porto-2",
+  "shows": "The 2004 Champions League trophy in the club’s own museum",
+  "author": "Threeohsix",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2004_UEFA_Champions_League_trophy_at_Museu_FC_Porto.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:barcelona/2": {
+  "file": "glory/barcelona-2",
+  "shows": "Gerard Piqué with the Champions League trophy in Rome, 2009",
+  "author": "galkiux from Barcelona, España",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Celebrando_la_Copa_de_Campeones_2008-09.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:ac-milan/0": {
+  "file": "glory/ac-milan-0",
+  "shows": "Milan players with the cup in Madrid, 1969",
+  "author": "Anefo",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spelers_van_Milaan_met_de_beker,_Bestanddeelnr_922-4700.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:juventus/0": {
+  "file": "glory/juventus-0",
+  "shows": "The Juventus team of 1933–34",
+  "author": "Unknown author",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:FC_Juventus_1933-34.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:ajax/0": {
+  "file": "glory/ajax-0",
+  "shows": "Johan Cruyff, right, playing at Arsenal in the European Cup, 1972",
+  "author": "Rob Mieremet / Anefo",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Arsenal_tegen_Ajax_0-1,_kwartfinale_Europacup_I_Johan_Cruijff_(rechts)_in_acti,_Bestanddeelnr_925-4752.jpg",
+  "asOf": "2026-12-23"
+ },
+ "club:river-plate/0": {
+  "file": "glory/river-plate-0",
+  "shows": "La Máquina, 1941: Muñoz, Moreno, Pedernera, Labruna and Loustau",
+  "author": "Unknown (property of Clarín)",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:La_Maquina.jpg",
+  "asOf": "2026-12-23"
  }
 }
