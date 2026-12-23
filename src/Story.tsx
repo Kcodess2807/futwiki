@@ -18,10 +18,13 @@ export function StoryPanel() {
   });
   return (
     <aside className="card story" aria-label={`Story: ${story.title}`}>
-      <button className="close" onClick={() => select(null)} aria-label="Leave the story and go back to the world">
-        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg>
-      </button>
+      <div className="head">
       <h2>{story.title}</h2>
+      <button className="close" onClick={() => select(null)} aria-label="Leave the story and go back to the world">
+        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
+      </button>
+      </div>
+      <div className="body">
       <p className="step" aria-live="polite">{now.text}</p>
       {now.source && <Checked f={{ asOf: "2026-12-23", source: now.source }} of="this step" />}
       <div className="controls">
@@ -36,6 +39,7 @@ export function StoryPanel() {
           <ul className="links">{stories.filter((s) => s.id !== id).map((s) => <li key={s.id}><button onClick={() => openStory(s.id)}>{s.title}</button></li>)}</ul>
         </>
       )}
+      </div>
     </aside>
   );
 }

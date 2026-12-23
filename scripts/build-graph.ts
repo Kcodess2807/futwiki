@@ -29,7 +29,7 @@ export function place(nodes: AtlasNode[]): PlacedNode[] {
     // FIFA's own tournaments fan out in front of it; a confederation's form a ring beneath it.
     pos.set(n.id, top
       ? [-46 + (i * 92) / (peers.length - 1), Y.globalComp, BACK + 12 + 12 * Math.sin((i / (peers.length - 1)) * Math.PI)]
-      : ring(pos.get(n.parent!)!, Y.continentalComp, 15, i, peers.length));
+      : ring(pos.get(n.parent!)!, Y.continentalComp, 19, i, peers.length));
   }
   // Associations: the listed ones fill a disc, the ten deep countries stand on its front edge with room for their clubs.
   for (const c of nodes) {
@@ -57,10 +57,10 @@ export function place(nodes: AtlasNode[]): PlacedNode[] {
     const [x, , z] = pos.get(l.id)!;
     // Lined up like a team photo, in alphabetical order: rows of five, each row behind standing higher, all in front of the league.
     const mine = nodes.filter((n) => n.kind === "club" && n.parent === l.id).sort((a, b) => a.name.localeCompare(b.name, "en"));
-    const rows = Math.ceil(mine.length / 5);
+    const rows = Math.ceil(mine.length / 5), rise = Math.min(2.9, 12.5 / (rows - 1)); // room for a name under every shirt
     mine.forEach((n, i) => {
       const row = Math.floor(i / 5), inRow = Math.min(5, mine.length - row * 5), up = rows - 1 - row;
-      pos.set(n.id, [x + ((i % 5) - (inRow - 1) / 2) * 5.6, Y.club + up * 1.9, z + 3 + row * 6]);
+      pos.set(n.id, [x + ((i % 5) - (inRow - 1) / 2) * 5.6, Y.club + up * rise, z + 3 + row * 6.4]);
     });
   }
   return nodes.map((n) => {

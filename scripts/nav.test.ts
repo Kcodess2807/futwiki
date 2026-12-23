@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { fitCamera, makeGraph, trail, viewOf, visibleSet, type Vec3 } from "../src/nav.ts";
+import { fitCamera, makeGraph, search, trail, viewOf, visibleSet, type Vec3 } from "../src/nav.ts";
 import { place } from "./build-graph.ts";
 import { loadEdges, loadStories } from "./edges.ts";
 import { loadNodes, validateLinks } from "./validate.ts";
@@ -42,6 +42,15 @@ test("fitted camera keeps every point on screen, wide or narrow", () => {
       assert.ok(Math.abs(p[1] - cam.position[1]) <= tanV * depth + 1e-6);
     }
   }
+});
+
+test("search ignores accents, knows country codes and puts the best match first", () => {
+  assert.equal(search(g, "sao paulo")[0].id, "club:sao-paulo");
+  assert.equal(search(g, "arsenal")[0].id, "club:arsenal");
+  assert.equal(search(g, "GER")[0].name, "Germany");
+  assert.ok(search(g, "champions league").some((n) => n.id === "comp:uefa-champions-league"));
+  assert.deepEqual(search(g, "  "), []);
+  assert.deepEqual(search(g, "zzzz"), []);
 });
 
 const linked = makeGraph(placed, loadEdges(loadNodes()));

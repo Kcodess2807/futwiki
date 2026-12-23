@@ -7,7 +7,32 @@
       "club:tottenham"
     ],
     "source": "https://en.wikipedia.org/wiki/North_London_derby",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "same-city"
+    ],
+    "story": [
+      {
+        "title": "The neighbour who moved in",
+        "text": "The clubs first met in 1887, but they were not neighbours then. That changed in 1913, when Arsenal moved from Woolwich to north London."
+      },
+      {
+        "title": "Winning it at their place",
+        "text": "Arsenal have clinched the league at White Hart Lane, the home of Tottenham, twice: in 1971 and in 2004."
+      }
+    ],
+    "record": {
+      "value": {
+        "wins": [
+          86,
+          61
+        ],
+        "draws": 53
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/North_London_derby",
+      "note": "League and cup games since 1909. The text of the page gives Tottenham one win more, which does not match its own total."
+    }
   },
   {
     "id": "rivalry:second-city-derby",
@@ -97,7 +122,33 @@
       "club:manchester-united"
     ],
     "source": "https://en.wikipedia.org/wiki/Liverpool_F.C.%E2%80%93Manchester_United_F.C._rivalry",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "region",
+      "title-race"
+    ],
+    "story": [
+      {
+        "title": "Two cities",
+        "text": "Liverpool had the port and Manchester had the mills. They competed over trade long before they competed at football."
+      },
+      {
+        "title": "Who has the most",
+        "text": "They are the two most successful clubs in England. For many fans this matters more than the derby against their own neighbours."
+      }
+    ],
+    "record": {
+      "value": {
+        "wins": [
+          73,
+          85
+        ],
+        "draws": 61
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Liverpool_F.C.%E2%80%93Manchester_United_F.C._rivalry",
+      "note": "All competitive games, as counted by the page."
+    }
   },
   {
     "id": "rivalry:manchester-derby",
@@ -217,7 +268,25 @@
       "club:dortmund"
     ],
     "source": "https://en.wikipedia.org/wiki/Der_Klassiker",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "title-race"
+    ],
+    "story": [
+      {
+        "title": "A modern rivalry",
+        "text": "This one is young. It grew in the 1990s, when Dortmund became strong enough to take the league from Bayern."
+      },
+      {
+        "title": "The final at Wembley",
+        "text": "In 2013 the two met in the Champions League final. Bayern won 2–1."
+      },
+      {
+        "title": "Is it really a classic?",
+        "text": "Many fans say no. Dortmund's oldest rival is Schalke, not Bayern."
+      }
+    ],
+    "record": null
   },
   {
     "id": "rivalry:derby-della-madonnina",
@@ -227,7 +296,38 @@
       "club:inter-milan"
     ],
     "source": "https://en.wikipedia.org/wiki/Derby_della_Madonnina",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "same-city",
+      "breakaway",
+      "class"
+    ],
+    "story": [
+      {
+        "title": "One club becomes two",
+        "text": "In 1908 members of Milan fell out over signing foreign players. Those who left founded Inter."
+      },
+      {
+        "title": "Screwdrivers and show-offs",
+        "text": "Milan was once the club of the workers and Inter the club of the middle class. That difference has mostly faded."
+      },
+      {
+        "title": "The statue on the roof",
+        "text": "The derby is named after the Madonnina, the statue on top of the cathedral of Milan."
+      }
+    ],
+    "record": {
+      "value": {
+        "wins": [
+          85,
+          91
+        ],
+        "draws": 71
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Derby_della_Madonnina",
+      "note": "As counted by the page."
+    }
   },
   {
     "id": "rivalry:acf-fiorentina-juventus-fc-rivalry",
@@ -267,7 +367,25 @@
       "club:inter-milan"
     ],
     "source": "https://en.wikipedia.org/wiki/Derby_d'Italia",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "title-race"
+    ],
+    "story": [
+      {
+        "title": "Named by a journalist",
+        "text": "Gianni Brera gave the match its name in 1967. The clubs come from different cities, Turin and Milan."
+      },
+      {
+        "title": "Nine goals in protest",
+        "text": "After a dispute in the 1960–61 season Inter sent their youth team to a replay. Juventus won 9–1, and Omar Sívori scored six."
+      },
+      {
+        "title": "The scandal called Calciopoli",
+        "text": "Juventus lost the 2005–06 title in a scandal, and it was given to Inter. The rivalry has been fiercer since."
+      }
+    ],
+    "record": null
   },
   {
     "id": "rivalry:derby-del-sole",
@@ -317,7 +435,33 @@
       "club:psg"
     ],
     "source": "https://en.wikipedia.org/wiki/Le_Classique",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "region",
+      "title-race"
+    ],
+    "story": [
+      {
+        "title": "Borrowed from Spain",
+        "text": "The name copies El Clásico. In the 1970s the match meant little, because Paris Saint-Germain was a new club."
+      },
+      {
+        "title": "Capital against port",
+        "text": "It caught fire in the late 1980s, when both wanted the same titles. It is also the capital against the province, north against south."
+      }
+    ],
+    "record": {
+      "value": {
+        "wins": [
+          35,
+          54
+        ],
+        "draws": 24
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Le_Classique",
+      "note": "All competitive games, as counted by the page."
+    }
   },
   {
     "id": "rivalry:derby-breton",
@@ -337,7 +481,33 @@
       "club:benfica"
     ],
     "source": "https://en.wikipedia.org/wiki/O_Cl%C3%A1ssico",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "region",
+      "title-race"
+    ],
+    "story": [
+      {
+        "title": "Lisbon against Porto",
+        "text": "These are the two largest cities in Portugal and its two most decorated clubs."
+      },
+      {
+        "title": "A rough start",
+        "text": "In the first meeting, a friendly in 1912, Benfica won 8–2. Porto had to wait eight years for a first victory."
+      }
+    ],
+    "record": {
+      "value": {
+        "wins": [
+          104,
+          93
+        ],
+        "draws": 64
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/O_Cl%C3%A1ssico",
+      "note": "All games counted by the page."
+    }
   },
   {
     "id": "rivalry:derby-de-lisboa",
@@ -347,7 +517,22 @@
       "club:sporting-cp"
     ],
     "source": "https://en.wikipedia.org/wiki/Derby_de_Lisboa",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "same-city",
+      "breakaway"
+    ],
+    "story": [
+      {
+        "title": "Eight players change sides",
+        "text": "In 1907 eight Benfica players moved to Sporting. The first derby came soon after, and Sporting won 2–1."
+      },
+      {
+        "title": "A city divided",
+        "text": "It is the biggest derby in Portugal, and Portuguese people follow it all over the world."
+      }
+    ],
+    "record": null
   },
   {
     "id": "rivalry:derby-do-minho",
@@ -377,7 +562,33 @@
       "club:feyenoord"
     ],
     "source": "https://en.wikipedia.org/wiki/De_Klassieker",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "region",
+      "class"
+    ],
+    "story": [
+      {
+        "title": "Artists and workers",
+        "text": "Amsterdam is known for its artists, Rotterdam for its port. Each city sees itself in its club."
+      },
+      {
+        "title": "A full house",
+        "text": "The biggest crowd was 65,562, in Rotterdam in 1966."
+      }
+    ],
+    "record": {
+      "value": {
+        "wins": [
+          96,
+          63
+        ],
+        "draws": 51
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/De_Klassieker",
+      "note": "All games counted by the page."
+    }
   },
   {
     "id": "rivalry:afc-ajax-psv-eindhoven-rivalry",
@@ -407,7 +618,37 @@
       "club:fluminense"
     ],
     "source": "https://en.wikipedia.org/wiki/Fla%E2%80%93Flu",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "same-city",
+      "breakaway"
+    ],
+    "story": [
+      {
+        "title": "The biggest crowd of all",
+        "text": "In 1963 a Fla–Flu at the Maracanã drew 194,603 people, one of the largest crowds ever at a football match."
+      },
+      {
+        "title": "A name from a journalist",
+        "text": "The journalist Mário Filho made up the short name, and it stuck."
+      },
+      {
+        "title": "The first one",
+        "text": "They first met on 7 July 1912. Fluminense won 3–2."
+      }
+    ],
+    "record": {
+      "value": {
+        "wins": [
+          169,
+          144
+        ],
+        "draws": 148
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/Fla%E2%80%93Flu",
+      "note": "All games counted by the page."
+    }
   },
   {
     "id": "rivalry:classico-dos-milhoes",
@@ -507,7 +748,32 @@
       "club:lafc"
     ],
     "source": "https://en.wikipedia.org/wiki/El_Tr%C3%A1fico",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "same-city"
+    ],
+    "story": [
+      {
+        "title": "The derby before this one",
+        "text": "The Galaxy used to play a city derby against Chivas USA. That club closed in 2014, and LAFC took its place."
+      },
+      {
+        "title": "Zlatan arrives",
+        "text": "In the first meeting, in 2018, LAFC led 3–0. Zlatan Ibrahimović came on for his debut, scored twice, and the Galaxy won 4–3."
+      }
+    ],
+    "record": {
+      "value": {
+        "wins": [
+          10,
+          10
+        ],
+        "draws": 8
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/El_Tr%C3%A1fico",
+      "note": "All games counted by the page."
+    }
   },
   {
     "id": "rivalry:california-clasico",
@@ -627,7 +893,37 @@
       "club:real-madrid"
     ],
     "source": "https://en.wikipedia.org/wiki/El_Cl%C3%A1sico",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "politics",
+      "title-race"
+    ],
+    "story": [
+      {
+        "title": "More than football",
+        "text": "Madrid is the capital of Spain, and Barcelona the capital of Catalonia. For many people the match stands for that older argument."
+      },
+      {
+        "title": "A president killed",
+        "text": "In 1936, at the start of the civil war, Barcelona's president Josep Sunyol was arrested and shot by Franco's troops."
+      },
+      {
+        "title": "The whole world watches",
+        "text": "Hundreds of millions of people follow the match."
+      }
+    ],
+    "record": {
+      "value": {
+        "wins": [
+          106,
+          107
+        ],
+        "draws": 52
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/El_Cl%C3%A1sico",
+      "note": "Official games only."
+    }
   },
   {
     "id": "rivalry:nordderby",
@@ -647,7 +943,26 @@
       "club:river-plate"
     ],
     "source": "https://en.wikipedia.org/wiki/Supercl%C3%A1sico",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-23",
+    "origin": [
+      "same-city",
+      "class"
+    ],
+    "story": [
+      {
+        "title": "Both from the docks",
+        "text": "River was founded in 1901 and Boca in 1905, both in the port district of La Boca. River moved to the wealthier north in 1925."
+      },
+      {
+        "title": "The people and the millionaires",
+        "text": "Boca became the club of the workers and River the club of the rich. In truth both have fans from every walk of life."
+      },
+      {
+        "title": "Half the country",
+        "text": "By some counts more than 70 per cent of football fans in Argentina support one of the two."
+      }
+    ],
+    "record": null
   },
   {
     "id": "rivalry:olympique-lyonnais-as-saint-etienne-rivalry",
@@ -678,5 +993,36 @@
     ],
     "source": "https://en.wikipedia.org/wiki/La_Plata_derby",
     "asOf": "2026-12-23"
+  },
+  {
+    "id": "rivalry:fc-porto-sporting-cp-rivalry",
+    "name": null,
+    "clubs": [
+      "club:porto",
+      "club:sporting-cp"
+    ],
+    "source": "https://en.wikipedia.org/wiki/FC_Porto%E2%80%93Sporting_CP_rivalry",
+    "asOf": "2026-12-23",
+    "origin": [
+      "title-race"
+    ],
+    "story": [
+      {
+        "title": "The first champions",
+        "text": "In 1922 Porto and Sporting played for the first Campeonato de Portugal. Porto won it after a third match."
+      }
+    ],
+    "record": {
+      "value": {
+        "wins": [
+          95,
+          87
+        ],
+        "draws": 76
+      },
+      "asOf": "2026-12-23",
+      "source": "https://en.wikipedia.org/wiki/FC_Porto%E2%80%93Sporting_CP_rivalry",
+      "note": "All games counted by the page."
+    }
   }
 ]

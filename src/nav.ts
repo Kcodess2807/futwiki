@@ -53,6 +53,16 @@ export function arcsOf(g: Graph, id: Id): Edge[] {
   });
 }
 
+const plain = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ø/gi, "o").replace(/ł/gi, "l").replace(/ı/g, "i").toLowerCase();
+/** Best matches first: the whole name, then its start, then the start of a later word, then anywhere. Accents are ignored. */
+export function search(g: Graph, query: string, max = 7): PlacedNode[] {
+  const q = plain(query.trim());
+  if (!q) return [];
+  const score = (name: string) => { const s = plain(name); return s === q ? 0 : s.startsWith(q) ? 1 : s.includes(" " + q) ? 2 : s.includes(q) ? 3 : 9; };
+  return g.nodes.map((n) => ({ n, s: Math.min(...[n.name, ...(n.aliases ?? []), ...(n.kind === "association" ? [n.fifaCode] : []), ...(n.kind === "club" && n.fullName ? [n.fullName.value] : [])].map(score)) }))
+    .filter((r) => r.s < 9).sort((a, b) => a.s - b.s || a.n.name.length - b.n.name.length).slice(0, max).map((r) => r.n);
+}
+
 export interface View { visible: Map<Id, Role>; arcs: Edge[]; frame: Id[] }
 
 /** Everything on screen for a selection or a story step: what is shown, which arcs glow, what the camera frames. */

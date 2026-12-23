@@ -1,0 +1,1454 @@
+[
+  {
+    "club": "club:arsenal",
+    "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "Made in a weapons factory",
+        "text": "In 1886 workers at the Royal Arsenal in Woolwich, which made arms for the army, started a football team. They first called it Dial Square, after one of the workshops.",
+        "prop": "gear"
+      },
+      {
+        "title": "Across the river",
+        "text": "In 1913 the club left Woolwich for Highbury, on the other side of London. Tottenham already played close by, and the two have been rivals ever since.",
+        "prop": "bridge"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1930,
+        "to": 1938,
+        "title": "Herbert Chapman's machine",
+        "text": "Manager Herbert Chapman built the team of the decade. Arsenal won five league titles in the 1930s.",
+        "trophies": [
+          "League 1931",
+          "League 1933",
+          "League 1934",
+          "League 1935",
+          "League 1938",
+          "FA Cup 1930",
+          "FA Cup 1936"
+        ]
+      },
+      {
+        "from": 1971,
+        "to": 1971,
+        "title": "The first Double",
+        "text": "Arsenal won the league at White Hart Lane, the home of Tottenham. They added the FA Cup in the same season.",
+        "trophies": [
+          "League 1971",
+          "FA Cup 1971"
+        ]
+      },
+      {
+        "from": 1989,
+        "to": 1991,
+        "title": "Won in the last minute",
+        "text": "The 1989 title was won against Liverpool in the last game of the season, with a goal in the last minute.",
+        "trophies": [
+          "League 1989",
+          "League 1991"
+        ]
+      },
+      {
+        "from": 1998,
+        "to": 2005,
+        "title": "The Invincibles",
+        "text": "Under Arsène Wenger the team played a whole league season, 2003–04, without losing once.",
+        "trophies": [
+          "League 1998",
+          "League 2002",
+          "League 2004",
+          "FA Cup 1998",
+          "FA Cup 2002",
+          "FA Cup 2003",
+          "FA Cup 2005"
+        ]
+      },
+      {
+        "from": 2026,
+        "to": 2026,
+        "title": "Champions again",
+        "text": "After a wait of 22 years the league title came back to north London.",
+        "trophies": [
+          "League 2026"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:tottenham",
+    "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "Schoolboys and a horseman",
+        "text": "A group of schoolboys from a cricket club formed the team in 1882. It is named after Harry Hotspur, who is said to have got his nickname from the way he dug in his spurs.",
+        "prop": "bat"
+      },
+      {
+        "title": "The outsiders who won the cup",
+        "text": "Tottenham won the FA Cup in 1901 while still outside the Football League. No other club has done that since the league began.",
+        "prop": "cup"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1951,
+        "to": 1951,
+        "title": "Push and run",
+        "text": "Quick passing and constant movement brought the first league title, one year after promotion.",
+        "trophies": [
+          "League 1951"
+        ]
+      },
+      {
+        "from": 1961,
+        "to": 1963,
+        "title": "Glory years",
+        "text": "Bill Nicholson led the first team of the 20th century to win the league and the FA Cup in one season. Two years later Spurs won a European trophy, the first British club to do so.",
+        "trophies": [
+          "League 1961",
+          "FA Cup 1961",
+          "FA Cup 1962",
+          "Cup Winners' Cup 1963"
+        ]
+      },
+      {
+        "from": 1981,
+        "to": 1984,
+        "title": "Cup kings",
+        "text": "Two FA Cups in a row were followed by the UEFA Cup.",
+        "trophies": [
+          "FA Cup 1981",
+          "FA Cup 1982",
+          "UEFA Cup 1984"
+        ]
+      },
+      {
+        "from": 2025,
+        "to": 2025,
+        "title": "The long wait ends",
+        "text": "Spurs beat Manchester United in the final of the Europa League. It was their first trophy for 17 years.",
+        "trophies": [
+          "Europa League 2025"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:liverpool",
+    "source": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "Born from a quarrel",
+        "text": "Everton used to play at Anfield. In 1892 they fell out with the owner of the ground, John Houlding, and left. He had a stadium and no team, so he started one.",
+        "prop": "stadium"
+      },
+      {
+        "title": "Hillsborough",
+        "text": "In 1989 a crush at an FA Cup semi-final in Sheffield cost the lives of 97 Liverpool supporters. The club and the city have remembered them ever since.",
+        "prop": "candles"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1964,
+        "to": 1974,
+        "title": "Shankly builds it",
+        "text": "Bill Shankly took over in the second division and made Liverpool champions.",
+        "trophies": [
+          "League 1964",
+          "League 1966",
+          "League 1973",
+          "FA Cup 1965",
+          "FA Cup 1974",
+          "UEFA Cup 1973"
+        ]
+      },
+      {
+        "from": 1976,
+        "to": 1984,
+        "title": "Kings of Europe",
+        "text": "Bob Paisley won three European Cups as manager. Joe Fagan added a fourth straight after him.",
+        "trophies": [
+          "European Cup 1977",
+          "European Cup 1978",
+          "European Cup 1981",
+          "European Cup 1984",
+          "League 1976",
+          "League 1977",
+          "League 1979",
+          "League 1980",
+          "League 1982",
+          "League 1983",
+          "League 1984"
+        ]
+      },
+      {
+        "from": 2005,
+        "to": 2005,
+        "title": "Three goals and a shootout",
+        "text": "The final against Milan ended 3–3. Liverpool won the Champions League on penalties.",
+        "trophies": [
+          "Champions League 2005"
+        ]
+      },
+      {
+        "from": 2019,
+        "to": 2025,
+        "title": "Klopp and after",
+        "text": "Jürgen Klopp brought back the Champions League and then the league title, the club's first in the Premier League era. Another title followed after he left.",
+        "trophies": [
+          "Champions League 2019",
+          "League 2020",
+          "League 2025"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:manchester-united",
+    "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "Railway workers",
+        "text": "The club began in 1878 as Newton Heath, a team of railway workers. Close to ruin, it was rescued by local businessmen and became Manchester United in 1902.",
+        "prop": "train"
+      },
+      {
+        "title": "Munich",
+        "text": "In 1958 the plane bringing the team home from a European match crashed at Munich. Twenty-three people died, eight of them players. Manager Matt Busby survived and built again.",
+        "prop": "candles"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1956,
+        "to": 1968,
+        "title": "The Busby years",
+        "text": "Ten years after the Munich crash, United became the first English club to win the European Cup.",
+        "trophies": [
+          "League 1956",
+          "League 1957",
+          "League 1965",
+          "League 1967",
+          "FA Cup 1963",
+          "European Cup 1968"
+        ]
+      },
+      {
+        "from": 1993,
+        "to": 2001,
+        "title": "Ferguson and the Treble",
+        "text": "Alex Ferguson ended a wait of 26 years for the league. In 1999 his team won the league, the FA Cup and the Champions League in one season.",
+        "trophies": [
+          "League 1993",
+          "League 1994",
+          "League 1996",
+          "League 1997",
+          "League 1999",
+          "League 2000",
+          "League 2001",
+          "Champions League 1999"
+        ]
+      },
+      {
+        "from": 2007,
+        "to": 2013,
+        "title": "The last great run",
+        "text": "Five more league titles and another Champions League. Ferguson retired as champion.",
+        "trophies": [
+          "League 2007",
+          "League 2008",
+          "League 2009",
+          "League 2011",
+          "League 2013",
+          "Champions League 2008"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:real-madrid",
+    "source": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "A royal name",
+        "text": "The club was founded in 1902. In 1920 King Alfonso XIII gave it the title Real, which means royal, and a crown.",
+        "prop": "crown"
+      },
+      {
+        "title": "The builder",
+        "text": "Santiago Bernabéu became president in the 1940s. He built the great stadium that carries his name, and he brought the best players in the world to fill it.",
+        "prop": "stadium"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1956,
+        "to": 1960,
+        "title": "Five in a row",
+        "text": "The European Cup was new, and Madrid won the first five. Alfredo Di Stéfano was at the heart of the team.",
+        "trophies": [
+          "European Cup 1956",
+          "European Cup 1957",
+          "European Cup 1958",
+          "European Cup 1959",
+          "European Cup 1960"
+        ]
+      },
+      {
+        "from": 1986,
+        "to": 1990,
+        "title": "The Vulture squad",
+        "text": "A group of players from the club's own youth teams won five league titles in a row. They were named after Emilio Butragueño, nicknamed the Vulture.",
+        "trophies": [
+          "League 1986",
+          "League 1987",
+          "League 1988",
+          "League 1989",
+          "League 1990"
+        ]
+      },
+      {
+        "from": 1998,
+        "to": 2002,
+        "title": "Back on top of Europe",
+        "text": "After 32 years without it, Madrid won the biggest prize three times in five seasons.",
+        "trophies": [
+          "Champions League 1998",
+          "Champions League 2000",
+          "Champions League 2002"
+        ]
+      },
+      {
+        "from": 2014,
+        "to": 2024,
+        "title": "The new empire",
+        "text": "Six Champions League titles in eleven seasons, three of them in a row. No other club has done that in the Champions League era.",
+        "trophies": [
+          "Champions League 2014",
+          "Champions League 2016",
+          "Champions League 2017",
+          "Champions League 2018",
+          "Champions League 2022",
+          "Champions League 2024"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:barcelona",
+    "source": "https://en.wikipedia.org/wiki/FC_Barcelona",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "An advert in the paper",
+        "text": "In 1899 a Swiss man named Joan Gamper placed a newspaper advert looking for people to play football. Eleven came to the meeting, and the club was formed.",
+        "prop": "newspaper"
+      },
+      {
+        "title": "More than a club",
+        "text": "Barcelona became a symbol of Catalan culture. Its motto, Més que un club, means \"more than a club\". Its members still own it.",
+        "prop": "people"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1991,
+        "to": 1994,
+        "title": "The Dream Team",
+        "text": "Coach Johan Cruyff won four league titles in a row and the first European Cup in the club's history.",
+        "trophies": [
+          "League 1991",
+          "League 1992",
+          "League 1993",
+          "League 1994",
+          "European Cup 1992"
+        ]
+      },
+      {
+        "from": 2005,
+        "to": 2006,
+        "title": "Ronaldinho smiles",
+        "text": "The Brazilian led a new team to two league titles and a second European crown.",
+        "trophies": [
+          "League 2005",
+          "League 2006",
+          "Champions League 2006"
+        ]
+      },
+      {
+        "from": 2009,
+        "to": 2011,
+        "title": "Guardiola and Messi",
+        "text": "Pep Guardiola's team won every competition it entered in 2009, six in all.",
+        "trophies": [
+          "League 2009",
+          "League 2010",
+          "League 2011",
+          "Champions League 2009",
+          "Champions League 2011"
+        ]
+      },
+      {
+        "from": 2015,
+        "to": 2015,
+        "title": "A second Treble",
+        "text": "League, cup and Champions League in one season again. No European club had done that twice before.",
+        "trophies": [
+          "League 2015",
+          "Copa del Rey 2015",
+          "Champions League 2015"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:bayern-munich",
+    "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "Eleven men walk out",
+        "text": "On an evening in February 1900, eleven footballers left a Munich gymnastics club that would not let them join the football association. They founded Bayern the same night.",
+        "prop": "people"
+      },
+      {
+        "title": "Left out at first",
+        "text": "Bayern won a first national title in 1932. Even so, when the Bundesliga started in 1963, the club was not chosen to take part.",
+        "prop": "newspaper"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1972,
+        "to": 1976,
+        "title": "Beckenbauer, Müller, Maier",
+        "text": "Three young players grew into the best team in Europe and won the European Cup three times in a row.",
+        "trophies": [
+          "League 1972",
+          "League 1973",
+          "League 1974",
+          "European Cup 1974",
+          "European Cup 1975",
+          "European Cup 1976"
+        ]
+      },
+      {
+        "from": 2001,
+        "to": 2001,
+        "title": "Twenty-five years later",
+        "text": "A final against Valencia went to penalties. Bayern won it, 25 years after their last European Cup.",
+        "trophies": [
+          "League 2001",
+          "Champions League 2001"
+        ]
+      },
+      {
+        "from": 2013,
+        "to": 2013,
+        "title": "The Treble",
+        "text": "Bayern beat Dortmund in an all-German Champions League final and won all three big trophies.",
+        "trophies": [
+          "League 2013",
+          "DFB-Pokal 2013",
+          "Champions League 2013"
+        ]
+      },
+      {
+        "from": 2014,
+        "to": 2023,
+        "title": "Champions every year",
+        "text": "The league stayed in Munich for eleven seasons in a row. In 2020 Bayern won the Treble once more.",
+        "trophies": [
+          "League 2014",
+          "League 2015",
+          "League 2016",
+          "League 2017",
+          "League 2018",
+          "League 2019",
+          "League 2020",
+          "League 2021",
+          "League 2022",
+          "League 2023",
+          "Champions League 2020"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:dortmund",
+    "source": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "The priest at the door",
+        "text": "In 1909 young players from a Catholic youth group met in a pub to start their own club. Their priest came to break up the meeting and was stopped at the door.",
+        "prop": "mug"
+      },
+      {
+        "title": "Saved from ruin",
+        "text": "In 1929 the club paid for professional players, failed, and was left deep in debt. A local supporter covered the loss out of his own pocket.",
+        "prop": "coins"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1956,
+        "to": 1966,
+        "title": "First across Europe",
+        "text": "Three national titles came first. In 1966 Dortmund beat Liverpool and became the first German club to win a European trophy.",
+        "trophies": [
+          "League 1956",
+          "League 1957",
+          "League 1963",
+          "Cup Winners' Cup 1966"
+        ]
+      },
+      {
+        "from": 1995,
+        "to": 1997,
+        "title": "On top of Europe",
+        "text": "Two league titles, then a Champions League final won against Juventus in Munich.",
+        "trophies": [
+          "League 1995",
+          "League 1996",
+          "Champions League 1997"
+        ]
+      },
+      {
+        "from": 2011,
+        "to": 2012,
+        "title": "Klopp's young team",
+        "text": "Jürgen Klopp's side won the league twice in a row and added the cup.",
+        "trophies": [
+          "League 2011",
+          "League 2012",
+          "DFB-Pokal 2012"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:inter-milan",
+    "source": "https://en.wikipedia.org/wiki/Inter_Milan",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "Open to the world",
+        "text": "On 9 March 1908 some members left the Milan club because they wanted to accept more foreign players. They named their new club Internazionale.",
+        "prop": "globe"
+      },
+      {
+        "title": "A name taken away",
+        "text": "Under Fascist rule the club was merged with another and, for political reasons, renamed Ambrosiana.",
+        "prop": "newspaper"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1963,
+        "to": 1966,
+        "title": "The Great Inter",
+        "text": "Coach Helenio Herrera built the team Italians call Grande Inter. It won the European Cup twice in a row.",
+        "trophies": [
+          "League 1963",
+          "League 1965",
+          "League 1966",
+          "European Cup 1964",
+          "European Cup 1965"
+        ]
+      },
+      {
+        "from": 2006,
+        "to": 2010,
+        "title": "The Treble",
+        "text": "After a run of league titles, José Mourinho's team won the league, the cup and the Champions League in 2010. No Italian club had done it before.",
+        "trophies": [
+          "League 2007",
+          "League 2008",
+          "League 2009",
+          "League 2010",
+          "Coppa Italia 2010",
+          "Champions League 2010"
+        ]
+      },
+      {
+        "from": 2021,
+        "to": 2026,
+        "title": "A second star",
+        "text": "Title number twenty arrived in 2024, won in a derby against Milan. Another followed in 2026.",
+        "trophies": [
+          "League 2021",
+          "League 2024",
+          "League 2026"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:ac-milan",
+    "source": "https://en.wikipedia.org/wiki/AC_Milan",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "An Englishman abroad",
+        "text": "Herbert Kilpin, from England, founded the club in 1899 as a football and cricket club. That is why it is called Milan, the English name of the city, and not Milano.",
+        "prop": "bat"
+      },
+      {
+        "title": "One stadium, two clubs",
+        "text": "Milan moved to the San Siro in 1926. Since 1947 they have shared it with Inter, their greatest rivals.",
+        "prop": "stadium"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1963,
+        "to": 1969,
+        "title": "The first European Cups",
+        "text": "Milan won the European Cup for the first time, and won it again six years later.",
+        "trophies": [
+          "European Cup 1963",
+          "European Cup 1969",
+          "League 1968"
+        ]
+      },
+      {
+        "from": 1988,
+        "to": 1994,
+        "title": "Sacchi and Capello",
+        "text": "Arrigo Sacchi and then Fabio Capello coached a team that ruled Italy and Europe. It once went 58 league games without losing.",
+        "trophies": [
+          "League 1988",
+          "League 1992",
+          "League 1993",
+          "League 1994",
+          "European Cup 1989",
+          "European Cup 1990",
+          "Champions League 1994"
+        ]
+      },
+      {
+        "from": 2003,
+        "to": 2007,
+        "title": "Two more European crowns",
+        "text": "Coach Carlo Ancelotti won the Champions League twice: against Juventus on penalties, then against Liverpool.",
+        "trophies": [
+          "Champions League 2003",
+          "Champions League 2007",
+          "League 2004"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:juventus",
+    "source": "https://en.wikipedia.org/wiki/Juventus_FC",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "Schoolboys in Turin",
+        "text": "Students from a school in Turin founded the club in 1897. Juventus is the Latin word for youth.",
+        "prop": "book"
+      },
+      {
+        "title": "Stripes from Nottingham",
+        "text": "The first shirts were pink, but washing faded them. The club then took up the black and white stripes of an English team, Notts County.",
+        "prop": "shirt"
+      },
+      {
+        "title": "Sent down",
+        "text": "In 2006 Juventus was caught up in a scandal known as Calciopoli and sent down to Serie B for the first time. They won it and came straight back.",
+        "prop": "newspaper"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1931,
+        "to": 1935,
+        "title": "Five in a row",
+        "text": "With the Agnelli family behind the club, Juventus won five league titles one after another.",
+        "trophies": [
+          "League 1931",
+          "League 1932",
+          "League 1933",
+          "League 1934",
+          "League 1935"
+        ]
+      },
+      {
+        "from": 1977,
+        "to": 1985,
+        "title": "Trapattoni's decade",
+        "text": "Juventus became the first club to win all three major European trophies. The last came in 1985, in a final overshadowed by the disaster at the Heysel Stadium.",
+        "trophies": [
+          "League 1977",
+          "League 1978",
+          "League 1981",
+          "League 1982",
+          "League 1984",
+          "UEFA Cup 1977",
+          "Cup Winners' Cup 1984",
+          "European Cup 1985"
+        ]
+      },
+      {
+        "from": 1995,
+        "to": 1998,
+        "title": "Lippi's champions",
+        "text": "Marcello Lippi's team won three league titles and beat Ajax in a Champions League final decided on penalties.",
+        "trophies": [
+          "League 1995",
+          "League 1997",
+          "League 1998",
+          "Champions League 1996"
+        ]
+      },
+      {
+        "from": 2012,
+        "to": 2020,
+        "title": "Nine in a row",
+        "text": "No club had ever won the Italian league nine times running.",
+        "trophies": [
+          "League 2012",
+          "League 2013",
+          "League 2014",
+          "League 2015",
+          "League 2016",
+          "League 2017",
+          "League 2018",
+          "League 2019",
+          "League 2020"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:psg",
+    "source": "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "A young club",
+        "text": "Two clubs, Paris FC and Stade Saint-Germain, joined in 1970 to form Paris Saint-Germain.",
+        "prop": "people"
+      },
+      {
+        "title": "New owners",
+        "text": "In 2011 Qatar Sports Investments bought the club. Money and famous players followed.",
+        "prop": "coins"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1982,
+        "to": 1986,
+        "title": "The first trophies",
+        "text": "The French Cup came first, in 1982. The first league title followed four years later.",
+        "trophies": [
+          "French Cup 1982",
+          "French Cup 1983",
+          "League 1986"
+        ]
+      },
+      {
+        "from": 1994,
+        "to": 1996,
+        "title": "A European trophy",
+        "text": "A second league title was followed by the Cup Winners' Cup, the club's first European trophy.",
+        "trophies": [
+          "League 1994",
+          "Cup Winners' Cup 1996"
+        ]
+      },
+      {
+        "from": 2013,
+        "to": 2024,
+        "title": "Ruling France",
+        "text": "Ten league titles in twelve seasons, but the Champions League kept slipping away.",
+        "trophies": [
+          "League 2013",
+          "League 2014",
+          "League 2015",
+          "League 2016",
+          "League 2018",
+          "League 2019",
+          "League 2020",
+          "League 2022",
+          "League 2023",
+          "League 2024"
+        ]
+      },
+      {
+        "from": 2025,
+        "to": 2026,
+        "title": "Champions of Europe",
+        "text": "Under Luis Enrique the big one arrived at last, with a 5–0 win over Inter in the final. A year later PSG won it again.",
+        "trophies": [
+          "League 2025",
+          "League 2026",
+          "Champions League 2025",
+          "Champions League 2026"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:marseille",
+    "source": "https://en.wikipedia.org/wiki/Olympique_de_Marseille",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "Straight to the goal",
+        "text": "The club was founded in 1899, and at first rugby was its main team sport. The motto Droit au But, \"straight to the goal\", comes from rugby.",
+        "prop": "rugby"
+      },
+      {
+        "title": "The title that vanished",
+        "text": "In 1993 Marseille were found to have paid opponents to lose a league match. They lost that league title and were later sent down, but kept the Champions League.",
+        "prop": "coins"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1971,
+        "to": 1972,
+        "title": "Skoblar and Magnusson",
+        "text": "Josip Skoblar scored 44 league goals in one season as Marseille won two titles in a row.",
+        "trophies": [
+          "League 1971",
+          "League 1972"
+        ]
+      },
+      {
+        "from": 1989,
+        "to": 1993,
+        "title": "First in France",
+        "text": "Four league titles in a row came before the biggest night. Marseille beat Milan 1–0 and became the first French club to win the Champions League.",
+        "trophies": [
+          "League 1989",
+          "League 1990",
+          "League 1991",
+          "League 1992",
+          "Champions League 1993"
+        ]
+      },
+      {
+        "from": 2010,
+        "to": 2010,
+        "title": "Champions once more",
+        "text": "The first league title for 18 years.",
+        "trophies": [
+          "League 2010"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:benfica",
+    "source": "https://en.wikipedia.org/wiki/S.L._Benfica",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "A chemist's shop in Belém",
+        "text": "Twenty-four people met in 1904 at a pharmacy in Lisbon and founded Sport Lisboa. Four years later it joined with another club and became Sport Lisboa e Benfica.",
+        "prop": "bottle"
+      },
+      {
+        "title": "Players who left",
+        "text": "Playing conditions at the young club were poor, and in 1907 eight players moved to Sporting. The Lisbon rivalry began there.",
+        "prop": "people"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1960,
+        "to": 1965,
+        "title": "Beating Madrid and Barcelona",
+        "text": "Benfica beat Barcelona 3–2 in one European Cup final and Real Madrid 5–3 in the next.",
+        "trophies": [
+          "European Cup 1961",
+          "European Cup 1962",
+          "League 1960",
+          "League 1961",
+          "League 1963",
+          "League 1964",
+          "League 1965"
+        ]
+      },
+      {
+        "from": 1972,
+        "to": 1973,
+        "title": "A season without defeat",
+        "text": "In 1972–73 Benfica won the league without losing a match, the first Portuguese club to do so.",
+        "trophies": [
+          "League 1972",
+          "League 1973"
+        ]
+      },
+      {
+        "from": 2014,
+        "to": 2017,
+        "title": "Four in a row",
+        "text": "Benfica won the league four times running.",
+        "trophies": [
+          "League 2014",
+          "League 2015",
+          "League 2016",
+          "League 2017"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:porto",
+    "source": "https://en.wikipedia.org/wiki/FC_Porto",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "The wine merchant",
+        "text": "António Nicolau de Almeida sold port wine and discovered football on trips to England. He founded the club in 1893.",
+        "prop": "bottle"
+      },
+      {
+        "title": "Never down",
+        "text": "Porto, Benfica and Sporting are Portugal's Big Three. None of them has ever been relegated.",
+        "prop": "stadium"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1987,
+        "to": 1988,
+        "title": "A heel in Vienna",
+        "text": "Porto beat Bayern Munich in the European Cup final. Rabah Madjer scored one of the goals with the back of his heel.",
+        "trophies": [
+          "European Cup 1987",
+          "League 1988"
+        ]
+      },
+      {
+        "from": 1995,
+        "to": 1999,
+        "title": "Five in a row",
+        "text": "No other Portuguese club has won five league titles running.",
+        "trophies": [
+          "League 1995",
+          "League 1996",
+          "League 1997",
+          "League 1998",
+          "League 1999"
+        ]
+      },
+      {
+        "from": 2003,
+        "to": 2004,
+        "title": "Mourinho's Porto",
+        "text": "Coach José Mourinho won the UEFA Cup, and a year later the Champions League.",
+        "trophies": [
+          "League 2003",
+          "League 2004",
+          "UEFA Cup 2003",
+          "Champions League 2004"
+        ]
+      },
+      {
+        "from": 2011,
+        "to": 2011,
+        "title": "Unbeaten",
+        "text": "André Villas-Boas won the league without losing a game, and the Europa League as well.",
+        "trophies": [
+          "League 2011",
+          "Europa League 2011"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:sporting-cp",
+    "source": "https://en.wikipedia.org/wiki/Sporting_CP",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "A grandfather's gift",
+        "text": "José Alvalade started the club in 1906 with help from his grandfather, a viscount. He wanted it to be as great as the greatest in Europe.",
+        "prop": "crown"
+      },
+      {
+        "title": "A famous school",
+        "text": "Sporting is known for training young players. Luís Figo and Cristiano Ronaldo both grew up in its academy.",
+        "prop": "book"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1947,
+        "to": 1954,
+        "title": "The Five Violins",
+        "text": "Five forwards played together so well that they were compared to an orchestra. Sporting won seven titles in eight seasons.",
+        "trophies": [
+          "League 1947",
+          "League 1948",
+          "League 1949",
+          "League 1951",
+          "League 1952",
+          "League 1953",
+          "League 1954"
+        ]
+      },
+      {
+        "from": 1964,
+        "to": 1964,
+        "title": "Straight from a corner",
+        "text": "Sporting beat MTK Budapest over two matches to win the Cup Winners' Cup. The winning goal came directly from a corner kick.",
+        "trophies": [
+          "Cup Winners' Cup 1964"
+        ]
+      },
+      {
+        "from": 2021,
+        "to": 2025,
+        "title": "Champions again",
+        "text": "A wait of 19 years for the league ended in 2021. Two more titles came quickly, one after the other.",
+        "trophies": [
+          "League 2021",
+          "League 2024",
+          "League 2025"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:ajax",
+    "source": "https://en.wikipedia.org/wiki/AFC_Ajax",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "Named after a hero",
+        "text": "The club was founded in Amsterdam on 18 March 1900. Ajax is a warrior in the old Greek stories of Troy.",
+        "prop": "helmet"
+      },
+      {
+        "title": "A way of playing",
+        "text": "Under coach Rinus Michels, with Johan Cruyff on the pitch, any player could take any position. It became known as Total Football.",
+        "prop": "ball"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1966,
+        "to": 1973,
+        "title": "Total Football",
+        "text": "Three European Cups in a row made Ajax the best team in Europe.",
+        "trophies": [
+          "League 1966",
+          "League 1967",
+          "League 1968",
+          "League 1970",
+          "League 1972",
+          "League 1973",
+          "European Cup 1971",
+          "European Cup 1972",
+          "European Cup 1973"
+        ]
+      },
+      {
+        "from": 1987,
+        "to": 1992,
+        "title": "Two more European trophies",
+        "text": "Cruyff came back as coach and won the Cup Winners' Cup. The UEFA Cup followed five years later.",
+        "trophies": [
+          "Cup Winners' Cup 1987",
+          "UEFA Cup 1992"
+        ]
+      },
+      {
+        "from": 1994,
+        "to": 1996,
+        "title": "The kids of 1995",
+        "text": "Louis van Gaal's young team won the league unbeaten and then the Champions League. The winning goal came from Patrick Kluivert, aged 18.",
+        "trophies": [
+          "League 1994",
+          "League 1995",
+          "League 1996",
+          "Champions League 1995"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:feyenoord",
+    "source": "https://en.wikipedia.org/wiki/Feyenoord",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "Another pub, another club",
+        "text": "The club was founded in a Rotterdam pub in 1908 and was first called Wilhelmina. It later took the name of its neighbourhood.",
+        "prop": "mug"
+      },
+      {
+        "title": "The Tub",
+        "text": "The stadium opened in 1937. Everyone calls it De Kuip, which means the tub.",
+        "prop": "stadium"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1970,
+        "to": 1974,
+        "title": "First in the Netherlands",
+        "text": "Feyenoord beat Celtic in the European Cup final and then won the Intercontinental Cup, the first Dutch club to win both. The UEFA Cup came four years later.",
+        "trophies": [
+          "European Cup 1970",
+          "Intercontinental Cup 1970",
+          "League 1971",
+          "League 1974",
+          "UEFA Cup 1974"
+        ]
+      },
+      {
+        "from": 2002,
+        "to": 2002,
+        "title": "A final at home",
+        "text": "The UEFA Cup final was played in Rotterdam, and Feyenoord beat Borussia Dortmund in their own stadium.",
+        "trophies": [
+          "UEFA Cup 2002"
+        ]
+      },
+      {
+        "from": 2017,
+        "to": 2023,
+        "title": "Back on the balcony",
+        "text": "A wait of 18 years for the league ended in 2017. A second title followed under Arne Slot.",
+        "trophies": [
+          "League 2017",
+          "League 2023"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:flamengo",
+    "source": "https://en.wikipedia.org/wiki/CR_Flamengo",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "It began with a boat",
+        "text": "Flamengo was founded in 1895 as a rowing club. It did not play an official football match until 1912.",
+        "prop": "boat"
+      },
+      {
+        "title": "Players from next door",
+        "text": "The first football team was made up largely of players who had walked out of Fluminense. That is how the Fla–Flu began.",
+        "prop": "people"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1980,
+        "to": 1983,
+        "title": "Zico's team",
+        "text": "Zico led Flamengo to the Copa Libertadores. Then they beat Liverpool 3–0 in Tokyo and became world champions.",
+        "trophies": [
+          "League 1980",
+          "League 1982",
+          "League 1983",
+          "Copa Libertadores 1981",
+          "Intercontinental Cup 1981"
+        ]
+      },
+      {
+        "from": 2019,
+        "to": 2022,
+        "title": "Two goals in three minutes",
+        "text": "Losing the 2019 Libertadores final to River Plate, Flamengo scored twice at the very end. Gabriel Barbosa got both.",
+        "trophies": [
+          "League 2019",
+          "League 2020",
+          "Copa Libertadores 2019",
+          "Copa Libertadores 2022"
+        ]
+      },
+      {
+        "from": 2025,
+        "to": 2026,
+        "title": "A fourth Libertadores",
+        "text": "Flamengo became champions of South America for the fourth time.",
+        "trophies": [
+          "Copa Libertadores 2025",
+          "League 2025",
+          "League 2026"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:fluminense",
+    "source": "https://en.wikipedia.org/wiki/Fluminense_FC",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "Football comes to Rio",
+        "text": "Oscar Cox had learned the game in Europe. In 1902 he founded Fluminense, the first football club in the city, which until then preferred rowing.",
+        "prop": "ball"
+      },
+      {
+        "title": "The three colours",
+        "text": "The club settled on burgundy, white and green. Its supporters are known as the Tricolor.",
+        "prop": "shirt"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1970,
+        "to": 1984,
+        "title": "Champions of Brazil",
+        "text": "A national title in 1970 was followed by another in 1984.",
+        "trophies": [
+          "League 1970",
+          "League 1984"
+        ]
+      },
+      {
+        "from": 2010,
+        "to": 2012,
+        "title": "From the edge to the top",
+        "text": "Late in 2009 the chance of Fluminense going down was put at 98 per cent. They stayed up, and a year later they were champions.",
+        "trophies": [
+          "League 2010",
+          "League 2012"
+        ]
+      },
+      {
+        "from": 2023,
+        "to": 2024,
+        "title": "America at last",
+        "text": "Fluminense beat Boca Juniors at the Maracanã to win their first Copa Libertadores.",
+        "trophies": [
+          "Copa Libertadores 2023",
+          "Recopa Sudamericana 2024"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:boca-juniors",
+    "source": "https://en.wikipedia.org/wiki/Boca_Juniors",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "Boys from the docks",
+        "text": "In 1905 a group of boys, the sons of Italian immigrants, founded a club in the port district of La Boca. Its people still call themselves Xeneizes, the Genoese.",
+        "prop": "people"
+      },
+      {
+        "title": "The colours of a ship",
+        "text": "The founders agreed to use the flag of the next ship to enter the port. It was Swedish, so Boca wear blue and gold.",
+        "prop": "ship"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1977,
+        "to": 1978,
+        "title": "First in America",
+        "text": "Coach Juan Carlos Lorenzo won the Copa Libertadores twice in a row.",
+        "trophies": [
+          "Copa Libertadores 1977",
+          "Copa Libertadores 1978"
+        ]
+      },
+      {
+        "from": 1998,
+        "to": 2003,
+        "title": "Bianchi and Riquelme",
+        "text": "Carlos Bianchi's team won the Libertadores three times and the Intercontinental Cup twice.",
+        "trophies": [
+          "Copa Libertadores 2000",
+          "Copa Libertadores 2001",
+          "Copa Libertadores 2003",
+          "Intercontinental Cup 2000",
+          "Intercontinental Cup 2003"
+        ]
+      },
+      {
+        "from": 2007,
+        "to": 2007,
+        "title": "Riquelme returns",
+        "text": "Juan Román Riquelme came back to the club, and Boca won a sixth Libertadores.",
+        "trophies": [
+          "Copa Libertadores 2007"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:river-plate",
+    "source": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "An English name",
+        "text": "Two teams joined to form the club in 1901. The name is the English one for the great river beside Buenos Aires, the Río de la Plata.",
+        "prop": "ship"
+      },
+      {
+        "title": "Leaving the docks",
+        "text": "River began close to La Boca, the home of its great rival. After some very expensive signings in the 1930s it became known as Los Millonarios, the millionaires.",
+        "prop": "coins"
+      },
+      {
+        "title": "The fall",
+        "text": "River played the 2011–12 season in the second division. They won it and came straight back up.",
+        "prop": "ball"
+      }
+    ],
+    "glory": [
+      {
+        "from": 1941,
+        "to": 1947,
+        "title": "The Machine",
+        "text": "The forward line of the 1940s moved so smoothly together that it was called La Máquina.",
+        "trophies": [
+          "League 1941",
+          "League 1942",
+          "League 1945",
+          "League 1947"
+        ]
+      },
+      {
+        "from": 1986,
+        "to": 1986,
+        "title": "Champions of the world",
+        "text": "River won the Copa Libertadores for the first time and then the Intercontinental Cup.",
+        "trophies": [
+          "Copa Libertadores 1986",
+          "Intercontinental Cup 1986"
+        ]
+      },
+      {
+        "from": 1996,
+        "to": 1997,
+        "title": "A second Libertadores",
+        "text": "Ten years after the first, River were champions of South America again.",
+        "trophies": [
+          "Copa Libertadores 1996"
+        ]
+      },
+      {
+        "from": 2015,
+        "to": 2018,
+        "title": "The final of all finals",
+        "text": "Under Marcelo Gallardo River won the Libertadores twice. The second was won against Boca in Madrid, the only final of a continental tournament ever played on another continent.",
+        "trophies": [
+          "Copa Libertadores 2015",
+          "Copa Libertadores 2018"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:la-galaxy",
+    "source": "https://en.wikipedia.org/wiki/LA_Galaxy",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "There at the start",
+        "text": "The Galaxy are one of the ten clubs that began Major League Soccer in 1996.",
+        "prop": "ball"
+      },
+      {
+        "title": "The Beckham effect",
+        "text": "In 2007 David Beckham joined from Real Madrid, and the club made headlines around the world.",
+        "prop": "newspaper"
+      }
+    ],
+    "glory": [
+      {
+        "from": 2000,
+        "to": 2005,
+        "title": "The first titles",
+        "text": "After losing three finals the Galaxy won the MLS Cup in 2002, and again in 2005.",
+        "trophies": [
+          "CONCACAF Champions' Cup 2000",
+          "MLS Cup 2002",
+          "MLS Cup 2005"
+        ]
+      },
+      {
+        "from": 2011,
+        "to": 2014,
+        "title": "Beckham, Donovan, Keane",
+        "text": "Three MLS Cups in four seasons under coach Bruce Arena.",
+        "trophies": [
+          "MLS Cup 2011",
+          "MLS Cup 2012",
+          "MLS Cup 2014"
+        ]
+      },
+      {
+        "from": 2024,
+        "to": 2024,
+        "title": "A sixth star",
+        "text": "Ten years after the last one, the Galaxy won a record sixth MLS Cup.",
+        "trophies": [
+          "MLS Cup 2024"
+        ]
+      }
+    ]
+  },
+  {
+    "club": "club:lafc",
+    "source": "https://en.wikipedia.org/wiki/Los_Angeles_FC",
+    "asOf": "2026-12-23",
+    "backstory": [
+      {
+        "title": "A new club for the city",
+        "text": "LAFC was founded in 2014, soon after another Los Angeles club, Chivas USA, closed down. It played its first season in 2018.",
+        "prop": "ball"
+      },
+      {
+        "title": "The 3252",
+        "text": "The loudest stand holds 3,252 people, and its supporters call themselves The 3252.",
+        "prop": "people"
+      }
+    ],
+    "glory": [
+      {
+        "from": 2019,
+        "to": 2019,
+        "title": "Best in the league",
+        "text": "In only its second season LAFC finished first in the regular season. Carlos Vela scored a record 34 goals.",
+        "trophies": [
+          "Supporters' Shield 2019"
+        ]
+      },
+      {
+        "from": 2022,
+        "to": 2022,
+        "title": "The Double",
+        "text": "LAFC finished first again and then won the MLS Cup, on penalties, after a goal by Gareth Bale in the last moments of extra time.",
+        "trophies": [
+          "Supporters' Shield 2022",
+          "MLS Cup 2022"
+        ]
+      },
+      {
+        "from": 2024,
+        "to": 2024,
+        "title": "The Open Cup",
+        "text": "A first U.S. Open Cup, won against Sporting Kansas City.",
+        "trophies": [
+          "U.S. Open Cup 2024"
+        ]
+      }
+    ]
+  }
+]
