@@ -7,7 +7,7 @@ const fs = require('fs'), path = require('path');
 const [tools, cache] = process.argv.slice(2);
 const { chromium } = require(path.join(tools, 'node_modules/playwright-core'));
 const ROOT = path.join(__dirname, '..'), J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
-const UA = { 'User-Agent': 'football-atlas-build/0.1' }, TODAY = new Date().toISOString().slice(0, 10);
+const UA = { 'User-Agent': 'asset-fetch/1.0' }, TODAY = new Date().toISOString().slice(0, 10);
 const ask = async (query) => {
   const r = await fetch('https://query.wikidata.org/sparql?' + new URLSearchParams({ query, format: 'json' }), { headers: UA });
   if (!r.ok) throw new Error('Wikidata answered ' + r.status);

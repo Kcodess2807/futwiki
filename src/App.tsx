@@ -18,9 +18,9 @@ function Bar({ selected, list }: { selected: Id | null; list: boolean }) {
   useEffect(() => { ref.current?.scrollTo(ref.current.scrollWidth, 0); }, [selected, inside]); // on a narrow screen, keep "here" in view
   return (
     <header className="bar">
-      <button className="brand" onClick={() => select(null)} aria-label="Football Atlas, back to the world">
+      <button className="brand" onClick={() => select(null)} aria-label="FutWiki, back to the world">
         <svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#fff" /><path d="M14 8.2l5.6 4.1-2.1 6.5h-7l-2.1-6.5z" fill="#0e1217" /><path d="M14 8.2V1.4M19.6 12.3l6.4-2.1M17.5 18.8l4 5.5M10.5 18.8l-4 5.5M8.4 12.3L2 10.2" stroke="#0e1217" strokeWidth="1.7" /></svg>
-        Football Atlas
+        FutWiki
       </button>
       <nav className="trail" aria-label="Where you are">
         <ol ref={ref}>
@@ -244,7 +244,7 @@ export function App() {
     return () => removeEventListener("keydown", esc);
   }, []);
   const facts = useAtlas((s) => s.facts), staged = !list && !learn, plain = list;
-  useEffect(() => { document.title = learn ? "How the game works, Football Atlas" : node ? `${node.name}, Football Atlas` : "Football Atlas"; }, [node, learn]);
+  useEffect(() => { document.title = learn ? "How the game works, FutWiki" : node ? `${node.name}, FutWiki` : "FutWiki"; }, [node, learn]);
   return (
     <main className={learn ? (plain ? "reading" : "reading staged") : plain ? "listing" : staged ? "staged" : undefined}>
       {staged && <Unless3D><Suspense fallback={null}>{inside ? <MuseumPanel key={selected} /> : story ? <Tale /> : <Journey />}</Suspense></Unless3D>}

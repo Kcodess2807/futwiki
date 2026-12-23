@@ -9,7 +9,7 @@ const LABEL = `SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mu
 type Row = Record<string, string | undefined>;
 async function ask(query: string): Promise<Row[]> {
   const url = "https://query.wikidata.org/sparql?" + new URLSearchParams({ query, format: "json" });
-  const get = () => fetch(url, { headers: { "User-Agent": "football-atlas-build/0.1" }, signal: AbortSignal.timeout(60_000) });
+  const get = () => fetch(url, { headers: { "User-Agent": "asset-fetch/1.0" }, signal: AbortSignal.timeout(60_000) });
   const res = await get().catch(get);
   if (!res.ok) throw new Error(`Wikidata answered ${res.status}, retry after ${res.headers.get("retry-after") ?? "a while"}`);
   const { results } = (await res.json()) as { results: { bindings: Record<string, { value: string }>[] } };

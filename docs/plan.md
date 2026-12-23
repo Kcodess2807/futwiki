@@ -1,4 +1,4 @@
-# Football Atlas: plan
+# FutWiki: plan
 
 Status: approved 23 December 2026, with two additions: a 3D museum for every club, and a football look for the whole site.
 Scope and facts come from `docs/research.md` (December 2026). Source checks below were run on 23 December 2026.
