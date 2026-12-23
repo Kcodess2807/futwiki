@@ -2,7 +2,7 @@
 import { lazy, Suspense, useEffect, useState, type ReactNode } from "react";
 import type { PlacedNode } from "../nav";
 import { Planet } from "../planet/Planet";
-import { championOf, CONTINENT, PLAYERS, routeOf, viewAt } from "../planet/views";
+import { championOf, CONTINENT, PLAYERS, viewAt } from "../planet/views";
 import { graph, openMuseum, openStory, select, stories, useAtlas } from "../store";
 import type { Fact, Id, Known } from "../types";
 import { Credits } from "./Flight";
@@ -45,13 +45,15 @@ function Words({ node, map, turn }: { node?: PlacedNode; map: boolean /* the map
       <Credits photos={PLAYERS.map((p) => p[1])} />
     </div>
   );
-  const star = STAR[node.id], stats = figures(node).filter((f): f is [string, Fact<unknown>, ReactNode?] => f[1] !== null && !(node.kind === "club" && f[1].value === 0)), next = onward(node);
+  const view = viewAt(graph, node.id), star = STAR[node.id], stats = figures(node).filter((f): f is [string, Fact<unknown>, ReactNode?] => f[1] !== null && !(node.kind === "club" && f[1].value === 0)), next = onward(node);
   const held = node.kind === "competition" && node.state !== "announced" ? node.holder : node.kind === "association" ? championOf(graph, node.id)?.held ?? null : null, name = node.kind === "confederation" ? CONTINENT[node.code].name : short(node);
   const hover = (id: Id | null) => () => useAtlas.setState({ hovered: id });
   return (
     <div className={map ? "low" : "low over"}>
       <h1 className={map ? undefined : "sr"} style={{ "--n": Math.max(...name.split(" ").map((w) => w.length)) } as React.CSSProperties}>{name}</h1>
       <p>{node.summary}</p>
+      {view.kind === "clubs" && <p className="hint">Taller lights have more titles. Point at one.</p>}
+      {view.kind === "countries" && <p className="hint">Point at a country to see who plays there.</p>}
       {(stats.length > 0 || held) && <dl>
         {stats.map(([label, f, show]) => <div key={label}><dd>{show ?? String(f.value)}</dd><dt>{label}</dt></div>)}
         {held && <div className="held"><dd>{held.value.node && graph.byId.has(held.value.node) ? <button onClick={() => select(held.value.node!)}>{held.value.name}</button> : held.value.name}</dd><dt>{node.kind === "association" ? "champions" : "won it last"}, {held.value.edition}</dt></div>}
@@ -63,7 +65,7 @@ function Words({ node, map, turn }: { node?: PlacedNode; map: boolean /* the map
         {(TELLS[node.id] ?? []).map((id) => <button key={id} className="pill line" onClick={() => openStory(id)}>{stories.find((t) => t.id === id)!.title}</button>)}
       </div>
       {next.length > 0 && <nav aria-label={node.kind === "club" ? "Plays in this season" : node.kind === "competition" ? "Clubs" : "Competitions"}><ul className="clubs">{node.kind === "club" && <li className="lead">Plays in</li>}{next.map((c) => <li key={c.id}><button onClick={() => select(c.id)} onPointerEnter={hover(c.id)} onPointerLeave={hover(null)}>{short(c)}</button></li>)}</ul></nav>}
-      <Credits photos={star ? [star] : []} grounds={node.kind === "club" ? [node.id] : routeOf(graph, viewAt(graph, node.id), (id) => !!GROUNDS[id]).map((id) => championOf(graph, id)?.club.id ?? id)} facts={[...stats.map(([l, f]) => [l[0].toUpperCase() + l.slice(1), f] as [string, Fact<unknown>]), ...(held ? [["Winner", held] as [string, Fact<unknown>]] : [])]} />
+      <Credits photos={star ? [star] : []} grounds={node.kind === "club" ? [node.id] : view.lit.map((n) => championOf(graph, n.id)?.club.id ?? n.id).filter((id) => GROUNDS[id])} facts={[...stats.map(([l, f]) => [l[0].toUpperCase() + l.slice(1), f] as [string, Fact<unknown>]), ...(held ? [["Winner", held] as [string, Fact<unknown>]] : [])]} />
     </div>
   );
 }
