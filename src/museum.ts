@@ -24,7 +24,7 @@ export type Exhibit =
   | { kind: "duel"; other: string; wins?: [number, number]; draws?: number } // `other` is a node id, or a plain name when the rival is not in the atlas
   | { kind: "shirts"; ids: Id[] }
   | { kind: "season"; names: string[] };
-export interface Stop { room: Room; title: string; text: string; source?: string; asOf?: string; note?: string; exhibit: Exhibit; visit?: Id[] }
+export interface Stop { room: Room; title: string; text: string; source?: string; asOf?: string; note?: string; exhibit: Exhibit; visit?: Id[]; photo?: string /* key of a glory-day photograph */ }
 
 type ClubNode = Extract<PlacedNode, { kind: "club" }>;
 const yearIn = (text: string) => text.match(/\b(18|19|20)\d\d\b/)?.[0];
@@ -41,7 +41,7 @@ export function tour(g: Graph, id: Id): { stops: Stop[]; written: boolean } {
     stops.push({ room: "Backstory", title: founded ? `Since ${founded}` : "Where they come from", text, source: from?.source, asOf: from?.asOf, exhibit: { kind: "shirt", year: String(founded ?? ""), line } });
   }
 
-  if (own) for (const e of own.glory) stops.push({ room: "Glory days", title: e.title, text: e.text, source: e.source ?? own.source, asOf: own.asOf, exhibit: { kind: "cups", cups: e.trophies, year: e.from === e.to ? String(e.from) : `${e.from}–${e.to}` } });
+  if (own) for (const [i, e] of own.glory.entries()) stops.push({ room: "Glory days", photo: `${id}/${i}`, title: e.title, text: e.text, source: e.source ?? own.source, asOf: own.asOf, exhibit: { kind: "cups", cups: e.trophies, year: e.from === e.to ? String(e.from) : `${e.from}–${e.to}` } });
   else if (club.titles) {
     const n = club.titles.value;
     stops.push({ room: "Glory days", title: n ? `Champions ${n === 1 ? "once" : `${n} times`}` : "A place kept free", source: club.titles.source, asOf: club.titles.asOf, note: club.titles.note,

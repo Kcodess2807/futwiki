@@ -4,7 +4,7 @@ import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import * as THREE from "three";
 import { ink } from "../club";
-import { GROUNDS } from "../grounds";
+import { GLORY, GROUNDS } from "../grounds";
 import { cups, type Cup, type Stop } from "../museum";
 import { cupGeometry } from "../scene/cup";
 import { glowPass } from "../scene/glow";
@@ -92,8 +92,8 @@ function Exhibits({ stop, club, half, tall, flip, here }: { stop: Stop; club: st
       <Side s={s} w={{ club, big: e.year || nameOf(club), lines: [e.line] }} />
       {home && n?.kind === "club" && <Side s={-s} w={{ club, big: n.stadium?.value.name ?? n.name, lines: ["Their home today"], photo: home }} />}
     </>; }
-    case "cups": { const list = cups(e.cups); return <>
-      <Side s={s} w={{ club, big: e.year }} />
+    case "cups": { const list = cups(e.cups), old = stop.photo ? GLORY[stop.photo] : undefined; return <>
+      <Side s={s} w={{ club, big: e.year, lines: old ? [old.shows] : [], photo: old?.file }} />
       {list.length > 0 && <Trophies list={list} x={-s * x} wide={half * 0.95} h={1.75} tall={tall} />}
     </>; }
     case "duel": return <>

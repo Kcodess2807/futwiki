@@ -44,7 +44,7 @@ export default function MuseumPanel() {
           <span>{step + 1} of {stops.length}</span>
         </div>
       </div>
-      <Credits photos={trophies.flatMap((c) => c.photo ?? [])} grounds={shown} earth={false} facts={now.source && now.asOf ? [["This exhibit", { source: now.source, asOf: now.asOf }]] : []} />
+      <Credits photos={trophies.flatMap((c) => c.photo ?? [])} grounds={shown} glory={now.photo} earth={false} facts={now.source && now.asOf ? [["This exhibit", { source: now.source, asOf: now.asOf }]] : []} />
     </section>
   );
 }
