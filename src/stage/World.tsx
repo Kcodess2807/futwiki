@@ -14,8 +14,9 @@ const seen = (z = 0) => 2 * (REST - z) * Math.tan((FOV * Math.PI) / 360); // hei
 const cache = new Map<string, Promise<THREE.Texture>>();
 const picture = (file: string) => {
   if (!cache.has(file)) cache.set(file, (async () => {
-    const img = new Image(); img.src = `/photos/${file}.webp`; await img.decode();
-    const t = new THREE.Texture(img); t.colorSpace = THREE.NoColorSpace; t.premultiplyAlpha = true; t.anisotropy = 8; t.needsUpdate = true; return t;
+    const r = await fetch(`/photos/${file}.webp`); if (!r.ok) throw new Error(`${file}: ${r.status}`);
+    // decoded, turned and premultiplied away from the main thread, so a flight does not stutter
+    const t = new THREE.Texture(await createImageBitmap(await r.blob(), { imageOrientation: "flipY", premultiplyAlpha: "premultiply", colorSpaceConversion: "none" })); t.flipY = false; t.colorSpace = THREE.NoColorSpace; t.anisotropy = 8; t.needsUpdate = true; return t;
   })());
   return cache.get(file)!;
 };
@@ -33,8 +34,8 @@ const word = (text: string, colour: string, size = 400, weight = 850) => {
 const BLANK = new THREE.DataTexture(new Uint8Array([128, 128, 128, 255]), 1, 1); BLANK.needsUpdate = true;
 
 /* Points move towards the camera along its line of sight, so from the resting place the photograph is exactly as taken. */
-const VERT = `uniform sampler2D depth; uniform float relief; uniform float away; uniform float shade; varying vec2 vUv; varying vec2 vAt;
-void main() { vUv = uv; float d = (texture2D(depth, uv).r - .35) * relief; vec3 p = position; if (shade > 0.) { p.xy *= 1.5; vUv = (uv - .5) * 1.5 + .5; } p.xy *= (away - d) / away; p.z += d; vAt = p.xy; gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.); }`;
+const VERT = `uniform sampler2D depth; uniform float relief; uniform float away; uniform float shade; uniform float framed; varying vec2 vUv; varying vec2 vAt;
+void main() { vUv = uv; float d = (texture2D(depth, uv).r - .35) * relief; if (framed > 0.) { vec2 e = smoothstep(0., .14, min(uv, 1. - uv)); d *= e.x * e.y; } vec3 p = position; if (shade > 0.) { p.xy *= 1.5; vUv = (uv - .5) * 1.5 + .5; } p.xy *= (away - d) / away; p.z += d; vAt = p.xy; gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.); }`;
 const FRAG = `uniform sampler2D map; uniform float on; uniform float shade; uniform float feather; uniform vec2 clip; uniform float dim; varying vec2 vUv; varying vec2 vAt;
 float ink(vec2 u, float b) { vec2 e = smoothstep(vec2(-.03), vec2(.03), u) * smoothstep(vec2(-.03), vec2(.03), 1. - u); return texture2D(map, u, b).a * e.x * e.y; }
 void main() { vec4 c = texture2D(map, vUv);
@@ -43,11 +44,11 @@ void main() { vec4 c = texture2D(map, vUv);
   if (feather > 0.) { vec2 e = min(vUv, 1. - vUv) / feather; c *= smoothstep(0., 1., min(e.x, e.y)); }
   c.rgb *= dim; gl_FragColor = c * on; }`;
 
-interface Pic { map: () => Promise<THREE.Texture>; depth?: string; height: number; fit?: number /* never wider than this */; relief?: number; at?: [number, number, number]; shade?: number; feather?: number; clip?: [number, number]; dim?: number; seg?: number; order?: number; away?: number; }
-function Pic({ map, depth, height: tallest, fit = Infinity, relief = 0, at = [0, 0, 0], shade = 0, feather = 0, clip, dim = 1, seg = 1, order = 0, away = REST }: Pic) {
+interface Pic { map: () => Promise<THREE.Texture>; depth?: string; height: number; fit?: number /* never wider than this */; relief?: number; at?: [number, number, number]; shade?: number; feather?: number; clip?: [number, number]; dim?: number; seg?: number; order?: number; away?: number; framed?: boolean /* flat at the edges, so a panel keeps straight sides */; }
+function Pic({ map, depth, height: tallest, fit = Infinity, relief = 0, at = [0, 0, 0], shade = 0, feather = 0, clip, dim = 1, seg = 1, order = 0, away = REST, framed = false }: Pic) {
   const gl = useThree((s) => s.gl), [size, setSize] = useState(1), height = Math.min(tallest, fit / size), mat = useMemo(() => new THREE.ShaderMaterial({
     vertexShader: VERT, fragmentShader: FRAG, transparent: true, depthWrite: false, depthTest: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor,
-    uniforms: { map: { value: BLANK }, depth: { value: BLANK }, relief: { value: 0 }, away: { value: away }, on: { value: 0 }, shade: { value: 0 }, feather: { value: 0 }, clip: { value: new THREE.Vector2() }, dim: { value: 1 } },
+    uniforms: { map: { value: BLANK }, depth: { value: BLANK }, relief: { value: 0 }, away: { value: away }, on: { value: 0 }, shade: { value: 0 }, framed: { value: framed ? 1 : 0 }, feather: { value: 0 }, clip: { value: new THREE.Vector2() }, dim: { value: 1 } },
   }), []);
   useEffect(() => {
     let live = true;
@@ -124,10 +125,10 @@ function Figure({ name, word: text, tall, h, x, top, relief = 0.95 }: { name: st
 /** The three competitions of one season, as three photographs side by side. */
 const ROADS = [["road-pl", "The league"], ["road-fa", "The FA Cup"], ["road-ucl", "The Champions League"]];
 const Roads = ({ tall }: { tall: boolean }) => {
-  const { width, height } = useThree((s) => s.size), across = (seen() * width) / height, w = tall ? across * 0.3 : Math.min(2.95, across * 0.29), h = w * 1.22;
-  return <>{ROADS.map(([name, label], i) => <group key={name} position={[(i - 1) * w * 1.07, tall ? 0.95 : 0.72, i === 1 ? 0 : 0.25]} rotation-y={(1 - i) * 0.16}>
+  const { width, height } = useThree((s) => s.size), across = (seen() * width) / height, w = tall ? across * 0.3 : Math.min(2.75, across * 0.27), h = w * 1.22;
+  return <>{ROADS.map(([name, label], i) => <group key={name} position={[(i - 1) * w * 1.07, tall ? 0.95 : 0.6, i === 1 ? 0 : 0.25]} rotation-y={(1 - i) * 0.16}>
     <Pic map={() => picture(name)} height={h} at={[0.1, -0.12, -0.15]} shade={0.5} order={i * 3 + 1} />
-    <Pic map={() => picture(name)} depth={`${name}-depth`} height={h} relief={0.55} seg={64} order={i * 3 + 2} away={100} />
+    <Pic map={() => picture(name)} depth={`${name}-depth`} height={h} relief={0.55} seg={64} order={i * 3 + 2} away={100} framed />
     <Pic map={() => word(label, "#fff", 96, 750)} height={tall ? 0.18 : 0.3} fit={w * 0.96} at={[0, -h / 2 - (tall ? 0.18 : 0.24), 0.05]} order={i * 3 + 3} />
   </group>)}</>;
 };
@@ -166,8 +167,8 @@ export const SCENES: Record<string, SceneDef> = {
 };
 
 function Rig({ scenes, cover, backs, veils, copy }: { scenes: string[]; cover: React.RefObject<HTMLDivElement | null>; veils: React.RefObject<HTMLDivElement | null>; backs: React.RefObject<HTMLDivElement | null>; copy: React.RefObject<HTMLDivElement | null> }) {
-  const { size } = useThree(), tall = size.width / size.height < 0.8, [now, setNow] = useState(() => Math.round(pos.p)), [warm, setWarm] = useState(false), look = useRef({ x: 0, y: 0 });
-  useEffect(() => { const t = setTimeout(() => setWarm(true), 1800); return () => clearTimeout(t); }, []); // the other scenes load once the first one stands
+  const { size } = useThree(), tall = size.width / size.height < 0.8, [now, setNow] = useState(() => Math.round(pos.p)), [near, setNear] = useState(-9), look = useRef({ x: 0, y: 0 });
+  useEffect(() => { const t = setTimeout(() => setNear(now), 1500); return () => clearTimeout(t); }, [now]); // the scenes next door load once the camera has landed, never during a flight
   useEffect(() => { const move = (e: PointerEvent) => { if (e.pointerType === "mouse") look.current = { x: e.clientX / innerWidth - 0.5, y: e.clientY / innerHeight - 0.5 }; }; addEventListener("pointermove", move); return () => removeEventListener("pointermove", move); }, []);
   const sway = useRef({ x: 0, y: 0 });
   useFrame(({ camera, clock }, dt) => {
@@ -183,7 +184,7 @@ function Rig({ scenes, cover, backs, veils, copy }: { scenes: string[]; cover: R
     const off = Math.abs(pos.p - pos.at); copy.current.style.opacity = String(Math.min(1, Math.max(0, 1.12 - off * 6.6))); copy.current.style.visibility = off > 0.17 ? "hidden" : ""; // the words belong to where you are going
     for (const stack of [backs.current, veils.current]) [...stack.children].forEach((c, n) => { (c as HTMLElement).style.visibility = n === i ? "visible" : "hidden"; });
   });
-  return <>{scenes.map((s, n) => (n === now || (warm && Math.abs(n - now) <= 1)) && <group key={`${n}${tall}`} visible={n === now}>{SCENES[s].view(tall)}</group>)}</>;
+  return <>{scenes.map((s, n) => (n === now || Math.abs(n - near) <= 1) && <group key={`${n}${tall}`} visible={n === now}>{SCENES[s].view(tall)}</group>)}</>;
 }
 
 export default function World(refs: React.ComponentProps<typeof Rig>) {
