@@ -2,12 +2,10 @@
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { useEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
-import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
-import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
-import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
-import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
 import { Mark } from "../marks";
 import type { PlacedNode } from "../nav";
+import type { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
+import { glowPass } from "../scene/glow";
 import { LITE, reducedMotion as still } from "../scene/quality";
 import { graph, select, useAtlas } from "../store";
 import type { Confed, Id } from "../types";
@@ -89,8 +87,7 @@ function Scene({ view, place, labels, card, star: figure }: { view: View; place:
   }, []);
   const glow = useMemo(() => {
     if (LITE) return null; // built-in graphics go without the glow pass
-    const target = new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, samples: 4 }), c = new EffectComposer(gl, target), b = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.5, 0.45, 0.7);
-    c.addPass(new RenderPass(scene, cam)); c.addPass(b); c.addPass(new OutputPass()); return { c, b };
+    const c = glowPass(gl, scene, cam, 0.5, 0.45, 0.7); return { c, b: c.passes[1] as UnrealBloomPass };
   }, []);
   useEffect(() => { glow?.c.setPixelRatio(gl.getPixelRatio()); glow?.c.setSize(size.width, size.height); LABEL.clear(); }, [size, glow]);
   useEffect(() => { document.fonts.ready.then(() => LABEL.clear()); return () => { glow?.c.dispose(); }; }, []);

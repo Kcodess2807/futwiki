@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { fitCamera, makeGraph, search, trail, viewOf, visibleSet, type Vec3 } from "../src/nav.ts";
-import { tour } from "../src/museum.ts";
+import { cups, tour } from "../src/museum.ts";
 import { place } from "./build-graph.ts";
 import { loadEdges, loadStories } from "./edges.ts";
 import { loadNodes, validateLinks } from "./validate.ts";
@@ -89,4 +89,8 @@ test("every club has a museum with a tour through real facts", () => {
   }
   const [a, b] = ["club:arsenal", "club:tottenham"].map((id) => tour(g, id).stops.find((s) => s.exhibit.kind === "duel" && s.exhibit.wins)!.exhibit as { wins: number[] });
   assert.deepEqual(a.wins, b.wins.toReversed(), "both museums tell the same record, each from its own side");
+});
+test("one trophy of each kind, and no photograph of a trophy that looked different then", () => {
+  assert.deepEqual(cups(["League 1931", "FA Cup 1930", "League 1933"]), [{ name: "League", note: "1931, 1933", metal: "#F0B838", photo: undefined }, { name: "FA Cup", note: "1930", metal: "#D49A66", photo: "fa-cup" }]);
+  assert.equal(cups(["European Cup 1960"])[0].photo, undefined); assert.equal(cups(["European Cup 1968"])[0].photo, "ucl"); assert.deepEqual(cups([]), []);
 });

@@ -6,5 +6,5 @@ const chip = () => {
   gl?.getExtension("WEBGL_lose_context")?.loseContext();
   return name;
 };
-/** Phones and built-in graphics get the same scene with a thinner crowd, one shadow light and no glow pass. */
+/** Phones and built-in graphics get the same scenes without the glow pass. */
 export const LITE = matchMedia("(pointer: coarse)").matches || innerWidth < 720 || /intel|mali|adreno|powervr|swiftshader|basic render/i.test(chip());

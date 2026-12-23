@@ -1,4 +1,4 @@
-/* The scene is a real stadium in daylight. The page on top of it is dark glass with white type: it reads over grass, seats and sky alike. */
+/* Dark glass and white type: it reads over the planet, photographs and the museum alike. */
 :root {
   --ink: #0b0d10;
   --glass: rgb(14 17 21 / .8);
@@ -13,7 +13,7 @@
 }
 * { box-sizing: border-box; }
 html, body, #root, main { height: 100%; margin: 0; }
-body { background: #8d9bab; color: var(--text); font: 400 1rem/1.55 var(--font); overflow: hidden; -webkit-font-smoothing: antialiased; }
+body { background: #02040b; color: var(--text); font: 400 1rem/1.55 var(--font); overflow: hidden; -webkit-font-smoothing: antialiased; }
 main { position: relative; }
 canvas { display: block; touch-action: none; }
 h1, h2, h3, h4, p, dl, dd, ol, ul { margin: 0; padding: 0; }
@@ -175,15 +175,7 @@ main.home > .labels::before { background: linear-gradient(to top, rgb(6 8 10 / .
   .links button { min-height: 44px; }
 }
 
-/* The museum */
-.enter { width: 100%; margin: 4px 0 20px; }
-.rooms { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
-.rooms button { padding: 7px 10px; border-radius: 99px; background: rgb(255 255 255 / .09); color: rgb(255 255 255 / .85); font-size: .8rem; font-weight: 600; }
-.rooms button:hover { background: rgb(255 255 255 / .18); }
-.rooms button[aria-current] { background: #fff; color: var(--ink); }
-.museum .title { margin: 0 0 8px; color: #fff; font-size: 1.35rem; font-weight: 750; letter-spacing: -.02em; line-height: 1.2; }
-.museum .step { font-size: 1.05rem; line-height: 1.55; font-weight: 450; }
-.museum .links { margin-top: 14px; }
+
 
 /* Tools in the bar */
 .tools { display: flex; gap: 6px; }
@@ -348,3 +340,26 @@ main.reading { background: radial-gradient(ellipse 70% 80% at 40% 30%, #0d7a4e, 
 @media (max-width: 719px) { .planet .over { display: grid; grid-template-columns: minmax(0, 1fr); right: 20px; } .over > .does { grid-column: 1; grid-row: auto; justify-content: flex-start; } .over dd { font-size: 1.9rem !important; } .photo > .shade { background: linear-gradient(rgb(2 4 11 / .55), transparent 15%, transparent 40%, rgb(2 4 11 / .8) 66%); } }
 .planet .low .clubs { align-items: baseline; }
 @media (max-width: 719px) { .planet .low .does { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -20px; padding-right: 20px; pointer-events: auto; touch-action: pan-x; } .planet .low .pill { flex: none; width: auto; } }
+
+/* The museum: a dark hall, with the guide's words on its floor */
+.journey.museum { background: #010208; }
+.museum .head { position: absolute; inset: 84px 0 auto; height: auto; padding: 0; display: flex; justify-content: center; z-index: 2; pointer-events: none; }
+.rooms { display: flex; gap: 30px; pointer-events: auto; } .rooms button { min-height: 44px; font-size: 1.05rem; font-weight: 650; letter-spacing: -.01em; color: rgb(255 255 255 / .72); } .rooms button:hover, .rooms button[aria-current] { color: #fff; } .rooms button[aria-current] { box-shadow: inset 0 -3px #fff; border-radius: 0; }
+.journey > .says { inset: auto 0 0; z-index: 1; padding: 90px 44px 34px; display: grid; justify-items: center; gap: 18px; text-align: center; background: linear-gradient(transparent, rgb(1 2 8 / .82) 38%); }
+.says > div:first-child { display: grid; justify-items: center; gap: 10px; animation: told .6s .15s both; } @keyframes told { from { opacity: 0; } }
+.museum .title { max-width: 22em; font-size: clamp(2rem, 3.7vw, 3.9rem); font-weight: 820; font-stretch: 112%; letter-spacing: -.045em; line-height: 1.02; text-wrap: balance; }
+.says p { max-width: 44em; font-size: clamp(1.05rem, 1.25vw, 1.3rem); line-height: 1.45; font-weight: 500; text-wrap: pretty; } .says .small { font-size: .9rem; color: rgb(255 255 255 / .78); }
+.museum .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 24px; } .museum .links button { min-height: 40px; font-weight: 700; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; }
+.museum .controls { margin: 0; gap: 10px; } .museum .controls button { min-height: 52px; padding: 0 28px; border-radius: 99px; font-size: 1.05rem; font-weight: 700; background: rgb(0 0 0 / .3); box-shadow: inset 0 0 0 2px rgb(255 255 255 / .5); } .museum .controls .next { background: #fff; box-shadow: none; } .museum .controls span { min-width: 4.4em; color: #fff; font-weight: 600; }
+.museum > .credits { position: absolute; z-index: 3; left: 44px; bottom: 34px; }
+.museum.flat { position: absolute; inset: var(--bar) 0 0; overflow: auto; background: var(--ink); padding: 40px 24px; display: grid; align-content: start; justify-items: center; gap: 28px; } .museum.flat > * { position: static; }
+@media (max-width: 719px) {
+  .museum .head { inset: 100px 0 auto; justify-content: flex-start; } .rooms { gap: 22px; padding: 0 20px; overflow-x: auto; scrollbar-width: none; } .rooms button { flex: none; }
+  .journey > .says { padding: 60px 20px 52px; gap: 13px; } .museum .title { font-size: 1.95rem; } .says p { font-size: 1.02rem; } .says .small { font-size: .84rem; }
+  .museum .links { flex-wrap: nowrap; justify-content: safe center; max-width: 100%; overflow-x: auto; scrollbar-width: none; } .museum .links button { white-space: nowrap; }
+  .museum > .credits { left: 20px; bottom: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .says > div:first-child { animation: none; } }
+.museum .head { border: 0; background: none; } .museum .links button { background: none !important; padding: 0; box-shadow: none; }
+.museum .head::before { content: none; }
+@media (min-width: 720px) { .journey .tally { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }

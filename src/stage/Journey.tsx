@@ -1,6 +1,5 @@
 // The planet with its words: every place in the atlas gets a name, one short text, a few numbers and somewhere to go next.
 import { useEffect, useState, type ReactNode } from "react";
-import groundData from "../../data/grounds.json";
 import type { PlacedNode } from "../nav";
 import { Planet } from "../planet/Planet";
 import { CONTINENT } from "../planet/views";
@@ -8,6 +7,7 @@ import { graph, openMuseum, openStory, select, stories, useAtlas } from "../stor
 import type { Fact, Id, Known } from "../types";
 import { Credits } from "./Flight";
 import { Ground } from "./Ground";
+import { GROUNDS } from "../grounds";
 
 /** Real people and trophies with a photograph of their own, standing in front of their place. */
 const STAR: Record<Id, string> = {
@@ -15,9 +15,6 @@ const STAR: Record<Id, string> = {
   "assoc:arg": "messi", "assoc:usa": "pulisic", "assoc:mar": "hakimi", "assoc:jpn": "kubo", "assoc:nzl": "wood", "assoc:eng": "saka-eng", "club:arsenal": "saka-ars",
 };
 const TELLS: Record<Id, string[]> = { "club:arsenal": ["club-season", "club-versus-country"], "comp:uefa-champions-league": ["reach-champions-league"] };
-
-/** A photograph of the ground, for the clubs that have a good free one. The others are shown on the map. */
-const GROUNDS = groundData as Record<Id, { file: string; author: string; licence: string; source: string } | undefined>;
 
 type Figure = [string, Known<unknown>, ReactNode?];
 const count = (n: number) => n.toLocaleString("en-GB"), short = (n: PlacedNode) => n.name.replace(/^(UEFA|FIFA|AFC|CAF|OFC|Concacaf|CONMEBOL) /, "");
@@ -64,7 +61,7 @@ function Words({ node, map, turn }: { node?: PlacedNode; map: boolean /* the map
         {(TELLS[node.id] ?? []).map((id) => <button key={id} className="pill line" onClick={() => openStory(id)}>{stories.find((t) => t.id === id)!.title}</button>)}
       </div>
       {next.length > 0 && <nav aria-label={node.kind === "club" ? "Plays in this season" : node.kind === "competition" ? "Clubs" : "Competitions"}><ul className="clubs">{node.kind === "club" && <li className="lead">Plays in</li>}{next.map((c) => <li key={c.id}><button onClick={() => select(c.id)} onPointerEnter={hover(c.id)} onPointerLeave={hover(null)}>{short(c)}</button></li>)}</ul></nav>}
-      <Credits photos={star ? [star] : []} ground={GROUNDS[node.id]} facts={[...stats.map(([l, f]) => [l[0].toUpperCase() + l.slice(1), f] as [string, Fact<unknown>]), ...(held ? [["Winner", held] as [string, Fact<unknown>]] : [])]} />
+      <Credits photos={star ? [star] : []} grounds={[node.id]} facts={[...stats.map(([l, f]) => [l[0].toUpperCase() + l.slice(1), f] as [string, Fact<unknown>]), ...(held ? [["Winner", held] as [string, Fact<unknown>]] : [])]} />
     </div>
   );
 }

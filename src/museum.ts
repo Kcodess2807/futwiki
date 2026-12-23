@@ -45,8 +45,8 @@ export function tour(g: Graph, id: Id): { stops: Stop[]; written: boolean } {
   else if (club.titles) {
     const n = club.titles.value;
     stops.push({ room: "Glory days", title: n ? `Champions ${n === 1 ? "once" : `${n} times`}` : "A place kept free", source: club.titles.source, asOf: club.titles.asOf, note: club.titles.note,
-      text: n ? `${club.name} have won the national championship ${n === 1 ? "once" : `${n} times`}. Each cup here stands for one title${n > 12 ? ", and the shelf only has room for twelve" : ""}.` : `${club.name} have not won the national championship yet. The shelf is waiting.`,
-      exhibit: { kind: "cups", cups: Array.from({ length: Math.min(n, 12) }, () => ""), year: n ? `${n} ${n === 1 ? "title" : "titles"}` : "Not yet" } });
+      text: n ? `${club.name} have won the national championship ${n === 1 ? "once" : `${n} times`}.` : `${club.name} have not won the national championship yet. The space is kept free.`,
+      exhibit: { kind: "cups", cups: n ? ["League"] : [], year: n ? `${n} ${n === 1 ? "title" : "titles"}` : "Not yet" } });
   }
 
   for (const r of rivalries.filter((r) => r.clubs.includes(id))) {
@@ -67,4 +67,18 @@ export function tour(g: Graph, id: Id): { stops: Stop[]; written: boolean } {
 }
 
 /** What a trophy is made of on the shelf: championships gold, continental and world cups silver, the rest bronze. */
-export const metalOf = (trophy: string) => /^(league|mls cup)\b/i.test(trophy) || !trophy ? "#F0B838" : /europ|champions|uefa|libertadores|world|intercontinental|conference|sudamericana|recopa|concacaf|fairs|cup winners/i.test(trophy) ? "#DCE3EC" : "#D49A66";
+export const metalOf = (trophy: string) => /^(league|mls cup)\b/i.test(trophy) ? "#F0B838" : /europ|champions|uefa|libertadores|world|intercontinental|conference|sudamericana|recopa|concacaf|fairs|cup winners/i.test(trophy) ? "#DCE3EC" : "#D49A66";
+
+export interface Cup { name: string; note: string; metal: string; photo?: string }
+/** One trophy of each kind, with its years. A photograph stands in only where the real trophy already looked like that: the FA Cup since 1911, the European Cup since 1967. */
+export function cups(won: string[], today = false): Cup[] {
+  const kinds = new Map<string, string[]>();
+  for (const w of won) { const [, name, year] = w.match(/^(.*?)(?: (\d{4}.*))?$/)!; kinds.set(name, [...(kinds.get(name) ?? []), ...(year ? [year] : [])]); }
+  return [...kinds].map(([name, years], i) => {
+    const latest = today ? 9999 : Math.max(0, ...years.map((y) => parseInt(y)));
+    const photo = name === "FA Cup" && latest >= 1911 ? "fa-cup" : /^(European Cup|(UEFA )?Champions League)$/.test(name) && latest >= 1967 ? "ucl" : undefined;
+    return { name, note: years.length > 3 ? `${years.length} times, ${years[0]} to ${years.at(-1)}` : years.join(", "), metal: today && !i ? "#F0B838" : metalOf(name), photo };
+  });
+}
+/** The exhibit in words, for those who cannot see it. */
+export const describe = (e: Exhibit, name: string, nameOf: (id: string) => string) => e.kind === "cups" ? cups(e.cups).filter((c) => c.note).map((c) => `${c.name}: ${c.note}`).join(". ") : e.kind === "duel" && e.wins ? `${name} ${e.wins[0]} wins, ${nameOf(e.other)} ${e.wins[1]} wins, ${e.draws} draws` : "";

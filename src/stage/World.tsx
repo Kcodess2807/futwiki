@@ -18,7 +18,7 @@ export const picture = (file: string) => {
   })());
   return cache.get(file)!;
 };
-const font = new FontFace("Archivo Wide", `url(${wide})`, { weight: "100 900", stretch: "118%" });
+export const font = new FontFace("Archivo Wide", `url(${wide})`, { weight: "100 900", stretch: "118%" });
 export const word = (text: string, colour: string, size = 400, weight = 850) => {
   const key = text + colour + size;
   if (!cache.has(key)) cache.set(key, font.load().then((f) => {

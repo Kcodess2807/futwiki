@@ -183,7 +183,7 @@ function whatIs(n: PlacedNode): string {
 
 const MuseumPanel = lazy(() => import("./MuseumPanel"));
 /** Pointing at the museum door is enough to start loading the hall behind it. */
-const fetchHall = () => { void import("./MuseumPanel"); void import("./scene/Museum"); for (const f of ["hall-4k.webp", "light-1k.hdr"]) void fetch(import.meta.env.BASE_URL + "museum/" + f); };
+const fetchHall = () => { void import("./MuseumPanel"); void import("./stage/Hall"); };
 
 function Card({ node }: { node: PlacedNode }) {
   const ref = useRef<HTMLElement>(null);
@@ -231,7 +231,7 @@ class Unless3D extends Component<{ children: React.ReactNode }> {
   render() { return this.state.broken ? null : this.props.children; }
 }
 
-const Journey = lazy(() => import("./stage/Journey")), Tale = lazy(() => import("./stage/Tale")), Scene = lazy(() => import("./scene/Scene").then((m) => ({ default: m.Scene })));
+const Journey = lazy(() => import("./stage/Journey")), Tale = lazy(() => import("./stage/Tale"));
 
 export function App() {
   const selected = useAtlas((s) => s.selected);
@@ -242,14 +242,14 @@ export function App() {
     addEventListener("keydown", esc);
     return () => removeEventListener("keydown", esc);
   }, []);
-  const facts = useAtlas((s) => s.facts), staged = !list && !learn && !inside, plain = list;
+  const facts = useAtlas((s) => s.facts), staged = !list && !learn, plain = list;
   useEffect(() => { document.title = learn ? "How the game works, Football Atlas" : node ? `${node.name}, Football Atlas` : "Football Atlas"; }, [node, learn]);
   return (
     <main className={learn ? "reading" : plain ? "listing" : staged ? "staged" : undefined}>
-      {!plain && !learn && <Unless3D><Suspense fallback={null}>{!staged ? <Scene /> : story ? <Tale /> : <Journey />}</Suspense></Unless3D>}
+      {staged && <Unless3D><Suspense fallback={null}>{inside ? <MuseumPanel key={selected} /> : story ? <Tale /> : <Journey />}</Suspense></Unless3D>}
       {plain && !learn && <Outline />}
       <Bar selected={selected} list={plain && !learn} />
-      {staged ? !story && facts && node && <Card key={node.id} node={node} /> : learn ? <Learn /> : story ? <StoryPanel /> : inside ? <Suspense fallback={null}><MuseumPanel key={selected} /></Suspense> : node ? <Card key={node.id} node={node} /> : null}
+      {staged ? !story && !inside && facts && node && <Card key={node.id} node={node} /> : learn ? <Learn /> : story ? <StoryPanel /> : inside ? <Suspense fallback={null}><MuseumPanel key={selected} /></Suspense> : node ? <Card key={node.id} node={node} /> : null}
     </main>
   );
 }
