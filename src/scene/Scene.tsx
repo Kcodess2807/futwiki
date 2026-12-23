@@ -1,6 +1,6 @@
 import { CameraControls, Environment, PerformanceMonitor } from "@react-three/drei";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { Suspense, use, useEffect, useMemo, useRef, useState } from "react";
+import { lazy, Suspense, use, useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 import { fitCamera, type Role, type Vec3 } from "../nav";
 import { graph, select, useAtlas, useView } from "../store";
@@ -9,6 +9,7 @@ import { Nodes, live } from "./Nodes";
 import { LITE, reducedMotion } from "./quality";
 import { ROOM, Stadium, SUN, TURN } from "./Stadium";
 
+const Museum = lazy(() => import("./Museum"));
 const FOV = 42, FOV_TALL = 70; // an upright phone needs a wider lens: the stands leave no room to step back
 const PHONE = 720; // matches the breakpoint in styles.css
 
@@ -19,11 +20,12 @@ function Flight() {
   const { size, gl } = useThree();
   const selected = useAtlas((s) => s.selected);
   const { frame } = useView();
-  const first = useRef(true);
+  const first = useRef(true), inside = useAtlas((s) => s.museum !== null);
 
   useEffect(() => {
     const c = controls.current;
     if (!c) return;
+    if (inside) { first.current = true; return; } // the museum has its own camera; coming back out is a cut, not a flight
     const node = selected ? graph.byId.get(selected) : undefined;
     const points: Vec3[] = frame.map((id) => graph.byId.get(id)!.pos);
     const phone = size.width < PHONE;
@@ -53,12 +55,12 @@ function Flight() {
       fade.current = window.setTimeout(() => { go(); el.style.opacity = "1"; }, 160);
     } else go();
     first.current = false;
-  }, [selected, frame, size, gl]);
+  }, [selected, frame, size, gl, inside]);
 
   // The camera stays inside the photograph: above the grass, in front of the stands.
   useFrame(() => {
     const c = controls.current;
-    if (!c) return;
+    if (!c || inside) return;
     const p = c.camera.position;
     if (Math.abs(p.x) > ROOM.x || Math.abs(p.z) > ROOM.z || p.y > ROOM.y) c.dollyTo(c.distance * 0.97, false);
   });
@@ -105,8 +107,10 @@ function LabelDriver() {
   return null;
 }
 
+/** Indoors the light falls from the chandeliers. */
+const LAMPS = new THREE.Vector3(0.25, 1, -0.2).normalize();
 /** The sun of the photograph: it only has to throw the shadows, the light itself comes from the photo. */
-function Sun() {
+function Sun({ indoors }: { indoors: boolean }) {
   const light = useRef<THREE.DirectionalLight>(null);
   const at = useMemo(() => new THREE.Vector3(), []);
   useFrame(({ controls, camera }) => {
@@ -114,12 +118,12 @@ function Sun() {
     if (!l) return;
     (controls as unknown as CameraControls | null)?.getTarget(at);
     const reach = THREE.MathUtils.clamp(camera.position.distanceTo(at) * 0.7, 24, 220);
-    l.position.copy(at).addScaledVector(SUN, 400);
+    l.position.copy(at).addScaledVector(indoors ? LAMPS : SUN, 400);
     l.target.position.copy(at); l.target.updateMatrixWorld();
     const c = l.shadow.camera;
     if (Math.abs(c.right - reach) > reach * 0.04) { c.left = c.bottom = -reach; c.right = c.top = reach; c.updateProjectionMatrix(); }
   });
-  return <directionalLight ref={light} intensity={2.2} color="#fff4e2" castShadow shadow-mapSize={LITE ? [1024, 1024] : [2048, 2048]} shadow-camera-far={900} shadow-bias={-0.0006} shadow-normalBias={0.12} />;
+  return <directionalLight ref={light} intensity={indoors ? 1.7 : 2.2} color="#fff4e2" castShadow shadow-mapSize={LITE ? [1024, 1024] : [2048, 2048]} shadow-camera-far={900} shadow-bias={-0.0006} shadow-normalBias={0.12} />;
 }
 
 // Shirt lettering is painted once, so the lettering has to be there first. If it fails to load, a plain font will do.
@@ -139,6 +143,8 @@ function Exhibits() {
 }
 
 export function Scene() {
+  const inside = useAtlas((s) => s.museum !== null), [out, setOut] = useState(!inside);
+  if (!inside && !out) setOut(true); // someone who follows a link into a museum only loads the pitch when they walk out onto it
   const [dpr, setDpr] = useState(Math.min(devicePixelRatio, LITE ? 1.75 : 2));
   return (
     <Canvas shadows="percentage" dpr={dpr} camera={{ fov: FOV, near: 1, far: 6000, position: [0, 60, 190] }} gl={{ antialias: true, toneMapping: THREE.NeutralToneMapping, powerPreference: "high-performance" }}
@@ -146,12 +152,13 @@ export function Scene() {
       {/* Slow machines get fewer pixels before they get fewer frames. */}
       <PerformanceMonitor onDecline={() => setDpr((d) => Math.max(0.8, d * 0.8))} flipflops={3} />
       <color attach="background" args={["#8d9bab"]} />
-      <Stadium />
+      {out && <group visible={!inside}><Stadium /></group>}
       <Flight />
-      <Sun />
+      <Sun indoors={inside} />
       <Suspense fallback={null}>
-        <Environment files={import.meta.env.BASE_URL + "stadium/light-1k.hdr"} environmentRotation={[0, TURN, 0]} environmentIntensity={0.75} />
-        <Exhibits />
+        {!inside && <Environment files={import.meta.env.BASE_URL + "stadium/light-1k.hdr"} environmentRotation={[0, TURN, 0]} environmentIntensity={0.75} />}
+        {out && <group visible={!inside}><Exhibits /></group>}
+        {inside && <Suspense fallback={null}><Museum /></Suspense>}
       </Suspense>
     </Canvas>
   );

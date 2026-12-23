@@ -172,3 +172,13 @@ main.home > .labels::before { background: linear-gradient(to top, rgb(6 8 10 / .
   .label.selected { font-size: .88rem; }
   .links button { min-height: 44px; }
 }
+
+/* The museum */
+.enter { width: 100%; margin: 4px 0 20px; }
+.rooms { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+.rooms button { padding: 7px 10px; border-radius: 99px; background: rgb(255 255 255 / .09); color: rgb(255 255 255 / .85); font-size: .8rem; font-weight: 600; }
+.rooms button:hover { background: rgb(255 255 255 / .18); }
+.rooms button[aria-current] { background: #fff; color: var(--ink); }
+.museum .title { margin: 0 0 8px; color: #fff; font-size: 1.35rem; font-weight: 750; letter-spacing: -.02em; line-height: 1.2; }
+.museum .step { font-size: 1.05rem; line-height: 1.55; font-weight: 450; }
+.museum .links { margin-top: 14px; }

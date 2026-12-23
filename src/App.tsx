@@ -1,10 +1,10 @@
-import { Suspense, useEffect, useRef } from "react";
+import { lazy, Suspense, useEffect, useRef } from "react";
 import { ink } from "./club";
 import { logoOf, Mark } from "./marks";
 import { arcsOf, confedOf, trail, type PlacedNode } from "./nav";
 import { Scene } from "./scene/Scene";
 import { Search } from "./Search";
-import { ACCENT, CHALK, graph, openStory, select, stories, useAtlas, useView } from "./store";
+import { ACCENT, CHALK, graph, openStory, select, stories, useAtlas, useView, openMuseum } from "./store";
 import { StoryPanel } from "./Story";
 import type { Edge, Fact, Id, Known } from "./types";
 
@@ -12,9 +12,9 @@ const accentOf = (id: Id) => { const c = confedOf(graph, id); return c ? ACCENT[
 const day = (iso: string) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 
 function Bar({ selected }: { selected: Id | null }) {
-  const path = trail(graph, selected);
+  const path = trail(graph, selected), inside = useAtlas((s) => s.museum !== null);
   const ref = useRef<HTMLOListElement>(null);
-  useEffect(() => { ref.current?.scrollTo(ref.current.scrollWidth, 0); }, [selected]); // on a narrow screen, keep "here" in view
+  useEffect(() => { ref.current?.scrollTo(ref.current.scrollWidth, 0); }, [selected, inside]); // on a narrow screen, keep "here" in view
   return (
     <header className="bar">
       <button className="brand" onClick={() => select(null)} aria-label="Football Atlas, back to the world">
@@ -25,8 +25,9 @@ function Bar({ selected }: { selected: Id | null }) {
         <ol ref={ref}>
           <li>{selected ? <button onClick={() => select(null)}>World</button> : <span aria-current="page">World</span>}</li>
           {path.map((n) => (
-            <li key={n.id}>{n.id === selected ? <span aria-current="page">{n.name}</span> : <button onClick={() => select(n.id)}>{n.name}</button>}</li>
+            <li key={n.id}>{n.id === selected && !inside ? <span aria-current="page">{n.name}</span> : <button onClick={() => select(n.id)}>{n.name}</button>}</li>
           ))}
+          {inside && <li><span aria-current="page">Museum</span></li>}
         </ol>
       </nav>
       <Search />
@@ -188,6 +189,10 @@ function whatIs(n: PlacedNode): string {
   }
 }
 
+const MuseumPanel = lazy(() => import("./MuseumPanel"));
+/** Pointing at the museum door is enough to start loading the hall behind it. */
+const fetchHall = () => { void import("./MuseumPanel"); void import("./scene/Museum"); for (const f of ["hall-4k.webp", "light-1k.hdr"]) void fetch(import.meta.env.BASE_URL + "museum/" + f); };
+
 function Card({ node }: { node: PlacedNode }) {
   const ref = useRef<HTMLElement>(null);
   useEffect(() => { ref.current?.scrollTo(0, 0); }, [node.id]);
@@ -210,6 +215,7 @@ function Card({ node }: { node: PlacedNode }) {
       </div>
       <div className="body">
       <p className="summary">{node.summary}</p>
+      {node.kind === "club" && <button className="go enter" onPointerEnter={fetchHall} onFocus={fetchHall} onClick={() => openMuseum(node.id)}>Enter the museum</button>}
       {node.kind === "club" ? <><Connections node={node} /><h3>The club</h3><Facts node={node} /></> : <><Facts node={node} /><Connections node={node} /></>}
       <Links title="Confederations" nodes={kids.filter((k) => k.kind === "confederation")} />
       <Links title="For national teams" nodes={comps.filter((c) => c.kind === "competition" && c.entrants === "national-teams")} />
@@ -227,10 +233,10 @@ function Card({ node }: { node: PlacedNode }) {
 
 export function App() {
   const selected = useAtlas((s) => s.selected);
-  const story = useAtlas((s) => s.story);
+  const story = useAtlas((s) => s.story), inside = useAtlas((s) => s.museum !== null);
   const node = selected ? graph.byId.get(selected) : undefined;
   useEffect(() => {
-    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") select(null); };
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") { const s = useAtlas.getState(); select(s.museum !== null ? s.selected : null); } }; // out of the museum first, then back to the world
     addEventListener("keydown", esc);
     return () => removeEventListener("keydown", esc);
   }, []);
@@ -238,9 +244,9 @@ export function App() {
   return (
     <main className={node ? undefined : "home"}>
       <Suspense fallback={null}><Scene /></Suspense>
-      <Labels />
+      {!inside && <Labels />}
       <Bar selected={selected} />
-      {story ? <StoryPanel /> : node ? <Card key={node.id} node={node} /> : (
+      {story ? <StoryPanel /> : inside ? <Suspense fallback={null}><MuseumPanel key={selected} /></Suspense> : node ? <Card key={node.id} node={node} /> : (
         <section className="intro">
           <h1>Football Atlas</h1>
           <div className="lead">

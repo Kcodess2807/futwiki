@@ -18,15 +18,16 @@ export const ARC: Record<Edge["type"], string> = {
   "qualifies-for": LIGHT, feeds: LIGHT, represents: LIGHT, "plays-in": CHALK, "promotes-to": "#8CF0B4", "relegates-to": "#FF9A86", "rival-of": "#FF6B5E",
 };
 
-interface State { selected: Id | null; hovered: Id | null; story: { id: string; step: number } | null }
+interface State { selected: Id | null; hovered: Id | null; story: { id: string; step: number } | null; museum: number | null /* the stop on the tour, when inside the selected club's museum */ }
 
-const fromHash = (): Pick<State, "selected" | "story"> => {
+const fromHash = (): Omit<State, "hovered"> => {
   const [, kind, id, n] = decodeURIComponent(location.hash).split("/");
   if (kind === "story") {
     const story = stories.find((s) => s.id === id), step = Math.max(0, Math.min((Number(n) || 1) - 1, (story?.steps.length ?? 1) - 1));
-    if (story) return { selected: story.steps[step].focus, story: { id, step } };
+    if (story) return { selected: story.steps[step].focus, story: { id, step }, museum: null };
   }
-  return { selected: kind === "node" && graph.byId.has(id) ? id : null, story: null };
+  if (kind === "museum" && graph.byId.get(id)?.kind === "club") return { selected: id, story: null, museum: Math.max(0, Math.floor(Number(n) || 1) - 1) };
+  return { selected: kind === "node" && graph.byId.has(id) ? id : null, story: null, museum: null };
 };
 
 export const useAtlas = create<State>(() => ({ ...fromHash(), hovered: null }));
@@ -34,6 +35,7 @@ export const useAtlas = create<State>(() => ({ ...fromHash(), hovered: null }));
 /** The URL is the source of truth, so back, forward and shared links all work. */
 export const select = (id: Id | null) => { location.hash = id ? `/node/${id}` : "/"; };
 export const openStory = (id: string, step = 0) => { location.hash = `/story/${id}/${step + 1}`; };
+export const openMuseum = (id: Id, step = 0) => { location.hash = `/museum/${id}/${step + 1}`; };
 addEventListener("hashchange", () => useAtlas.setState({ ...fromHash(), hovered: null }));
 
 export function useView() {

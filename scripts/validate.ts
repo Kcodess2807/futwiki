@@ -2,6 +2,7 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import type { AtlasNode, Edge, Kind, Story } from "../src/types.ts";
+import type { Museum, Rivalry } from "../src/museum.ts";
 import { clubs } from "./clubs.ts";
 import { loadEdges, loadStories } from "./edges.ts";
 
@@ -148,6 +149,27 @@ export function validateMarks(nodes: AtlasNode[], flags: Flags, marks: Marks, ha
   return { errors, gaps };
 }
 
+/** Museum stories and rivalries: known clubs, a source and a date on each, trophies that carry the year they were won. */
+export function validateMuseums(nodes: AtlasNode[], museums: Museum[], rivalries: Rivalry[]): string[] {
+  const errors: string[] = [], clubs = new Set(nodes.filter((n) => n.kind === "club").map((n) => n.id));
+  for (const m of museums) {
+    if (!clubs.has(m.club)) errors.push(`museum: no club "${m.club}"`);
+    if (!isDate(m.asOf) || !isUrl(m.source)) errors.push(`museum ${m.club}: needs asOf and source`);
+    for (const s of [...m.backstory, ...m.glory]) if (!s.title || !s.text) errors.push(`museum ${m.club}: a story without a title or text`);
+    for (const g of m.glory) {
+      if (!(g.from <= g.to)) errors.push(`museum ${m.club}: "${g.title}" ends before it starts`);
+      for (const t of g.trophies) { const y = Number(t.match(/\d{4}/)?.[0]); if (!(y >= g.from - 1 && y <= g.to + 1)) errors.push(`museum ${m.club}: "${t}" lies outside "${g.title}"`); }
+    }
+  }
+  for (const r of rivalries) {
+    if (!r.clubs.some((c) => clubs.has(c))) errors.push(`rivalry ${r.id}: neither club is in the atlas`);
+    for (const c of r.clubs) if (c.startsWith("club:") && !clubs.has(c)) errors.push(`rivalry ${r.id}: no club "${c}"`);
+    if (!isDate(r.asOf) || !isUrl(r.source)) errors.push(`rivalry ${r.id}: needs asOf and source`);
+    if (r.record && (!isDate(r.record.asOf) || !isUrl(r.record.source) || !r.record.note)) errors.push(`rivalry ${r.id}: the record needs asOf, source and a note on what it counts`);
+  }
+  return errors;
+}
+
 export function loadNodes(): AtlasNode[] {
   return NODE_FILES.flatMap((f) => {
     const url = new URL(`../data/${f}.json`, import.meta.url);
@@ -161,7 +183,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   errors.push(...validateLinks(nodes, loadEdges(nodes), loadStories()));
   const read = (f: string) => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), "utf8"));
   const outside = validateMarks(nodes, read("flags"), read("marks"), (f) => existsSync(new URL(`../public/${f}`, import.meta.url)));
-  errors.push(...outside.errors); gaps.push(...outside.gaps);
+  errors.push(...outside.errors, ...validateMuseums(nodes, read("museums"), read("rivalries"))); gaps.push(...outside.gaps);
   for (const e of errors) console.error(`✗ ${e}`);
   const rows = gaps.map((g) => `| ${g.name} | \`${g.id}\` | ${g.field} |`).join("\n");
   writeFileSync(

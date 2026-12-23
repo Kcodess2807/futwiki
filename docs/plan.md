@@ -247,19 +247,19 @@ One pure function, `visibleSet(selectedId)`, returns: the selected node, its anc
 
 ## 5. Club museums
 
-Selecting a club offers "Enter the museum". The camera drops down the tunnel, under the pitch, into a hall in the club's colours. A chalk line on the floor leads through four rooms:
+A club's card offers "Enter the museum". It opens a real hall (a 360° photograph, see `docs/assets.md`) with one exhibit at a time and a guide's text beside it. Four rooms, always in this order:
 
-| Room | Question it answers | What you see in 3D |
+| Room | Question it answers | What stands there |
 |---|---|---|
-| Backstory | Where did this club come from? | A founding stone, then the origin story panel by panel |
-| Glory days | When were they great? | A timeline hall: each era is a lit bay, holding one cup for each trophy won |
-| Rivalry | Who do they hate, and why? | Two ends of one pitch facing each other in the two clubs' colours, with the head-to-head between them |
-| Connections | Who are they tied to? | The club at the centre, threads to rivals, city neighbours and shared competitions. Following a thread leads to that club's museum |
+| Backstory | Where did this club come from? | Its shirt in a glass case, beside a board with the year and the city |
+| Glory days | When were they great? | One stop per era: a cup for every trophy won, each with its name and year |
+| Rivals | Who do they hate, and why? | The two shirts facing each other, with the head-to-head between them where it is known |
+| Connections | Who are they tied to? | The shirts of the other clubs in town, then a cup for every competition of this season. Buttons lead to those clubs' museums |
 
-- **Two depths, always labelled.** All 212 clubs get a museum built from their club facts and connections. Hand-written stories come first for 24 clubs, chosen so that both sides of the great rivalries are covered: Arsenal, Tottenham, Liverpool, Manchester United, Real Madrid, Barcelona, Bayern, Dortmund, Inter, Milan, Juventus, PSG, Marseille, Benfica, Porto, Sporting, Ajax, Feyenoord, Flamengo, Fluminense, Boca Juniors, River Plate, LA Galaxy, LAFC.
-- Cups are original generic shapes, not copies of real trophies. No crests, no portraits. People appear by name only.
-- The same content is readable as a plain page in the outline view.
-- URL: `#/museum/club:arsenal/glory`.
+- **Two depths, always labelled.** All 212 clubs have a museum. 24 have hand-written stories (`data/museums.json`); the others get a short tour built from the club's facts, and say so.
+- Rivalries live in `data/rivalries.json` and are shared, so both museums tell the same record, each from its own side.
+- Cups and shirts are generic shapes, not copies. No club crests, no portraits. People appear by name only.
+- URL: `#/museum/club:arsenal/3` (the third stop).
 
 ## 6. Interface
 

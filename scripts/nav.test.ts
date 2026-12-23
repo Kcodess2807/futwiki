@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { fitCamera, makeGraph, search, trail, viewOf, visibleSet, type Vec3 } from "../src/nav.ts";
+import { tour } from "../src/museum.ts";
 import { place } from "./build-graph.ts";
 import { loadEdges, loadStories } from "./edges.ts";
 import { loadNodes, validateLinks } from "./validate.ts";
@@ -76,4 +77,16 @@ test("every story step shows its cast and nothing but its cast's arcs", () => {
 test("broken links and stale years are caught", () => {
   const bad = { type: "feeds", from: "comp:x", to: "comp:fa-cup", label: "x", asOf: "2026-12-23", source: "https://a.b" } as const;
   assert.equal(validateLinks(loadNodes(), [bad], [{ id: "s", title: "", blurb: "", steps: [{ text: "In 2020", focus: "club:nope", highlight: [] }] }]).length, 3);
+});
+test("every club has a museum with a tour through real facts", () => {
+  for (const c of g.nodes.filter((n) => n.kind === "club")) {
+    const { stops } = tour(g, c.id), rooms = [...new Set(stops.map((s) => s.room))];
+    assert.equal(rooms[0], "Backstory", c.id); assert.equal(rooms.at(-1), "Connections", c.id);
+    for (const s of stops) {
+      assert.ok(s.title && s.text && !/undefined|null|NaN/.test(s.title + s.text), `${c.id}: ${s.title} / ${s.text}`);
+      for (const v of s.visit ?? []) assert.ok(g.byId.has(v) && v !== c.id, `${c.id} leads to ${v}`);
+    }
+  }
+  const [a, b] = ["club:arsenal", "club:tottenham"].map((id) => tour(g, id).stops.find((s) => s.exhibit.kind === "duel" && s.exhibit.wins)!.exhibit as { wins: number[] });
+  assert.deepEqual(a.wins, b.wins.toReversed(), "both museums tell the same record, each from its own side");
 });
