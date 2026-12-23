@@ -14,6 +14,11 @@ Resized and cut by `scripts/earth-photo.cjs`; the night picture keeps only its b
 `data/places.json` holds where each country and ground lies, from Wikidata (CC0), pulled by `scripts/pull-places.ts`. A ground only counts
 when it lies within 60 km of the club's city; otherwise the club stands in its city (`city: true`).
 
+## The ball
+
+`public/ball/` is the scanned [Football](https://polyhaven.com/a/football) from Poly Haven (CC0). `scripts/ball.cjs` keeps the inflated ball,
+cleans the worn leather, darkens the twelve five-sided panels and shrinks the textures.
+
 ## Club grounds
 
 `public/photos/grounds/` holds one photograph per ground from Wikimedia Commons. `data/grounds.json` records the author, licence and page of each;

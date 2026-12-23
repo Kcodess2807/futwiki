@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { readFileSync } from "node:fs";
 import { makeGraph } from "../src/nav.ts";
-import { above, apart, into, nearLon, viewAt } from "../src/planet/views.ts";
+import { championOf, routeOf, above, apart, into, nearLon, viewAt } from "../src/planet/views.ts";
 import { km } from "./pull-places.ts";
 
 const { nodes, edges } = JSON.parse(readFileSync(new URL("../src/generated/graph.json", import.meta.url), "utf8")), g = makeGraph(nodes, edges);
@@ -28,4 +28,15 @@ test("the planet turns the short way", () => {
 test("out goes up one level, in goes down one", () => {
   assert.equal(above(g, "club:arsenal"), "league:eng-1"); assert.equal(above(g, "conf:uefa"), null); assert.equal(above(g, null), null);
   const jpn = g.byId.get("assoc:jpn")!; assert.equal(into(null, jpn, g), "conf:afc"); assert.equal(into("conf:afc", jpn, g), "assoc:jpn");
+});
+
+test("the ball is only passed between places in view, and a country's champion plays in that country's top league", () => {
+  const all = () => true;
+  for (const id of [null, "conf:uefa", "assoc:esp", "comp:uefa-champions-league"]) {
+    const v = viewAt(g, id), stops = routeOf(g, v, all);
+    assert.ok(stops.length > 1 && new Set(stops).size === stops.length, `${id} has nobody to pass to`);
+    assert.ok(stops.every((s) => v.lit.some((n) => n.id === s)), `${id} passes out of view`);
+  }
+  assert.deepEqual(routeOf(g, viewAt(g, "assoc:esp"), () => false), []);
+  const c = championOf(g, "assoc:esp")!; assert.equal(c.league.kind === "competition" && c.league.country, "assoc:esp"); assert.equal(c.club.id, c.held.value.node);
 });

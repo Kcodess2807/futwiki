@@ -1,13 +1,15 @@
 // The planet with its words: every place in the atlas gets a name, one short text, a few numbers and somewhere to go next.
-import { useEffect, useState, type ReactNode } from "react";
+import { lazy, Suspense, useEffect, useState, type ReactNode } from "react";
 import type { PlacedNode } from "../nav";
 import { Planet } from "../planet/Planet";
-import { CONTINENT } from "../planet/views";
+import { championOf, CONTINENT, PLAYERS, routeOf, viewAt } from "../planet/views";
 import { graph, openMuseum, openStory, select, stories, useAtlas } from "../store";
 import type { Fact, Id, Known } from "../types";
 import { Credits } from "./Flight";
 import { Ground } from "./Ground";
 import { GROUNDS } from "../grounds";
+
+const Prize = lazy(() => import("./Prize"));
 
 /** Real people and trophies with a photograph of their own, standing in front of their place. */
 const STAR: Record<Id, string> = {
@@ -21,7 +23,7 @@ const count = (n: number) => n.toLocaleString("en-GB"), short = (n: PlacedNode) 
 function figures(n: PlacedNode): Figure[] {
   switch (n.kind) {
     case "body": case "confederation": return [["members", n.members]];
-    case "association": return [];
+    case "association": { const c = championOf(graph, n.id); return c ? [["clubs in the top league", c.league.fieldSize]] : []; }
     case "competition": return [[n.entrants === "clubs" ? "clubs" : "teams", n.fieldSize], [n.state === "announced" ? "announced" : "started", n.founded]];
     case "club": return [["league titles", n.titles], ["founded", n.founded], [`seats at ${n.stadium?.value.name}`, n.stadium?.value.capacity ? n.stadium : null, n.stadium?.value.capacity && count(n.stadium.value.capacity)]];
   }
@@ -38,13 +40,13 @@ function Words({ node, map, turn }: { node?: PlacedNode; map: boolean /* the map
   if (!node) return (
     <div className="low home">
       <h1>The whole game on one planet</h1>
-      <p>{graph.nodes.filter((n) => n.kind === "association").length} countries and {graph.nodes.filter((n) => n.kind === "club").length} clubs, each where it really is. Spin it, then dive in.</p>
+      <p>{graph.nodes.filter((n) => n.kind === "association").length} countries and {graph.nodes.filter((n) => n.kind === "club").length} clubs, each where it really is. Follow the ball, or spin the planet and dive in.</p>
       <div className="does"><button className="pill" onClick={() => openStory(stories[0].id)}>Start with one club’s season</button><button className="pill line" onClick={() => select("body:fifa")}>Who runs it all</button></div>
-      <Credits photos={[]} />
+      <Credits photos={PLAYERS.map((p) => p[1])} />
     </div>
   );
   const star = STAR[node.id], stats = figures(node).filter((f): f is [string, Fact<unknown>, ReactNode?] => f[1] !== null && !(node.kind === "club" && f[1].value === 0)), next = onward(node);
-  const held = node.kind === "competition" && node.state !== "announced" ? node.holder : null, name = node.kind === "confederation" ? CONTINENT[node.code].name : short(node);
+  const held = node.kind === "competition" && node.state !== "announced" ? node.holder : node.kind === "association" ? championOf(graph, node.id)?.held ?? null : null, name = node.kind === "confederation" ? CONTINENT[node.code].name : short(node);
   const hover = (id: Id | null) => () => useAtlas.setState({ hovered: id });
   return (
     <div className={map ? "low" : "low over"}>
@@ -52,7 +54,7 @@ function Words({ node, map, turn }: { node?: PlacedNode; map: boolean /* the map
       <p>{node.summary}</p>
       {(stats.length > 0 || held) && <dl>
         {stats.map(([label, f, show]) => <div key={label}><dd>{show ?? String(f.value)}</dd><dt>{label}</dt></div>)}
-        {held && <div className="held"><dd>{held.value.node && graph.byId.has(held.value.node) ? <button onClick={() => select(held.value.node!)}>{held.value.name}</button> : held.value.name}</dd><dt>won it last, {held.value.edition}</dt></div>}
+        {held && <div className="held"><dd>{held.value.node && graph.byId.has(held.value.node) ? <button onClick={() => select(held.value.node!)}>{held.value.name}</button> : held.value.name}</dd><dt>{node.kind === "association" ? "champions" : "won it last"}, {held.value.edition}</dt></div>}
       </dl>}
       <div className="does">
         {node.kind === "club" && <button className="pill" onClick={() => openMuseum(node.id)}>Enter the museum</button>}
@@ -61,7 +63,7 @@ function Words({ node, map, turn }: { node?: PlacedNode; map: boolean /* the map
         {(TELLS[node.id] ?? []).map((id) => <button key={id} className="pill line" onClick={() => openStory(id)}>{stories.find((t) => t.id === id)!.title}</button>)}
       </div>
       {next.length > 0 && <nav aria-label={node.kind === "club" ? "Plays in this season" : node.kind === "competition" ? "Clubs" : "Competitions"}><ul className="clubs">{node.kind === "club" && <li className="lead">Plays in</li>}{next.map((c) => <li key={c.id}><button onClick={() => select(c.id)} onPointerEnter={hover(c.id)} onPointerLeave={hover(null)}>{short(c)}</button></li>)}</ul></nav>}
-      <Credits photos={star ? [star] : []} grounds={[node.id]} facts={[...stats.map(([l, f]) => [l[0].toUpperCase() + l.slice(1), f] as [string, Fact<unknown>]), ...(held ? [["Winner", held] as [string, Fact<unknown>]] : [])]} />
+      <Credits photos={star ? [star] : []} grounds={node.kind === "club" ? [node.id] : routeOf(graph, viewAt(graph, node.id), (id) => !!GROUNDS[id]).map((id) => championOf(graph, id)?.club.id ?? id)} facts={[...stats.map(([l, f]) => [l[0].toUpperCase() + l.slice(1), f] as [string, Fact<unknown>]), ...(held ? [["Winner", held] as [string, Fact<unknown>]] : [])]} />
     </div>
   );
 }
@@ -79,6 +81,7 @@ export default function Journey() {
     <div className={`journey planet${card && node ? " told" : ""}${ground && !onMap ? " photo" : ""}`}>
       <Planet place={place} card={card && !!node} star={!!star} asleep={covered} />
       {photo && node && <Ground key={place} file={ground!.file} name={node.name} tone={(node.kind === "club" && node.colours?.value[0]) || "#10141c"} onReady={() => setTimeout(() => setCovered(true), 1000)} />}
+      {photo && covered && node?.kind === "club" && <Suspense fallback={null}><Prize key={place} club={node.id} cup={!!node.titles?.value} /></Suspense>}
       <div className="shade" />
       {seen && <img key={seen} className={`star ${seen}`} src={`${import.meta.env.BASE_URL}photos/${seen}.webp`} alt="" draggable={false} />}
       <div className="copy"><div key={place}><Words node={node} map={!ground || onMap} turn={() => setOnMap(!onMap)} /></div></div>

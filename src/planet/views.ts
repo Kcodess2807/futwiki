@@ -68,3 +68,19 @@ export function viewAt(g: Graph, id: Id | null): View {
 export const above = (g: Graph, id: Id | null): Id | null => { const p = trail(g, id).at(-2); return !p || p.kind === "body" ? null : p.id; };
 /** Diving at a point opens the continent, country or club under it. */
 export const into = (from: Id | null, n: PlacedNode, g: Graph): Id | null => (!from || g.byId.get(from)?.kind === "body") && n.kind === "association" ? n.parent : n.id;
+
+/** The countries whose player has a free photograph in the national shirt, in the order the ball reaches them. */
+export const PLAYERS: [Id, string][] = [["assoc:arg", "messi"], ["assoc:mar", "hakimi"], ["assoc:eng", "saka-eng"], ["assoc:jpn", "kubo"], ["assoc:usa", "pulisic"]];
+/** The reigning champion of a country's top league. */
+export function championOf(g: Graph, country: Id) {
+  const league = (g.children.get(country) ?? []).find((n) => n.kind === "competition" && n.form === "league" && n.tier === 1), held = league?.kind === "competition" ? league.holder : null, club = held?.value.node ? g.byId.get(held.value.node) : undefined;
+  return league?.kind === "competition" && held && club ? { league, held, club } : undefined;
+}
+/** Where the ball is passed: between players on the world, otherwise between the most successful places that have a picture. */
+export function routeOf(g: Graph, view: View, pictured: (id: Id) => boolean): Id[] {
+  if (view.kind === "world") return PLAYERS.map((p) => p[0]);
+  if (view.kind === "club") return view.lit.slice(0, 5).map((n) => n.id);
+  if (view.kind === "countries") return view.lit.filter((n) => { const c = championOf(g, n.id); return c && pictured(c.club.id); }).map((n) => n.id).slice(0, 6);
+  const titles = (n: PlacedNode) => (n.kind === "club" && n.titles?.value) || 0;
+  return view.lit.filter((n) => pictured(n.id)).sort((a, b) => titles(b) - titles(a) || a.name.localeCompare(b.name)).slice(0, 6).map((n) => n.id);
+}

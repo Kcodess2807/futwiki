@@ -1,15 +1,18 @@
 // The whole game on one planet: a real Earth (NASA), a beam of light on every country and club, and one camera that flies between them.
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { useEffect, useMemo, useRef } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 import { Mark } from "../marks";
 import type { PlacedNode } from "../nav";
 import type { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
 import { glowPass } from "../scene/glow";
 import { LITE, reducedMotion as still } from "../scene/quality";
-import { graph, select, useAtlas } from "../store";
+import { graph, openMuseum, select, useAtlas } from "../store";
 import type { Confed, Id } from "../types";
-import { above, apart, BOXES, boxAt, CONTINENT, into, nearLon, viewAt, type Spot, type View } from "./views";
+import photos from "../../data/photos.json";
+import { GROUNDS } from "../grounds";
+import { Pass, type Play } from "./Pass";
+import { above, apart, BOXES, boxAt, championOf, CONTINENT, into, nearLon, PLAYERS, routeOf, viewAt, type Spot, type View } from "./views";
 
 export const GLOW: Record<Confed, string> = { uefa: "#5b9bff", conmebol: "#ffd034", concacaf: "#ff6a4d", caf: "#35d07a", afc: "#c77dff", ofc: "#38dff0" };
 const R = 10, FOV = 32, rad = Math.PI / 180;
@@ -72,7 +75,8 @@ const glowing = (vertexShader: string, body: string, extra = {}) => new THREE.Sh
 const LABEL = new Map<string, { w: number; h: number; on: boolean }>();
 const tip = new THREE.Vector3(), towards = new THREE.Vector3();
 
-function Scene({ view, place, labels, card, star: figure }: { view: View; place: Id | null; labels: React.RefObject<HTMLElement | null>; card: boolean; star: boolean }) {
+const panelAt = new THREE.Vector2(), ballAt = new THREE.Vector3(), corner = new THREE.Vector3();
+function Scene({ view, place, labels, card, star: figure, play, landing, asleep }: { play: Play; landing: React.RefObject<HTMLElement | null>; asleep: boolean; view: View; place: Id | null; labels: React.RefObject<HTMLElement | null>; card: boolean; star: boolean }) {
   const { gl, scene, camera, size } = useThree(), cam = camera as THREE.PerspectiveCamera, tall = size.width / size.height < 0.8;
   const earth = useMemo(() => new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: EARTH, uniforms: { day: { value: blank }, night: { value: blank }, dayBox: { value: blank }, nightBox: { value: blank }, box: { value: new THREE.Vector4(0, 0, 1, 1) }, boxOn: { value: 0 }, sun: { value: new THREE.Vector3(1, 0, 0) }, amb: { value: 0.1 }, li: { value: 5 }, on: { value: 0 } } }), []);
   const air = useMemo(() => new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: AIR, uniforms: { sun: earth.uniforms.sun }, side: THREE.BackSide, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }), []);
@@ -101,6 +105,7 @@ function Scene({ view, place, labels, card, star: figure }: { view: View; place:
     return () => { live = false; }; }, [box]);
 
   useEffect(() => { const t = setTimeout(() => { for (const f of ["europe-day", "europe-night"]) void sheet(f).catch(() => {}); const flags = new Image(); flags.src = `${import.meta.env.BASE_URL}flags-small.webp`; void flags.decode().catch(() => {}); }, 4000); return () => clearTimeout(t); }, []); // most journeys go to Europe: have its closer map ready
+  const touched = useRef(9), spot = useMemo(() => (id: Id, high: number) => at(SPOT.get(id)!, R + high), []); // seconds since the visitor last held the planet
   const rank = useMemo(() => new Map(view.lit.map((n, i) => [n.id, i])), [view]);
   useMemo(() => { // opened by a link: start above the place, not on the other side of the world
     if (!place) return; Object.assign(eye, { lon: view.aim[0] - 12, lat: view.aim[1] * 0.8, far: Math.log(Math.max(9, view.dist * 1.8)), back: view.back, aim: view.back ? R : 0 });
@@ -117,7 +122,11 @@ function Scene({ view, place, labels, card, star: figure }: { view: View; place:
 
   useFrame((_, step) => {
     const dt = Math.min(step, 0.05), u = earth.uniforms, home = view.kind === "world" || (view.kind === "clubs" && view.back === 0), hovered = useAtlas.getState().hovered;
-    if (home && !hand.held && !hand.over && !still.matches) hand.lon += dt * 1.4;
+    touched.current = hand.held ? 0 : touched.current + dt;
+    if (view.kind === "world" && play.stops.length && ballAt.lengthSq() && touched.current > 5) { // the planet turns after the ball
+      const lon = Math.atan2(ballAt.z, -ballAt.x) / rad - 180, lat = Math.asin(ballAt.y / ballAt.length()) / rad, k = still.matches ? 1 : Math.min(1, dt * 2.6);
+      hand.lon += (nearLon(lon, view.aim[0] + hand.lon) - view.aim[0] - hand.lon) * k; hand.lat += ((lat - view.aim[1]) * 0.6 - hand.lat) * k;
+    } else if (home && !hand.held && !hand.over && !still.matches) hand.lon += dt * 1.4;
     // Far to go: rise first, then come down on the new place.
     const goal: Spot = [nearLon(view.aim[0], eye.lon - hand.lon) + hand.lon, Math.max(-72, Math.min(72, view.aim[1] + hand.lat))], left = apart([eye.lon, eye.lat], goal), dist = view.dist * hand.zoom * (figure && !home && !tall ? 1.18 : 1) * (tall ? (home ? 2.1 : view.kind === "countries" ? 1.8 : 1.5) : 1);
     const T = 0.62; spring("lon", goal[0], dt, hand.held ? 0.12 : T); spring("lat", goal[1], dt, hand.held ? 0.12 : T);
@@ -139,9 +148,15 @@ function Scene({ view, place, labels, card, star: figure }: { view: View; place:
     parts.sizes.needsUpdate = true; for (const m of parts.meshes) (m.material as THREE.ShaderMaterial).uniforms.dist.value = d;
     arcs.material.uniforms.time.value = still.matches ? 2 : arcs.material.uniforms.time.value + dt;
 
+    // What the receiver has to show stands above the ball.
+    const panel = landing.current; if (panel && view.kind === "world") panelAt.set(panel.offsetLeft, panel.offsetTop); else if (panel) {
+      corner.copy(ballAt).project(cam); const w = panel.offsetWidth, h = panel.offsetHeight, left = tall ? 20 : size.width * 0.36;
+      const x = Math.min(size.width - w / 2 - 24, Math.max(left + w / 2, ((corner.x + 1) * size.width) / 2)), ball = ((1 - corner.y) * size.height) / 2, gap = size.height * (tall ? 0.045 : 0.075), under = ball - gap - h < (tall ? 104 : 80), y = under ? ball + gap + h : ball - gap; panel.dataset.under = under ? "1" : "0"; panel.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) translate(-50%, -100%)`; panelAt.set(x - w / 2, y - h);
+    }
+
     // The names stand at the tips of the beams. Where two would overlap, the more important one stays.
     const root = labels.current; if (root) {
-      const used: [number, number, number, number][] = [], items = [...root.children] as HTMLElement[], horizon = (R * R) / (R + d);
+      const used: [number, number, number, number][] = panel?.dataset.on === "1" ? [[panelAt.x, panelAt.y, panelAt.x + panel.offsetWidth, panelAt.y + panel.offsetHeight]] : [], items = [...root.children] as HTMLElement[], horizon = (R * R) / (R + d);
       const list = items.map((e, i) => { const id = e.dataset.id!, seen = LABEL.get(id); return { e, i, id, first: hovered === id || e === document.activeElement ? 2 : seen?.on ? 1 : 0 }; });
       const main = list.filter((l) => l.first === 2), rest = list.filter((l) => l.first < 2);
       for (const { e, id, first } of [...main, ...rest]) {
@@ -163,7 +178,8 @@ function Scene({ view, place, labels, card, star: figure }: { view: View; place:
     <points geometry={stars} raycast={() => null}><pointsMaterial size={0.28} color="#9db4e8" transparent opacity={0.55} depthWrite={false} /></points>
     {parts.meshes.map((m, i) => <primitive key={i} object={m} />)}
     <primitive object={arcs.group} />
-    <Hands view={view} place={place} />
+    {play.stops.length > 0 && !card && <Pass key={place ?? "world"} play={play} spot={spot} size={view.dist * (view.kind === "world" ? 0.034 : 0.028)} card={landing} where={ballAt} />}
+    <Hands view={view} place={place} kick={play.kick} photo={asleep} />
   </>;
 }
 const POINTS_AT = new Map(POINTS.map((n, i) => [n.id, i]));
@@ -171,10 +187,10 @@ const POINTS_AT = new Map(POINTS.map((n, i) => [n.id, i]));
 const blocked = (b: number[], size: { width: number; height: number }, tall: boolean, home: boolean) => !tall && b[0] < size.width * (home ? 0.4 : 0.34) && b[3] > size.height * 0.46;
 
 /** Dragging turns the planet, the wheel or two fingers zoom, and zooming on goes in or out one level. */
-function Hands({ view, place }: { view: View; place: Id | null }) {
-  const { gl, camera, size } = useThree(), now = useRef({ view, place }); now.current = { view, place };
+function Hands({ view, place, kick, photo }: { view: View; place: Id | null; kick: () => void; photo: boolean /* the club's ground fills the screen */ }) {
+  const { gl, camera, size } = useThree(), now = useRef({ view, place, kick, photo }); now.current = { view, place, kick, photo };
   useEffect(() => {
-    const el = gl.domElement.closest<HTMLElement>(".journey")!, fingers = new Map<number, { x: number; y: number }>(); let moved = 0, spread = 0, spent = false, quiet = 0;
+    const el = gl.domElement.closest<HTMLElement>(".journey")!, fingers = new Map<number, { x: number; y: number }>(); let moved = 0, spread = 0, spent = false, quiet = 0, run = 0;
     const nearest = (x: number, y: number, within: number) => {
       const horizon = (R * R) / camera.position.length(); let best: PlacedNode | null = null, least = within;
       for (const n of now.current.view.lit) { at(SPOT.get(n.id)!, 1, towards); if (towards.dot(camera.position) * R / camera.position.length() < horizon) continue; at(SPOT.get(n.id)!, R, tip).project(camera); const d = Math.hypot(((tip.x + 1) * size.width) / 2 - x, ((1 - tip.y) * size.height) / 2 - y); if (d < least) { least = d; best = n; } }
@@ -182,13 +198,19 @@ function Hands({ view, place }: { view: View; place: Id | null }) {
     };
     const canvas = (e: Event) => (e.target as Element).tagName === "CANVAS" || (e.target as Element).classList.contains("journey");
     const zoom = (by: number, x: number, y: number) => {
-      if (spent) return; const { view: v, place: p } = now.current, low = v.kind === "clubs" ? 0.3 : v.kind === "club" ? 0.6 : 0.55;
+      if (spent) return; const { view: v, place: p } = now.current;
+      const low = v.kind === "clubs" ? 0.3 : v.kind === "club" ? 0.6 : 0.55;
       hand.zoom *= Math.exp(by);
       if (hand.zoom > 1.32) { hand.zoom = 1.32; if (p) { spent = true; select(above(graph, p)); } }
       else if (hand.zoom < low) { hand.zoom = low; const n = v.kind === "club" ? null : nearest(x, y, size.width); if (n && n.id !== p) { spent = true; select(into(p, n, graph)); } }
       if (!p) hand.zoom = Math.min(1.05, hand.zoom);
     };
-    const wheel = (e: WheelEvent) => { if ((e.target as Element).closest(".card, .credits[open]")) return; if (Math.abs(e.deltaX) > Math.abs(e.deltaY) && (e.target as Element).closest(".clubs")) return; e.preventDefault(); zoom(e.deltaY * (e.deltaMode ? 0.03 : 0.0013), e.clientX, e.clientY); clearTimeout(quiet); quiet = window.setTimeout(() => { spent = false; }, 220); };
+    const wheel = (e: WheelEvent) => { if ((e.target as Element).closest(".card, .credits[open]")) return; if (Math.abs(e.deltaX) > Math.abs(e.deltaY) && (e.target as Element).closest(".clubs")) return; e.preventDefault();
+      const by = e.deltaY * (e.deltaMode ? 0.03 : 0.0013), { place: p, photo: here, kick: pass } = now.current; run += by;
+      if (here && p) { if (!spent && Math.abs(run) > 0.1) { spent = true; if (run > 0) openMuseum(p); else select(above(graph, p)); } } // from a club's ground, scrolling on leads into the museum
+      else if (!p && run > 0.1) { if (!spent) { spent = true; pass(); } } // on the world it passes the ball
+      else zoom(by, e.clientX, e.clientY);
+      clearTimeout(quiet); quiet = window.setTimeout(() => { spent = false; run = 0; }, 220); };
     const hover = (id: Id | null) => { if (useAtlas.getState().hovered !== id) useAtlas.setState({ hovered: id }); el.style.cursor = id ? "pointer" : ""; };
     const down = (e: PointerEvent) => { if (!canvas(e) || e.button) return; fingers.set(e.pointerId, { x: e.clientX, y: e.clientY }); el.setPointerCapture(e.pointerId); hand.held = true; if (fingers.size === 1) moved = 0; else moved = 99; spread = 0; spent = false; };
     const move = (e: PointerEvent) => {
@@ -221,10 +243,27 @@ function Names({ view, place, box }: { view: View; place: Id | null; box: React.
   );
 }
 
+const FIGURE = new Map(PLAYERS), base = import.meta.env.BASE_URL, words = (n: number, one: string, many: string) => `${n.toLocaleString("en-GB")} ${n === 1 ? one : many}`;
+/** Whoever has the ball: on the world a player, elsewhere a club's ground with the shortest possible overview. */
+function Receiver({ id, world, box, hold }: { id: Id; world: boolean; box: React.RefObject<HTMLButtonElement | null>; hold: (on: boolean) => void }) {
+  const n = graph.byId.get(id)!, stay = { onPointerEnter: () => hold(true), onPointerLeave: () => hold(false), onFocus: () => hold(true), onBlur: () => hold(false) };
+  if (world) {
+    const file = FIGURE.get(id)!, name = photos.find((p) => p.id === file)!.shows.split(",")[0];
+    return <button ref={box} className="receiver person" onClick={() => select(id)} {...stay}><img src={`${base}photos/${file}.webp`} alt="" draggable={false} /><span><b>{name}</b><Mark node={n} logos={false} />{n.name}</span></button>;
+  }
+  const champion = n.kind === "association" ? championOf(graph, id) : undefined, club = champion?.club ?? n, ground = GROUNDS[club.id]; if (club.kind !== "club" || !ground) return null;
+  const facts = champion ? [`${champion.league.name} champions: ${club.name}`] : [club.titles?.value ? words(club.titles.value, "league title", "league titles") : null, club.founded && `since ${club.founded.value}`, club.stadium?.value.capacity && words(club.stadium.value.capacity, "seat", "seats")].filter(Boolean);
+  return <button ref={box} className="receiver ground-card" style={{ "--c": `#${colourOf(club).getHexString()}` } as React.CSSProperties} onClick={() => select(id)} {...stay}><img src={`${base}photos/grounds/${ground.file}.webp`} alt="" draggable={false} /><span><b>{n.name}</b>{facts.join(", ")}</span></button>;
+}
+
 export function Planet({ place, card, star, asleep }: { place: Id | null; card: boolean; star: boolean /* a person or trophy stands on the right */; asleep: boolean /* fully covered by a photograph */ }) {
-  const view = useMemo(() => viewAt(graph, place), [place]), names = useRef<HTMLElement>(null);
+  const view = useMemo(() => viewAt(graph, place), [place]), names = useRef<HTMLElement>(null), landing = useRef<HTMLButtonElement>(null), world = view.kind === "world";
+  const stops = useMemo(() => (world && place ? [] : routeOf(graph, view, (id) => !!GROUNDS[id])), [view]), [turn, setTurn] = useState<{ view: View; at: number; from: number | null }>({ view, at: 0, from: null }), [hold, setHold] = useState(false), { at, from } = turn.view === view ? turn : { at: 0, from: null };
+  useEffect(() => setHold(false), [view, at]);
+  const play: Play = { stops, at, from, hold, kick: () => setTurn({ view, from: at, at: (at + 1) % Math.max(1, stops.length) }) };
   return <>
-    <Canvas frameloop={asleep ? "never" : "always"} dpr={[1, LITE ? 1.5 : 2]} camera={{ fov: FOV, near: 0.05, far: 400, position: [0, 0, 40] }} gl={{ antialias: LITE, powerPreference: "high-performance" }} aria-hidden="true"><color attach="background" args={["#02040b"]} /><Scene view={view} place={place} labels={names} card={card} star={star} /></Canvas>
+    <Canvas frameloop={asleep ? "never" : "always"} dpr={[1, LITE ? 1.5 : 2]} camera={{ fov: FOV, near: 0.05, far: 400, position: [0, 0, 40] }} gl={{ antialias: LITE, powerPreference: "high-performance" }} aria-hidden="true"><color attach="background" args={["#02040b"]} /><Scene view={view} place={place} labels={names} card={card} star={star} play={play} landing={landing} asleep={asleep} /></Canvas>
     <Names view={view} place={place} box={names} />
+    {!card && !asleep && view.kind !== "club" && stops[at] && <Receiver key={stops[at]} id={stops[at]} world={world} box={landing} hold={setHold} />}
   </>;
 }

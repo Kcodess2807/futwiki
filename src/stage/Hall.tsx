@@ -15,7 +15,7 @@ import { font } from "./World";
 const STEP = 17, AWAY = 8.5, FOV = 40, EYE = 1.35; // metres between stations, from the visitor to the exhibits, and up to the visitor's eyes
 const coloursOf = (id: string) => { const n = graph.byId.get(id); return (n?.kind === "club" && n.colours?.value) || ["#3a4250"]; };
 /** The club's colour as light: the first one bright enough to glow, otherwise white. */
-const lightOf = (id: string) => { const c = coloursOf(id).map((h) => new THREE.Color(h)).find((c) => Math.max(c.r, c.g, c.b) > 0.25) ?? new THREE.Color("#fff"); return c.multiplyScalar(1 / Math.max(c.r, c.g, c.b)); };
+export const lightOf = (id: string) => { const c = coloursOf(id).map((h) => new THREE.Color(h)).find((c) => Math.max(c.r, c.g, c.b) > 0.25) ?? new THREE.Color("#fff"); return c.multiplyScalar(1 / Math.max(c.r, c.g, c.b)); };
 
 /* ---------- walls: a photograph or the club's colour, with its words painted on ---------- */
 interface Wall { club: string; big: string; lines?: string[]; photo?: string }

@@ -380,3 +380,19 @@ main.reading { background: #14181d; }
 .staged .tools button[aria-current] { color: #fff; box-shadow: inset 0 -3px #fff; border-radius: 0; } .staged .tools button[aria-current]:hover { color: var(--ink); }
 @media (max-width: 719px) { .staged .tools button[aria-current] { box-shadow: none; background: rgb(255 255 255 / .18); border-radius: 10px; } }
 @media (min-width: 720px) { .lit::after { background: linear-gradient(90deg, #02050a 37%, transparent 52%), linear-gradient(rgb(2 5 10 / .8), transparent 20%); } }
+
+/* Whoever has the ball */
+.receiver { position: absolute; z-index: 2; left: 0; top: 0; color: #fff; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .35s, visibility .35s; } .receiver[data-on="1"] { opacity: 1; visibility: visible; pointer-events: auto; } .receiver img { display: block; }
+.receiver.person { left: auto; top: auto; right: 2.5vw; bottom: 0; height: min(66vh, 44vw); display: flex; align-items: flex-end; filter: drop-shadow(0 0 44px rgb(0 0 0 / .75)); }
+.person img { height: 100%; max-width: 30vw; object-fit: contain; object-position: 50% 100%; mask-image: linear-gradient(#000 74%, transparent); transform: translateY(40px); transition: transform .6s cubic-bezier(.2, .8, .2, 1); } .person[data-on="1"] img { transform: none; }
+.person > span { position: absolute; left: 50%; bottom: 34px; translate: -50% 0; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 2px 8px; width: max-content; max-width: 28vw; font-weight: 650; text-shadow: 0 1px 12px #000; }
+.person b { width: 100%; text-align: center; font-size: clamp(1.4rem, 2.1vw, 2.2rem); font-weight: 820; font-stretch: 112%; letter-spacing: -.045em; line-height: 1.05; } .person .flag { height: 16px; border-radius: 2px; }
+.ground-card { width: min(300px, 62vw); perspective: 900px; } .ground-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px 6px 0 0; }
+.ground-card span { display: block; padding: 10px 14px 12px; border-radius: 0 0 6px 6px; background: rgb(3 5 12 / .88); font-size: .92rem; line-height: 1.35; } .ground-card b { display: block; font-size: 1.35rem; font-weight: 800; font-stretch: 110%; letter-spacing: -.035em; line-height: 1.15; }
+.ground-card::before { content: ""; position: absolute; inset: -5px; border: 1.5px solid var(--c); border-radius: 9px; box-shadow: 0 0 26px color-mix(in srgb, var(--c) 45%, transparent); } .ground-card::after { content: ""; position: absolute; left: 50%; top: calc(100% + 5px); width: 1.5px; height: 2.6vh; background: var(--c); } .ground-card[data-under="1"]::after { top: auto; bottom: calc(100% + 5px); }
+.ground-card img, .ground-card span { transform: rotateY(-38deg) translateY(16px); transition: transform .7s cubic-bezier(.2, .8, .2, 1); } .ground-card[data-on="1"] img, .ground-card[data-on="1"] span { transform: none; }
+@media (max-width: 719px) {
+  .receiver.person { height: 30vh; right: 0; bottom: 47vh; } .person img { max-width: 46vw; } .person > span { bottom: 4px; max-width: 46vw; font-size: .86rem; } .person b { font-size: 1.15rem; }
+  .ground-card { width: 200px; } .ground-card img { aspect-ratio: 2 / 1; } .ground-card span { padding: 7px 10px 8px; font-size: .78rem; } .ground-card b { font-size: 1.02rem; }
+}
+@media (prefers-reduced-motion: reduce) { .receiver, .receiver * { transition: none !important; } }

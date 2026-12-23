@@ -34,11 +34,11 @@ function Scene({ file, name, tone, onReady }: { file: string; name: string; tone
     const dt = Math.min(step, 0.05), l = look.current, t = performance.now() / 1000, calm = still.matches ? 0 : 1;
     if (got) on.current = still.matches ? 1 : Math.min(1, on.current + dt * 1.3);
     const e = 1 - (1 - on.current) ** 3; plate.uniforms.on.value = e; letters.uniforms.on.value = Math.max(0, e * 1.6 - 0.6);
-    l.sx += (calm * (l.x * 1.5 + Math.sin(t * 0.3) * 0.28) - l.sx) * Math.min(1, dt * 3); l.sy += (calm * (-l.y * 0.7 + Math.sin(t * 0.23 + 1) * 0.12) - l.sy) * Math.min(1, dt * 3);
-    camera.position.set(l.sx, l.sy + (1 - e) * 1.2, REST + (1 - e) * 2.4); camera.lookAt(0, 0, 0); // the last metres of the flight
+    l.sx += (calm * (l.x * 1.7 + Math.sin(t * 0.32) * 0.75) - l.sx) * Math.min(1, dt * 3); l.sy += (calm * (-l.y * 0.7 + Math.sin(t * 0.23 + 1) * 0.25) - l.sy) * Math.min(1, dt * 3);
+    camera.position.set(l.sx, l.sy + (1 - e) * 1.2, REST + (1 - e) * 3.4 - calm * 0.35 * (1 + Math.sin(t * 0.17))); camera.lookAt(0, 0, 0); // the last metres of the flight
   });
   if (!got) return null;
-  const h = Math.max(view, across / got.ratio) * 1.16, w = h * got.ratio, big = Math.min((across * 0.9) / got.words, view * (tall ? 0.42 : 0.34)), up = view * (tall ? 0.24 : 0.2), half = (big * got.words) / w / 2;
+  const h = Math.max(view, across / got.ratio) * 1.24, w = h * got.ratio, big = Math.min((across * 0.9) / got.words, view * (tall ? 0.42 : 0.34)), up = view * (tall ? 0.24 : 0.2), half = (big * got.words) / w / 2;
   const z = (clearOf(got.px, [0.5 - half, 0.5 + half, 0.5 + (up - big * 0.1) / h, 0.5 + (up + big * 0.5) / h]) - 0.35) * RELIEF + 0.03, near = (REST - z) / REST, high = big * near;
   return <>
     <mesh material={plate} raycast={() => null}><planeGeometry args={[w, h, 260, Math.round(260 / got.ratio)]} /></mesh>
