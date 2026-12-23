@@ -153,6 +153,7 @@ main.home > .labels::before { background: linear-gradient(to top, rgb(6 8 10 / .
   .label.logo { padding: 5px 8px; border-radius: 7px; }
   .label.logo img { height: 13px; }
   [id="label-conf:ofc"] img { height: 20px; }
+  .label { min-height: 27px; }
   .label.pillar { font-size: .78rem; padding: 5px 10px; }
   .label.logo.pillar { padding: 5px 8px; }
   .head .mark { height: 52px; padding: 9px 12px; border-radius: 10px; margin-bottom: 12px; }
