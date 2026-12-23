@@ -4,30 +4,33 @@ import { useEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
 import { confedOf, type PlacedNode, type Role } from "../nav";
 import { ACCENT, CHALK, graph, select, useAtlas, useView } from "../store";
-import { FLAG_COLS, arenaGeometry, ballMaps, chestGeometry, clothGeometry, cupGeometry, flagSheet, knitTexture, monogramTexture, poleGeometry, shirtGeometry, sleeveGeometry } from "./shapes";
+import { flagOf, SHEET } from "../marks";
+import { ballMaps, chestGeometry, clothGeometry, cupGeometry, knitTexture, monogramTexture, poleGeometry, shirtGeometry, sleeveGeometry, tableGeometry } from "./shapes";
 import { LITE, reducedMotion } from "./quality";
 
 const sizeOf = (n: PlacedNode) => {
   switch (n.kind) {
     case "body": return 4.4;
     case "confederation": return 3.4;
-    case "competition": return n.form === "league" && n.scope === "domestic" ? 2.7 : 2.3;
+    case "competition": return n.form === "league" && n.scope === "domestic" ? (n.tier === 1 ? 2.7 : 2.2) : 2.3;
     case "association": return n.depth === "full" ? 2.7 : 1.7;
     case "club": return 2.35;
   }
 };
 
-type Shape = "ball" | "cup" | "flag" | "pole" | "arena" | "shirt" | "sleeves";
+type Shape = "ball" | "cup" | "flag" | "pole" | "table" | "shirt" | "sleeves";
 const shapeOf = (n: PlacedNode): Shape =>
-  n.kind === "association" ? "flag" : n.kind === "club" ? "shirt" : n.kind !== "competition" ? "ball" : n.form === "league" && n.scope === "domestic" ? "arena" : "cup";
+  n.kind === "association" ? "flag" : n.kind === "club" ? "shirt" : n.kind !== "competition" ? "ball" : n.form === "league" && n.scope === "domestic" ? "table" : "cup";
 /** Parts that move with another shape but take their own colour. */
 const RIDES: Partial<Record<Shape, Shape>> = { sleeves: "shirt", pole: "flag" };
+/** A node's place is where it touches the ground. Shapes modelled around their middle are lifted by this much of their size. */
+const LIFT: Partial<Record<Shape, number>> = { cup: 0.98, shirt: 0.95, sleeves: 0.95 };
 
 /** Dimming is its own attribute, so a white panel or a printed flag fades with everything else. */
 const dimmable = (m: THREE.MeshStandardMaterial, colour = "#include <color_fragment>") => {
   m.fog = false; // the stadium may fade into the night, the exhibits never do
   m.onBeforeCompile = (s) => {
-    s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nattribute float dim; varying float vDim;").replace("#include <uv_vertex>", "#include <uv_vertex>\nvDim = dim;" + (m.userData.cells ? `\nvMapUv = (vMapUv + vec2(mod(cell, ${FLAG_COLS}.0), floor(cell / ${FLAG_COLS}.0))) / vec2(${FLAG_COLS}.0, ${m.userData.cells}.0);` : ""));
+    s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nattribute float dim; varying float vDim;").replace("#include <uv_vertex>", "#include <uv_vertex>\nvDim = dim;" + (m.userData.cells ? `\nvMapUv = (vMapUv + vec2(mod(cell, ${SHEET.cols}.0), floor(cell / ${SHEET.cols}.0))) / vec2(${SHEET.cols}.0, ${SHEET.rows}.0);` : ""));
     if (m.userData.cells) s.vertexShader = s.vertexShader.replace("attribute float dim;", "attribute float dim; attribute float cell;");
     s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying float vDim;").replace("#include <color_fragment>", colour)
       .replace("#include <opaque_fragment>", "outgoingLight *= vDim;\n#include <opaque_fragment>");
@@ -40,15 +43,26 @@ function makeShape(shape: Shape, nodes: PlacedNode[]): [THREE.BufferGeometry, TH
       const { map, bump } = ballMaps();
       return [new THREE.SphereGeometry(1, 48, 32), dimmable(new THREE.MeshStandardMaterial({ map, bumpMap: bump, bumpScale: 3, roughness: 0.4, envMapIntensity: 0.9 }), "diffuseColor.rgb *= mix(vec3(1.0), vColor.rgb, sampledDiffuseColor.a);")];
     }
-    case "cup": return [cupGeometry(), dimmable(new THREE.MeshStandardMaterial({ metalness: 1, roughness: 0.2, envMapIntensity: 1.25, side: THREE.DoubleSide }))];
-    case "arena": return [arenaGeometry(), dimmable(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.5, side: THREE.DoubleSide }))];
+    case "cup": {
+      const m = dimmable(new THREE.MeshStandardMaterial({ metalness: 1, roughness: 0.2, envMapIntensity: 1.25, side: THREE.DoubleSide })), base = m.onBeforeCompile;
+      // A cup mirrors mostly grass, which would turn silver green. Keep the light and shade of the reflection, take most of its colour from the metal.
+      m.onBeforeCompile = (s, r) => {
+        base.call(m, s, r);
+        s.fragmentShader = s.fragmentShader.replace("outgoingLight *= vDim;", "outgoingLight = mix(outgoingLight, diffuseColor.rgb * dot(outgoingLight, vec3(0.2126, 0.7152, 0.0722)) / max(dot(diffuseColor.rgb, vec3(0.2126, 0.7152, 0.0722)), 0.05) * 1.9, 0.85);\noutgoingLight *= vDim;");
+      };
+      return [cupGeometry(), m];
+    }
+    case "table": return [tableGeometry(), dimmable(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.55 }))];
     case "pole": return [poleGeometry(), dimmable(new THREE.MeshStandardMaterial({ roughness: 0.3, metalness: 0.2 }))];
     case "flag": {
-      const { map, rows } = flagSheet(nodes.map((n) => ({ code: n.kind === "association" ? n.fifaCode : "", colour: ACCENT[confedOf(graph, n.id)!] })));
-      const m = new THREE.MeshStandardMaterial({ map, roughness: 0.75, side: THREE.DoubleSide });
-      m.userData.cells = rows;
-      const g = clothGeometry();
-      m.userData.cellOf = (i: number) => (rows - 1 - Math.floor(i / FLAG_COLS)) * FLAG_COLS + (i % FLAG_COLS); // drawn from the top, but textures count from the bottom
+      // Every member's real flag on one sheet (public/flags.webp). Nepal's is not a rectangle, so see-through parts are cut away.
+      const map = new THREE.TextureLoader().load(import.meta.env.BASE_URL + "flags.webp");
+      map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8;
+      const m = new THREE.MeshStandardMaterial({ map, roughness: 0.7, side: THREE.DoubleSide, alphaTest: 0.5 });
+      m.userData.cells = true;
+      const g = clothGeometry(), flags = nodes.map((n) => flagOf(n.kind === "association" ? n.fifaCode : ""));
+      m.userData.cellOf = (i: number) => (SHEET.rows - 1 - Math.floor(flags[i].at / SHEET.cols)) * SHEET.cols + (flags[i].at % SHEET.cols); // the sheet starts at the top, textures count from the bottom
+      m.userData.wide = (i: number) => flags[i].shape / 1.5;
       g.setAttribute("cell", new THREE.InstancedBufferAttribute(new Float32Array(nodes.length), 1));
       return [g, dimmable(m)];
     }
@@ -58,7 +72,7 @@ function makeShape(shape: Shape, nodes: PlacedNode[]): [THREE.BufferGeometry, TH
     }
   }
 }
-const SHAPES: Shape[] = ["ball", "cup", "arena", "flag", "pole", "shirt", "sleeves"];
+const SHAPES: Shape[] = ["ball", "cup", "table", "flag", "pole", "shirt", "sleeves"];
 
 /** Where each node is right now. The labels read this too. */
 export const live = new Map(graph.nodes.map((n) => [n.id, { pos: new THREE.Vector3(...n.pos), scale: 0 }]));
@@ -76,8 +90,8 @@ const BRIGHT: Record<Role, number> = { selected: 1, child: 1, pillar: 1, linked:
 const DEEP = (n: PlacedNode) => n.kind !== "association" || n.depth === "full";
 
 const sway = { t: 0 };
-/** Balls and cups turn slowly, shirts sway on their hangers. */
-const turnOf = (n: PlacedNode, t: number, i: number) => n.kind === "club" ? Math.sin(t * 0.7 + i) * 0.07 : shapeOf(n) === "arena" ? 0 : n.kind === "association" ? 0.25 + Math.sin(t * 0.9 + i) * 0.12 : 0.6 + t * 0.12;
+/** Balls and cups turn slowly, shirts and flags sway, boards stand still. */
+const turnOf = (n: PlacedNode, t: number, i: number) => n.kind === "club" ? Math.sin(t * 0.7 + i) * 0.07 : shapeOf(n) === "table" ? 0 : n.kind === "association" ? 0.25 + Math.sin(t * 0.9 + i) * 0.12 : 0.6 + t * 0.12;
 
 export function Nodes() {
   const selected = useAtlas((s) => s.selected);
@@ -128,7 +142,8 @@ export function Nodes() {
         if (!l.scale) return;
         const at = shown++;
         g.order[at] = i;
-        tmp.o.position.copy(l.pos); tmp.o.scale.setScalar(l.scale); tmp.o.rotation.set(g.shape === "ball" ? 0.35 : g.shape === "arena" ? 0.62 : 0, turnOf(n, sway.t, i), 0); tmp.o.updateMatrix();
+        tmp.o.position.copy(l.pos); tmp.o.position.y += (LIFT[g.shape] ?? 0) * l.scale; tmp.o.scale.setScalar(l.scale); if (g.shape === "flag") tmp.o.scale.x *= g.material.userData.wide(i);
+        tmp.o.rotation.set(g.shape === "ball" ? 0.35 : 0, turnOf(n, sway.t, i), 0); tmp.o.updateMatrix();
         mesh.setMatrixAt(at, tmp.o.matrix);
         mesh.setColorAt(at, g.tints[i]);
         g.cell?.setX(at, g.material.userData.cellOf(i));
@@ -192,7 +207,7 @@ function Monogram({ node, role }: { node: PlacedNode; role: Role }) {
   const at = useMemo(() => graph.nodes.filter((n) => n.kind === "club").findIndex((n) => n.id === node.id), [node]);
   useFrame(() => {
     const l = live.get(node.id)!;
-    ref.current?.position.copy(l.pos);
+    ref.current?.position.copy(l.pos).setY(l.pos.y + LIFT.shirt! * l.scale);
     if (ref.current) ref.current.rotation.y = turnOf(node, sway.t, at);
     ref.current?.scale.setScalar(Math.max(l.scale, 0.001));
   });

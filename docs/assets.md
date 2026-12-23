@@ -1,0 +1,38 @@
+# Outside pictures and files
+
+Everything here was made by someone else. Each entry says where it came from, under what terms, and what was changed.
+Checked 23 December 2026.
+
+## Stadium
+
+| File | What | Source | Terms |
+|---|---|---|---|
+| `public/stadium/pitch-8k.webp`, `pitch-4k.webp`, `pitch-2k.webp` | 360° photograph of Orlando Stadium, Soweto, taken from the centre spot | [Poly Haven: Orlando Stadium](https://polyhaven.com/a/orlando_stadium) | CC0 |
+| `public/stadium/light-1k.hdr` | The same capture with its full range of light; it lights the 3D objects | same | CC0 |
+| `public/stadium/grass.webp` | A patch of the pitch cut from the photograph, used to keep the grass sharp | same | CC0 |
+
+Changed by `scripts/stadium-photo.cjs`: a club's crests and name on the main stand, a company name and the lettering on the
+advertising ribbon were painted over, because this atlas shows no club marks and no advertising. Nothing else was retouched.
+
+## Flags
+
+`public/flags.webp` holds one flag per FIFA member. `scripts/pull-marks.cjs` finds each member's country on Wikidata (CC0)
+and takes that country's flag file from Wikimedia Commons. The Commons page of every flag is in `data/flags.json`.
+National flags are in the public domain; a few countries restrict how theirs may be used.
+
+Members left without a flag, because their flag in football is not simply their country's and could not be confirmed, are
+listed in `docs/data-gaps.md` with the reason in `data/flags.json` (`unsure`).
+
+## Logos
+
+`public/marks/` holds the logo Wikidata gives (property P154) for a governing body or international competition, where
+Wikimedia Commons hosts that file. `data/marks.json` records each file's Commons page and the licence Commons states.
+Most are plain lettering that copyright does not protect. **All of them are trade marks of their owners.** They are shown
+small, beside the name, only to identify the organisation. The site says it is independent on its opening page.
+Before a public launch, the owners' brand rules should be checked, or permission asked.
+
+Bodies and competitions without a file on Commons show no logo. Club crests and league logos are not used.
+
+## Typeface
+
+Inter, SIL Open Font License, from the `@fontsource-variable/inter` package.

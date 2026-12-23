@@ -127,6 +127,27 @@ export function validateLinks(nodes: AtlasNode[], edges: Edge[], stories: Story[
   return errors;
 }
 
+type Flags = { asOf: string; unsure: Record<string, string>; flags: Record<string, { at: number; shape: number; source: string }> };
+type Marks = Record<string, { file: string; licence: string | null; source: string; asOf: string }>;
+/** Flags and logos are dated outside material too: each needs its source, and each logo its file and licence. */
+export function validateMarks(nodes: AtlasNode[], flags: Flags, marks: Marks, has: (file: string) => boolean): { errors: string[]; gaps: Gap[] } {
+  const errors: string[] = [], gaps: Gap[] = [], ids = new Set(nodes.map((n) => n.id));
+  const members = nodes.filter((n) => n.kind === "association");
+  if (!isDate(flags.asOf)) errors.push("flags: needs asOf");
+  for (const [code, f] of Object.entries(flags.flags)) {
+    if (!members.some((m) => m.fifaCode === code)) errors.push(`flags: no association with code "${code}"`);
+    if (!isUrl(f.source)) errors.push(`flags: ${code} needs a source`);
+  }
+  for (const m of members) if (!flags.flags[m.fifaCode]) gaps.push({ id: m.id, name: m.name, field: "flag" });
+  for (const [id, m] of Object.entries(marks)) {
+    if (!ids.has(id)) errors.push(`marks: no node "${id}"`);
+    if (!isDate(m.asOf) || !isUrl(m.source)) errors.push(`marks: ${id} needs asOf and source`);
+    if (!m.licence) errors.push(`marks: ${id} has no recorded licence`);
+    if (!has(m.file)) errors.push(`marks: ${id} points at a missing file ${m.file}`);
+  }
+  return { errors, gaps };
+}
+
 export function loadNodes(): AtlasNode[] {
   return NODE_FILES.flatMap((f) => {
     const url = new URL(`../data/${f}.json`, import.meta.url);
@@ -138,6 +159,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const nodes = loadNodes();
   const { errors, gaps } = validate(nodes);
   errors.push(...validateLinks(nodes, loadEdges(nodes), loadStories()));
+  const read = (f: string) => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), "utf8"));
+  const outside = validateMarks(nodes, read("flags"), read("marks"), (f) => existsSync(new URL(`../public/${f}`, import.meta.url)));
+  errors.push(...outside.errors); gaps.push(...outside.gaps);
   for (const e of errors) console.error(`✗ ${e}`);
   const rows = gaps.map((g) => `| ${g.name} | \`${g.id}\` | ${g.field} |`).join("\n");
   writeFileSync(

@@ -1,5 +1,6 @@
 import { Suspense, useEffect, useRef } from "react";
 import { ink } from "./club";
+import { logoOf, Mark } from "./marks";
 import { arcsOf, confedOf, trail, type PlacedNode } from "./nav";
 import { Scene } from "./scene/Scene";
 import { Search } from "./Search";
@@ -43,12 +44,12 @@ function Labels() {
   const { visible } = useView();
   return (
     <div className="labels">
-      {[...visible].map(([id, role]) => (
-        <button key={id} id={`label-${id}`} className={`label ${role}`} onClick={() => select(id)}
+      {[...visible].map(([id, role]) => { const node = graph.byId.get(id)!, logo = logoOf(node); return (
+        <button key={id} id={`label-${id}`} className={`label ${role}${logo ? " logo" : ""}`} onClick={() => select(id)}
           onPointerEnter={() => useAtlas.setState({ hovered: id })} onPointerLeave={() => useAtlas.setState({ hovered: null })}>
-          {shortName(graph.byId.get(id)!)}
+          {logo ? <img src={logo} alt={shortName(node)} /> : <><Mark node={node} logos={id === "conf:concacaf"} />{shortName(node)}</>}
         </button>
-      ))}
+      ); })}
     </div>
   );
 }
@@ -125,7 +126,7 @@ function Links({ title, nodes }: { title: string; nodes: PlacedNode[] }) {
     <section>
       <h3>{title}</h3>
       <ul className="links">
-        {nodes.map((n) => <li key={n.id}><button onClick={() => select(n.id)}>{n.name}</button></li>)}
+        {nodes.map((n) => <li key={n.id}><button onClick={() => select(n.id)}><Mark node={n} logos={false} />{n.name}</button></li>)}
       </ul>
     </section>
   );
@@ -200,6 +201,7 @@ function Card({ node }: { node: PlacedNode }) {
   return (
     <aside className="card" ref={ref} aria-label={node.name} style={{ "--accent": accentOf(node.id), ...(cloth && { "--team": cloth[0], "--on": ink(cloth[0]), "--trim": cloth[1] ?? cloth[0] }) } as React.CSSProperties}>
       <div className="head">
+        <Mark node={node} />
         <h2>{node.name}</h2>
         <p>{whatIs(node)}</p>
         <button className="close" onClick={() => select(node.parent)} aria-label={parent ? `Close and go up to ${parent.name}` : "Close and go back to the world"}>
@@ -249,6 +251,7 @@ export function App() {
             </div>
           </div>
           <ul className="features">{stories.map((s) => <li key={s.id}><button onClick={() => openStory(s.id)}><strong>{s.title}</strong><span>{s.blurb}</span></button></li>)}</ul>
+          <p className="legal">An independent guide, not connected with FIFA or any confederation, league or club. Logos and names belong to their owners and are shown only to identify them. Stadium photograph: Orlando Stadium, by Poly Haven.</p>
         </section>
       )}
     </main>

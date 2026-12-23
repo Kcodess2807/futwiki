@@ -1,0 +1,134 @@
+{
+ "body:fifa": {
+  "file": "marks/fifa.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:FIFA_logo_without_slogan.svg",
+  "asOf": "2026-12-23"
+ },
+ "body:ifab": {
+  "file": "marks/ifab.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:IFAB_wordmark.svg",
+  "asOf": "2026-12-23"
+ },
+ "comp:concacaf-champions-cup": {
+  "file": "marks/concacaf-champions-cup.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:CONCACAF_Champions_Cup_logo.svg",
+  "asOf": "2026-12-23"
+ },
+ "comp:concacaf-nations-league": {
+  "file": "marks/concacaf-nations-league.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Concacaf_Nations_League_logo.svg",
+  "asOf": "2026-12-23"
+ },
+ "comp:copa-america": {
+  "file": "marks/copa-america.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Copa_America_wordmark.svg",
+  "asOf": "2026-12-23"
+ },
+ "comp:copa-america-femenina": {
+  "file": "marks/copa-america-femenina.png",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Copa-America-Femenina-Logo.png",
+  "asOf": "2026-12-23"
+ },
+ "comp:copa-libertadores": {
+  "file": "marks/copa-libertadores.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Conmebol-libertadores.svg",
+  "asOf": "2026-12-23"
+ },
+ "comp:copa-libertadores-femenina": {
+  "file": "marks/copa-libertadores-femenina.png",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Conmebol-Libertadores-Femenina.png",
+  "asOf": "2026-12-23"
+ },
+ "comp:fifa-club-world-cup": {
+  "file": "marks/fifa-club-world-cup.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:FIFA_Club_World_Cup_logo.svg",
+  "asOf": "2026-12-23"
+ },
+ "comp:fifa-womens-world-cup": {
+  "file": "marks/fifa-womens-world-cup.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:FIFA_Women's_World_Cup_wordmark.svg",
+  "asOf": "2026-12-23"
+ },
+ "comp:uefa-champions-league": {
+  "file": "marks/uefa-champions-league.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:UEFA_Champions_League_Logo_Wordmark.svg",
+  "asOf": "2026-12-23"
+ },
+ "comp:uefa-conference-league": {
+  "file": "marks/uefa-conference-league.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:UEFA_Conference_League_logo_(2024_version).svg",
+  "asOf": "2026-12-23"
+ },
+ "comp:uefa-europa-league": {
+  "file": "marks/uefa-europa-league.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:UEFA_Europa_League_logo_(2024_version).svg",
+  "asOf": "2026-12-23"
+ },
+ "comp:uefa-nations-league": {
+  "file": "marks/uefa-nations-league.png",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Uefa_nations_league_textlogo.png",
+  "asOf": "2026-12-23"
+ },
+ "comp:uefa-womens-champions-league": {
+  "file": "marks/uefa-womens-champions-league.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:UEFA_Women's_Champions_League_logo.svg",
+  "asOf": "2026-12-23"
+ },
+ "comp:uefa-womens-euro": {
+  "file": "marks/uefa-womens-euro.png",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:UEFA_Women's_EURO_logo_text.png",
+  "asOf": "2026-12-23"
+ },
+ "conf:afc": {
+  "file": "marks/afc.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Asian_Football_Confederation_emblem.svg",
+  "asOf": "2026-12-23"
+ },
+ "conf:caf": {
+  "file": "marks/caf.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Caf_llogo.svg",
+  "asOf": "2026-12-23"
+ },
+ "conf:concacaf": {
+  "file": "marks/concacaf.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Concacaf_logo.svg",
+  "asOf": "2026-12-23"
+ },
+ "conf:conmebol": {
+  "file": "marks/conmebol.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Conmebol_text_logo_2021.svg",
+  "asOf": "2026-12-23"
+ },
+ "conf:ofc": {
+  "file": "marks/ofc.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Oceania_Football_Confederation_logo.svg",
+  "asOf": "2026-12-23"
+ },
+ "conf:uefa": {
+  "file": "marks/uefa.svg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Uefa_logo.svg",
+  "asOf": "2026-12-23"
+ }
+}

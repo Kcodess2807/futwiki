@@ -8,16 +8,22 @@ import { loadNodes, validateLinks } from "./validate.ts";
 const placed = place(loadNodes());
 const g = makeGraph(placed);
 
-test("layout is deterministic and nothing overlaps", () => {
+test("layout is deterministic and nothing shown together overlaps", () => {
   assert.deepEqual(place(loadNodes()), placed);
+  // Only one branch is unfolded at a time, so two countries may use the same grass. What must stay apart: brothers and sisters, and a child and its parent.
   for (const [i, a] of placed.entries())
     for (const b of placed.slice(i + 1)) {
+      if (a.parent !== b.parent && a.parent !== b.id && b.parent !== a.id) continue;
       const d = Math.hypot(a.pos[0] - b.pos[0], a.pos[1] - b.pos[1], a.pos[2] - b.pos[2]);
       assert.ok(d > 3, `${a.id} and ${b.id} are ${d.toFixed(1)} apart`);
     }
 });
-test("children always sit below their parent", () => {
-  for (const n of placed) if (n.parent) assert.ok(n.pos[1] < g.byId.get(n.parent)!.pos[1], n.id);
+test("the international game hangs by rank, the national game stands on the grass", () => {
+  for (const n of placed) {
+    const parent = n.parent ? g.byId.get(n.parent)! : undefined;
+    if (parent && (parent.kind === "body" || parent.kind === "confederation")) assert.ok(n.pos[1] < parent.pos[1], n.id);
+    if (n.kind === "association" || n.kind === "club" || (n.kind === "competition" && n.scope === "domestic")) assert.equal(n.pos[1], 0, n.id);
+  }
 });
 test("landing shows only the eight pillars", () => assert.equal(visibleSet(g, null).size, 8));
 test("selecting UEFA unfolds only UEFA", () => {

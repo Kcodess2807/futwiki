@@ -69,17 +69,6 @@ export function cupGeometry() {
   return mergeGeometries([bowl, lip, inside, knot, foot, ...handles])!;
 }
 
-/** A model stadium for each league: outer shell, seats, roof ring and a green pitch, coloured by vertex. */
-export function arenaGeometry() {
-  const ring = (pts: number[][], hex: string) => paint(new THREE.LatheGeometry(pts.map(([x, y]) => new THREE.Vector2(x, y)), 56).toNonIndexed(), hex);
-  const parts = [
-    ring([[0, -0.3], [0.56, -0.3]], "#2f7a3b"), ring([[0.56, -0.3], [0.58, -0.22], [0.86, 0.02], [0.86, 0.09], [1.12, 0.36]], "#5b6b86"),
-    ring([[1.22, -0.42], [1.27, 0.1], [1.2, 0.5]], "#dfe5ee"), ring([[1.2, 0.5], [0.8, 0.56]], "#f6f8fb"), ring([[0.8, 0.53], [1.2, 0.47]], "#39445c"),
-    ...Array.from({ length: 28 }, (_, i) => paint(new THREE.BoxGeometry(0.025, 0.95, 0.05).translate(1.27, 0.03, 0).rotateY((i / 28) * Math.PI * 2).toNonIndexed(), "#9fb0c8")),
-  ];
-  for (const p of parts) p.computeVertexNormals();
-  return mergeGeometries(parts)!.scale(1.2, 1, 0.9);
-}
 export function paint(g: THREE.BufferGeometry, hex: string) {
   const c = new THREE.Color(hex), n = g.getAttribute("position").count;
   return g.setAttribute("color", new THREE.BufferAttribute(new Float32Array(n * 3).map((_, i) => [c.r, c.g, c.b][i % 3]), 3));
@@ -133,25 +122,12 @@ export function chestGeometry() {
 export function monogramTexture(name: string, cloth?: string) {
   const [c, g] = canvas(256, 256), text = monogram(name);
   g.fillStyle = ink(cloth);
-  g.font = `800 ${text.length > 2 ? 150 : 190}px "Sofia Sans Extra Condensed Variable", "Sofia Sans Extra Condensed", sans-serif`;
+  g.font = `800 ${text.length > 2 ? 92 : 128}px "Inter Variable", sans-serif`; g.letterSpacing = "-3px";
   g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(text, 128, 136);
   return canvasTexture(c);
 }
 
 // ---- flags ----
-export const FLAG_COLS = 15;
-/** Every country's cloth on one sheet: its confederation's colour with its three-letter code. */
-export function flagSheet(flags: { code: string; colour: string }[]) {
-  const W = 136, H = 90, rows = Math.ceil(flags.length / FLAG_COLS), [c, g] = canvas(W * FLAG_COLS, H * rows);
-  g.textAlign = "center"; g.textBaseline = "middle"; g.font = '800 68px "Sofia Sans Extra Condensed Variable", sans-serif';
-  flags.forEach((f, i) => {
-    const x = (i % FLAG_COLS) * W, y = Math.floor(i / FLAG_COLS) * H;
-    g.fillStyle = "#f4f6f2"; g.fillRect(x, y, W, H);
-    g.fillStyle = f.colour; g.fillRect(x, y, W, H * 0.16); g.fillRect(x, y + H * 0.84, W, H * 0.16);
-    g.fillStyle = "#121826"; g.fillText(f.code, x + W / 2, y + H * 0.53);
-  });
-  return { map: canvasTexture(c), rows };
-}
 export function clothGeometry() {
   const g = new THREE.PlaneGeometry(1.5, 1, 28, 10), p = g.getAttribute("position");
   for (let i = 0; i < p.count; i++) {
@@ -159,6 +135,18 @@ export function clothGeometry() {
     p.setZ(i, u * (Math.sin(u * 8 + p.getY(i) * 1.4) * 0.13)); p.setY(i, p.getY(i) - u * u * 0.13);
   }
   g.computeVertexNormals();
-  return g.translate(0.78, 0.5, 0);
+  return g.translate(0.78, 1.55, 0); // the pole stands on the ground, the cloth flies from its top
 }
-export const poleGeometry = () => mergeGeometries([mergeVertices(new THREE.CylinderGeometry(0.035, 0.035, 2.1, 12)), mergeVertices(new THREE.SphereGeometry(0.07, 12, 8).translate(0, 1.08, 0))])!;
+export const poleGeometry = () => mergeGeometries([mergeVertices(new THREE.CylinderGeometry(0.035, 0.035, 2.1, 12)), mergeVertices(new THREE.SphereGeometry(0.07, 12, 8).translate(0, 1.08, 0))])!.translate(0, 1.05, 0);
+
+// ---- leagues ----
+/** A league table on a board: places in rows, the top ones marked blue (they go on to continental competitions), the bottom ones red (they go down). */
+export function tableGeometry() {
+  const box = (w: number, h: number, d: number, x: number, y: number, z: number, hex: string) => paint(new THREE.BoxGeometry(w, h, d).translate(x, y, z).toNonIndexed(), hex);
+  const ROWS = 7, parts = [box(1.5, 1.86, 0.08, 0, 1.25, 0, "#161b22"), ...[-0.55, 0.55].map((x) => box(0.07, 0.4, 0.07, x, 0.2, 0, "#8d96a0"))];
+  for (let r = 0; r < ROWS; r++) {
+    const y = 2.02 - r * 0.25;
+    parts.push(box(0.13, 0.17, 0.03, -0.56, y, 0.045, r < 2 ? "#2f6fe4" : r >= ROWS - 2 ? "#e5484d" : "#5d6772"), box(1, 0.17, 0.03, 0.12, y, 0.045, "#eef1f3"));
+  }
+  return mergeGeometries(parts)!.rotateX(-0.14); // leaning back a little, like a board on an easel
+}

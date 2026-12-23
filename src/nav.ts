@@ -34,8 +34,8 @@ export function visibleSet(g: Graph, id: Id | null): Map<Id, Role> {
     for (const n of g.nodes) if (n.kind === "body" || n.kind === "confederation") out.set(n.id, "pillar");
     return out;
   }
-  // Only siblings of the same kind stay, so a confederation is not crowded by FIFA's tournaments.
-  for (const s of g.children.get(node.parent) ?? []) if (s.kind === node.kind) out.set(s.id, "sibling");
+  // Only siblings of the same kind stay, so a confederation is not crowded by FIFA's tournaments, and a country not by fifty flags.
+  for (const s of g.children.get(node.parent) ?? []) if (s.kind === node.kind && !(s.kind === "association" && s.depth === "listed")) out.set(s.id, "sibling");
   for (const a of trail(g, node.id)) out.set(a.id, "ancestor");
   for (const c of g.children.get(node.id) ?? []) out.set(c.id, "child");
   out.set(node.id, "selected");

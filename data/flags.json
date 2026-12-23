@@ -1,0 +1,1053 @@
+{
+ "asOf": "2026-12-23",
+ "cols": 15,
+ "rows": 14,
+ "blank": 208,
+ "unsure": {
+  "AFG": "Wikidata gives the flag of the current government; the national team has been shown under the earlier tricolour",
+  "TPE": "plays as Chinese Taipei under its own football flag",
+  "NCL": "Wikidata gives two flags"
+ },
+ "flags": {
+  "ALB": {
+   "at": 0,
+   "shape": 1.398,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg"
+  },
+  "AND": {
+   "at": 1,
+   "shape": 1.429,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Andorra.svg"
+  },
+  "ARM": {
+   "at": 2,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg"
+  },
+  "AUT": {
+   "at": 3,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg"
+  },
+  "AZE": {
+   "at": 4,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg"
+  },
+  "BLR": {
+   "at": 5,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Belarus.svg"
+  },
+  "BEL": {
+   "at": 6,
+   "shape": 1.154,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg"
+  },
+  "BIH": {
+   "at": 7,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bosnia_and_Herzegovina.svg"
+  },
+  "BUL": {
+   "at": 8,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg"
+  },
+  "CRO": {
+   "at": 9,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg"
+  },
+  "CYP": {
+   "at": 10,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg"
+  },
+  "CZE": {
+   "at": 11,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg"
+  },
+  "DEN": {
+   "at": 12,
+   "shape": 1.32,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Denmark.svg"
+  },
+  "ENG": {
+   "at": 13,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_England.svg"
+  },
+  "EST": {
+   "at": 14,
+   "shape": 1.571,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg"
+  },
+  "FRO": {
+   "at": 15,
+   "shape": 1.375,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Faroe_Islands.svg"
+  },
+  "FIN": {
+   "at": 16,
+   "shape": 1.634,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg"
+  },
+  "FRA": {
+   "at": 17,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg"
+  },
+  "GEO": {
+   "at": 18,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg"
+  },
+  "GER": {
+   "at": 19,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg"
+  },
+  "GIB": {
+   "at": 20,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Gibraltar.svg"
+  },
+  "GRE": {
+   "at": 21,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg"
+  },
+  "HUN": {
+   "at": 22,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg"
+  },
+  "ISL": {
+   "at": 23,
+   "shape": 1.387,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg"
+  },
+  "ISR": {
+   "at": 24,
+   "shape": 1.375,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg"
+  },
+  "ITA": {
+   "at": 25,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg"
+  },
+  "KAZ": {
+   "at": 26,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg"
+  },
+  "KOS": {
+   "at": 27,
+   "shape": 1.398,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kosovo.svg"
+  },
+  "LVA": {
+   "at": 28,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg"
+  },
+  "LIE": {
+   "at": 29,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Liechtenstein.svg"
+  },
+  "LTU": {
+   "at": 30,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg"
+  },
+  "LUX": {
+   "at": 31,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg"
+  },
+  "MLT": {
+   "at": 32,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Malta.svg"
+  },
+  "MDA": {
+   "at": 33,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Moldova.svg"
+  },
+  "MNE": {
+   "at": 34,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Montenegro.svg"
+  },
+  "NED": {
+   "at": 35,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg"
+  },
+  "MKD": {
+   "at": 36,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg"
+  },
+  "NIR": {
+   "at": 37,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Northern_Ireland_(1953%E2%80%931972).svg"
+  },
+  "NOR": {
+   "at": 38,
+   "shape": 1.375,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg"
+  },
+  "POL": {
+   "at": 39,
+   "shape": 1.594,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg"
+  },
+  "POR": {
+   "at": 40,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg"
+  },
+  "IRL": {
+   "at": 41,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg"
+  },
+  "ROU": {
+   "at": 42,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg"
+  },
+  "RUS": {
+   "at": 43,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg"
+  },
+  "SMR": {
+   "at": 44,
+   "shape": 1.331,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_San_Marino.svg"
+  },
+  "SCO": {
+   "at": 45,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Scotland.svg"
+  },
+  "SRB": {
+   "at": 46,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg"
+  },
+  "SVK": {
+   "at": 47,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovakia.svg"
+  },
+  "SVN": {
+   "at": 48,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovenia.svg"
+  },
+  "ESP": {
+   "at": 49,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg"
+  },
+  "SWE": {
+   "at": 50,
+   "shape": 1.594,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg"
+  },
+  "SUI": {
+   "at": 51,
+   "shape": 1,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg"
+  },
+  "TUR": {
+   "at": 52,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg"
+  },
+  "UKR": {
+   "at": 53,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg"
+  },
+  "WAL": {
+   "at": 54,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Wales.svg"
+  },
+  "ARG": {
+   "at": 55,
+   "shape": 1.594,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg"
+  },
+  "BOL": {
+   "at": 56,
+   "shape": 1.467,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bolivia.svg"
+  },
+  "BRA": {
+   "at": 57,
+   "shape": 1.429,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg"
+  },
+  "CHI": {
+   "at": 58,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg"
+  },
+  "COL": {
+   "at": 59,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg"
+  },
+  "ECU": {
+   "at": 60,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg"
+  },
+  "PAR": {
+   "at": 61,
+   "shape": 1.813,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Paraguay.svg"
+  },
+  "PER": {
+   "at": 62,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg"
+  },
+  "URU": {
+   "at": 63,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Uruguay.svg"
+  },
+  "VEN": {
+   "at": 64,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Venezuela.svg"
+  },
+  "AIA": {
+   "at": 65,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Anguilla.svg"
+  },
+  "ATG": {
+   "at": 66,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Antigua_and_Barbuda.svg"
+  },
+  "ARU": {
+   "at": 67,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Aruba.svg"
+  },
+  "BAH": {
+   "at": 68,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Bahamas.svg"
+  },
+  "BRB": {
+   "at": 69,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg"
+  },
+  "BLZ": {
+   "at": 70,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Belize.svg"
+  },
+  "BER": {
+   "at": 71,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bermuda.svg"
+  },
+  "VGB": {
+   "at": 72,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_British_Virgin_Islands.svg"
+  },
+  "CAN": {
+   "at": 73,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg"
+  },
+  "CAY": {
+   "at": 74,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Cayman_Islands.svg"
+  },
+  "CRC": {
+   "at": 75,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Costa_Rica.svg"
+  },
+  "CUB": {
+   "at": 76,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg"
+  },
+  "CUW": {
+   "at": 77,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cura%C3%A7ao.svg"
+  },
+  "DMA": {
+   "at": 78,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Dominica.svg"
+  },
+  "DOM": {
+   "at": 79,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Dominican_Republic.svg"
+  },
+  "SLV": {
+   "at": 80,
+   "shape": 1.765,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_El_Salvador.svg"
+  },
+  "GRN": {
+   "at": 81,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Grenada.svg"
+  },
+  "GUA": {
+   "at": 82,
+   "shape": 1.594,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg"
+  },
+  "GUY": {
+   "at": 83,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg"
+  },
+  "HAI": {
+   "at": 84,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg"
+  },
+  "HON": {
+   "at": 85,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Honduras_(1949%E2%80%932022%2C_2026%E2%80%93present).svg"
+  },
+  "JAM": {
+   "at": 86,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg"
+  },
+  "MEX": {
+   "at": 87,
+   "shape": 1.746,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg"
+  },
+  "MSR": {
+   "at": 88,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Montserrat.svg"
+  },
+  "NCA": {
+   "at": 89,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nicaragua.svg"
+  },
+  "PAN": {
+   "at": 90,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Panama.svg"
+  },
+  "PUR": {
+   "at": 91,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Puerto_Rico.svg"
+  },
+  "SKN": {
+   "at": 92,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Kitts_and_Nevis.svg"
+  },
+  "LCA": {
+   "at": 93,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Lucia.svg"
+  },
+  "VIN": {
+   "at": 94,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Vincent_and_the_Grenadines.svg"
+  },
+  "SUR": {
+   "at": 95,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg"
+  },
+  "TRI": {
+   "at": 96,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Trinidad_and_Tobago.svg"
+  },
+  "TCA": {
+   "at": 97,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Turks_and_Caicos_Islands.svg"
+  },
+  "USA": {
+   "at": 98,
+   "shape": 1.897,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg"
+  },
+  "VIR": {
+   "at": 99,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_Virgin_Islands.svg"
+  },
+  "ALG": {
+   "at": 100,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg"
+  },
+  "ANG": {
+   "at": 101,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg"
+  },
+  "BEN": {
+   "at": 102,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Benin.svg"
+  },
+  "BOT": {
+   "at": 103,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Botswana.svg"
+  },
+  "BFA": {
+   "at": 104,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Burkina_Faso.svg"
+  },
+  "BDI": {
+   "at": 105,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Burundi.svg"
+  },
+  "CMR": {
+   "at": 106,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg"
+  },
+  "CPV": {
+   "at": 107,
+   "shape": 1.692,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Verde_(10-17).svg"
+  },
+  "CTA": {
+   "at": 108,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Central_African_Republic.svg"
+  },
+  "CHA": {
+   "at": 109,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Chad.svg"
+  },
+  "COM": {
+   "at": 110,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Comoros.svg"
+  },
+  "CGO": {
+   "at": 111,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_the_Congo.svg"
+  },
+  "COD": {
+   "at": 112,
+   "shape": 1.331,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg"
+  },
+  "DJI": {
+   "at": 113,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Djibouti.svg"
+  },
+  "EGY": {
+   "at": 114,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg"
+  },
+  "EQG": {
+   "at": 115,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Equatorial_Guinea.svg"
+  },
+  "ERI": {
+   "at": 116,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Eritrea.svg"
+  },
+  "SWZ": {
+   "at": 117,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Eswatini.svg"
+  },
+  "ETH": {
+   "at": 118,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg"
+  },
+  "GAB": {
+   "at": 119,
+   "shape": 1.331,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Gabon.svg"
+  },
+  "GAM": {
+   "at": 120,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_The_Gambia.svg"
+  },
+  "GHA": {
+   "at": 121,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ghana.svg"
+  },
+  "GUI": {
+   "at": 122,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea.svg"
+  },
+  "GNB": {
+   "at": 123,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea-Bissau.svg"
+  },
+  "CIV": {
+   "at": 124,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_C%C3%B4te_d'Ivoire.svg"
+  },
+  "KEN": {
+   "at": 125,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg"
+  },
+  "LES": {
+   "at": 126,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Lesotho.svg"
+  },
+  "LBR": {
+   "at": 127,
+   "shape": 1.897,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Liberia.svg"
+  },
+  "LBY": {
+   "at": 128,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg"
+  },
+  "MAD": {
+   "at": 129,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg"
+  },
+  "MWI": {
+   "at": 130,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Malawi.svg"
+  },
+  "MLI": {
+   "at": 131,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mali.svg"
+  },
+  "MTN": {
+   "at": 132,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritania.svg"
+  },
+  "MRI": {
+   "at": 133,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritius.svg"
+  },
+  "MAR": {
+   "at": 134,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg"
+  },
+  "MOZ": {
+   "at": 135,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg"
+  },
+  "NAM": {
+   "at": 136,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg"
+  },
+  "NIG": {
+   "at": 137,
+   "shape": 1.166,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Niger.svg"
+  },
+  "NGA": {
+   "at": 138,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nigeria.svg"
+  },
+  "RWA": {
+   "at": 139,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg"
+  },
+  "STP": {
+   "at": 140,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg"
+  },
+  "SEN": {
+   "at": 141,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg"
+  },
+  "SEY": {
+   "at": 142,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg"
+  },
+  "SLE": {
+   "at": 143,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sierra_Leone.svg"
+  },
+  "SOM": {
+   "at": 144,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Somalia.svg"
+  },
+  "RSA": {
+   "at": 145,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg"
+  },
+  "SSD": {
+   "at": 146,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Sudan.svg"
+  },
+  "SDN": {
+   "at": 147,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg"
+  },
+  "TAN": {
+   "at": 148,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tanzania.svg"
+  },
+  "TOG": {
+   "at": 149,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Togo_(3-2).svg"
+  },
+  "TUN": {
+   "at": 150,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg"
+  },
+  "UGA": {
+   "at": 151,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg"
+  },
+  "ZAM": {
+   "at": 152,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Zambia.svg"
+  },
+  "ZIM": {
+   "at": 153,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg"
+  },
+  "AUS": {
+   "at": 154,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg"
+  },
+  "BHR": {
+   "at": 155,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg"
+  },
+  "BAN": {
+   "at": 156,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg"
+  },
+  "BHU": {
+   "at": 157,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
+  },
+  "BRU": {
+   "at": 158,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Brunei.svg"
+  },
+  "CAM": {
+   "at": 159,
+   "shape": 1.557,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg"
+  },
+  "CHN": {
+   "at": 160,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People's_Republic_of_China.svg"
+  },
+  "PRK": {
+   "at": 161,
+   "shape": 1.65,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Korea_(Naenara_Oct_2026).svg"
+  },
+  "GUM": {
+   "at": 162,
+   "shape": 1.854,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guam.svg"
+  },
+  "HKG": {
+   "at": 163,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hong_Kong.svg"
+  },
+  "IND": {
+   "at": 164,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg"
+  },
+  "IDN": {
+   "at": 165,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg"
+  },
+  "IRQ": {
+   "at": 166,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg"
+  },
+  "IRN": {
+   "at": 167,
+   "shape": 1.746,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Iran.svg"
+  },
+  "JPN": {
+   "at": 168,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg"
+  },
+  "JOR": {
+   "at": 169,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Jordan.svg"
+  },
+  "KOR": {
+   "at": 170,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg"
+  },
+  "KUW": {
+   "at": 171,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kuwait.svg"
+  },
+  "KGZ": {
+   "at": 172,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg"
+  },
+  "LAO": {
+   "at": 173,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Laos.svg"
+  },
+  "LBN": {
+   "at": 174,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg"
+  },
+  "MAC": {
+   "at": 175,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Macau.svg"
+  },
+  "MAS": {
+   "at": 176,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg"
+  },
+  "MDV": {
+   "at": 177,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg"
+  },
+  "MNG": {
+   "at": 178,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg"
+  },
+  "MYA": {
+   "at": 179,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Myanmar.svg"
+  },
+  "NEP": {
+   "at": 180,
+   "shape": 0.819,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg"
+  },
+  "OMA": {
+   "at": 181,
+   "shape": 1.746,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman.svg"
+  },
+  "PAK": {
+   "at": 182,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg"
+  },
+  "PLE": {
+   "at": 183,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg"
+  },
+  "PHI": {
+   "at": 184,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg"
+  },
+  "QAT": {
+   "at": 185,
+   "shape": 2.538,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg"
+  },
+  "KSA": {
+   "at": 186,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg"
+  },
+  "SGP": {
+   "at": 187,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg"
+  },
+  "SRI": {
+   "at": 188,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg"
+  },
+  "SYR": {
+   "at": 189,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Syria_(2025-).svg"
+  },
+  "TJK": {
+   "at": 190,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tajikistan.svg"
+  },
+  "THA": {
+   "at": 191,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg"
+  },
+  "TLS": {
+   "at": 192,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_East_Timor.svg"
+  },
+  "TKM": {
+   "at": 193,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkmenistan.svg"
+  },
+  "UAE": {
+   "at": 194,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Emirates.svg"
+  },
+  "UZB": {
+   "at": 195,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Uzbekistan.svg"
+  },
+  "VIE": {
+   "at": 196,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg"
+  },
+  "YEM": {
+   "at": 197,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg"
+  },
+  "ASA": {
+   "at": 198,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_American_Samoa.svg"
+  },
+  "COK": {
+   "at": 199,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Cook_Islands.svg"
+  },
+  "FIJ": {
+   "at": 200,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg"
+  },
+  "NZL": {
+   "at": 201,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg"
+  },
+  "PNG": {
+   "at": 202,
+   "shape": 1.331,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg"
+  },
+  "SAM": {
+   "at": 203,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg"
+  },
+  "SOL": {
+   "at": 204,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg"
+  },
+  "TAH": {
+   "at": 205,
+   "shape": 1.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_French_Polynesia.svg"
+  },
+  "TGA": {
+   "at": 206,
+   "shape": 2,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg"
+  },
+  "VAN": {
+   "at": 207,
+   "shape": 1.667,
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg"
+  }
+ }
+}
