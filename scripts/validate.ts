@@ -184,6 +184,10 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const read = (f: string) => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), "utf8"));
   const outside = validateMarks(nodes, read("flags"), read("marks"), (f) => existsSync(new URL(`../public/${f}`, import.meta.url)));
   errors.push(...outside.errors, ...validateMuseums(nodes, read("museums"), read("rivalries")));
+  const map = read("places") as { asOf: string; source: string; places: Record<string, { at: number[]; item: string }> };
+  if (!isDate(map.asOf) || !isUrl(map.source)) errors.push("places: needs asOf and source");
+  for (const [id, p] of Object.entries(map.places)) if (!nodes.some((n) => n.id === id) || !/^Q\d+$/.test(p.item) || !(Math.abs(p.at[0]) <= 180 && Math.abs(p.at[1]) <= 90)) errors.push(`places: ${id} is unknown, off the map or has no Wikidata item`);
+  for (const n of nodes) if ((n.kind === "association" || n.kind === "club") && !map.places[n.id]) errors.push(`places: ${n.id} is not on the map`);
   for (const p of read("photos") as Record<string, string>[]) if (!p.author || !p.licence || !p.changes || !isDate(p.asOf) || !isUrl(p.source) || !existsSync(new URL(`../public/photos/${p.id}.webp`, import.meta.url))) errors.push(`photo ${p.id}: needs its file, author, licence, source, changes and asOf`);
   for (const t of read("learn") as { id: string; asOf: string; sources: string[]; story?: string; text: string[] }[]) {
     if (!isDate(t.asOf) || !t.sources.length || !t.sources.every(isUrl)) errors.push(`learn ${t.id}: needs asOf and sources`);

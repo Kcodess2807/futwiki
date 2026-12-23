@@ -1,7 +1,7 @@
 // Turns data/*.json into src/generated/graph.json: every node with a fixed place in the scene.
 // The international game hangs in the air, highest at the top; countries, their leagues and clubs stand on the grass.
 // Horizontal place is rough geography. Same input, same output.
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import type { AtlasNode, Confed } from "../src/types.ts";
 import type { PlacedNode, Vec3 } from "../src/nav.ts";
 import { loadEdges } from "./edges.ts";
@@ -70,7 +70,8 @@ export function place(nodes: AtlasNode[]): PlacedNode[] {
 }
 
 if (import.meta.main) {
-  const nodes = loadNodes(), placed = place(nodes), edges = loadEdges(nodes);
+  const { places } = JSON.parse(readFileSync(new URL("../data/places.json", import.meta.url), "utf8")) as { places: Record<string, { at: [number, number] }> };
+  const nodes = loadNodes(), placed = place(nodes).map((n) => (places[n.id] ? { ...n, at: places[n.id].at } : n)), edges = loadEdges(nodes);
   mkdirSync(new URL("../src/generated/", import.meta.url), { recursive: true });
   writeFileSync(new URL("../src/generated/graph.json", import.meta.url), JSON.stringify({ nodes: placed, edges }));
   console.log(`placed ${placed.length} nodes, ${edges.length} arcs`);

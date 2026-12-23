@@ -1,42 +1,78 @@
-// The way down from the world to one club: what each of the four scenes says.
+// The planet with its words: every place in the atlas gets a name, one short text, a few numbers and somewhere to go next.
+import { useEffect, useState, type ReactNode } from "react";
+import type { PlacedNode } from "../nav";
+import { Planet } from "../planet/Planet";
+import { CONTINENT } from "../planet/views";
 import { graph, openMuseum, openStory, select, stories, useAtlas } from "../store";
-import type { Id } from "../types";
-import { Credits, Flight } from "./Flight";
-import { fact, STAGES, stageOf } from "./stages";
+import type { Fact, Id, Known } from "../types";
+import { Credits } from "./Flight";
 
-const CONTINENTS: [Id, string][] = [["conf:uefa", "Europe"], ["conf:conmebol", "South America"], ["conf:concacaf", "North America"], ["conf:caf", "Africa"], ["conf:afc", "Asia"], ["conf:ofc", "Oceania"]];
-const clubs = graph.nodes.filter((n) => n.parent === "league:eng-1").sort((a, b) => a.name.localeCompare(b.name));
+/** Real people and trophies with a photograph of their own, standing in front of their place. */
+const STAR: Record<Id, string> = {
+  "body:fifa": "wc", "comp:fifa-world-cup": "wc", "comp:uefa-champions-league": "ucl", "comp:uefa-euro": "euro", "comp:fa-cup": "fa-cup",
+  "assoc:arg": "messi", "assoc:usa": "pulisic", "assoc:mar": "hakimi", "assoc:jpn": "kubo", "assoc:nzl": "wood", "assoc:eng": "saka-eng", "club:arsenal": "saka-ars",
+};
+const TELLS: Record<Id, string[]> = { "club:arsenal": ["club-season", "club-versus-country"], "comp:uefa-champions-league": ["reach-champions-league"] };
 
-const COPY = [
-  () => <>
-    <h1 className="sr">Football Atlas</h1>
-    <nav className="sr" aria-label="Continents">{CONTINENTS.map(([id, name]) => <button key={id} onFocus={() => useAtlas.setState({ hovered: id })} onBlur={() => useAtlas.setState({ hovered: null })} onClick={() => select(id)}>{name}</button>)}</nav>
-    <div className="foot"><p>Six continents, {fact<number>("body:fifa", "members").value} countries, one trophy. Choose where to go in.</p>
-      <div className="does"><button className="pill" onClick={() => openStory(stories[0].id)}>Start with one club’s season</button><Credits scene="globe" facts={[["Member countries", fact("body:fifa", "members")]]} /></div></div>
-  </>,
-  () => <div className="side">
-    <h1>{fact<number>("comp:uefa-champions-league", "fieldSize").value} clubs want this cup</h1>
-    <p>It is the Champions League, the biggest prize for a club in Europe. Most clubs earn a place by finishing near the top of their own league the season before.</p>
-    <div className="does"><button className="pill" onClick={() => select("league:eng-1")}>Next: the Premier League</button><button className="pill line" onClick={() => select("comp:uefa-champions-league")}>See who is in it</button></div>
-    <Credits scene="ucls" facts={[["Number of clubs", fact("comp:uefa-champions-league", "fieldSize")]]} />
-  </div>,
-  () => <div className="low">
-    <h1>Twenty clubs, 38 matches, one champion</h1>
-    <p>Arsenal lifting the title in 2026, their first in 22 years.</p>
-    <nav aria-label="Clubs of the Premier League"><ul className="clubs">{clubs.map((c) => <li key={c.id}><button onClick={() => select(c.id)}>{c.name}</button></li>)}</ul></nav>
-    <Credits scene="champs" facts={[["Format", fact("league:eng-1", "format")], ["Champion", fact("league:eng-1", "holder")]]} />
-  </div>,
-  () => { const a = "club:arsenal", titles = fact<number>(a, "titles"), founded = fact<number>(a, "founded"), ground = fact<{ name: string; capacity: number }>(a, "stadium"); return <div className="club">
-    <h1 className="sr">Arsenal</h1>
-    <p>Started in 1886 by workers at a weapons factory. Champions of England again in 2026.</p>
-    <dl><div><dd>{titles.value}</dd><dt>league titles</dt></div><div><dd>{founded.value}</dd><dt>founded</dt></div><div><dd>{ground.value.capacity.toLocaleString("en-GB")}</dd><dt>seats at the Emirates</dt></div></dl>
-    <ul className="go-on"><li><button onClick={() => openMuseum(a)}>Enter the museum</button></li><li><button onClick={() => openStory("club-season")}>One season with Arsenal</button></li><li><button onClick={() => openStory("club-versus-country")}>Club versus country</button></li></ul>
-    <Credits scene="arsenal" facts={[["League titles", titles], ["Founded", founded], ["Stadium", ground]]} />
-  </div>; },
-];
+type Figure = [string, Known<unknown>, ReactNode?];
+const count = (n: number) => n.toLocaleString("en-GB"), short = (n: PlacedNode) => n.name.replace(/^(UEFA|FIFA|AFC|CAF|OFC|Concacaf|CONMEBOL) /, "");
+function figures(n: PlacedNode): Figure[] {
+  switch (n.kind) {
+    case "body": case "confederation": return [["members", n.members]];
+    case "association": return [];
+    case "competition": return [[n.entrants === "clubs" ? "clubs" : "teams", n.fieldSize], [n.state === "announced" ? "announced" : "started", n.founded]];
+    case "club": return [["league titles", n.titles], ["founded", n.founded], [`seats at ${n.stadium?.value.name}`, n.stadium?.value.capacity ? n.stadium : null, n.stadium?.value.capacity && count(n.stadium.value.capacity)]];
+  }
+}
+/** Where one can go from here besides the names on the map. */
+function onward(n: PlacedNode): PlacedNode[] {
+  const kids = graph.children.get(n.id) ?? [];
+  if (n.kind === "club") return [...new Set(graph.edges.filter((e) => e.from === n.id && (e.type === "plays-in" || e.type === "qualifies-for")).map((e) => e.to))].map((id) => graph.byId.get(id)!);
+  if (n.kind === "competition") return kids.filter((k) => k.kind === "club").sort((a, b) => a.name.localeCompare(b.name));
+  return kids.filter((k) => k.kind === "competition");
+}
 
-const SCENES = STAGES.map((s) => s.scene);
+function Words({ node }: { node?: PlacedNode }) {
+  if (!node) return (
+    <div className="low home">
+      <h1>The whole game on one planet</h1>
+      <p>{graph.nodes.filter((n) => n.kind === "association").length} countries and {graph.nodes.filter((n) => n.kind === "club").length} clubs, each where it really is. Spin it, then dive in.</p>
+      <div className="does"><button className="pill" onClick={() => openStory(stories[0].id)}>Start with one club’s season</button><button className="pill line" onClick={() => select("body:fifa")}>Who runs it all</button></div>
+      <Credits photos={[]} />
+    </div>
+  );
+  const star = STAR[node.id], stats = figures(node).filter((f): f is [string, Fact<unknown>, ReactNode?] => f[1] !== null && !(node.kind === "club" && f[1].value === 0)), next = onward(node);
+  const held = node.kind === "competition" && node.state !== "announced" ? node.holder : null, name = node.kind === "confederation" ? CONTINENT[node.code].name : short(node);
+  const hover = (id: Id | null) => () => useAtlas.setState({ hovered: id });
+  return (
+    <div className="low">
+      <h1 style={{ "--n": Math.max(...name.split(" ").map((w) => w.length)) } as React.CSSProperties}>{name}</h1>
+      <p>{node.summary}</p>
+      {(stats.length > 0 || held) && <dl>
+        {stats.map(([label, f, show]) => <div key={label}><dd>{show ?? String(f.value)}</dd><dt>{label}</dt></div>)}
+        {held && <div className="held"><dd>{held.value.node && graph.byId.has(held.value.node) ? <button onClick={() => select(held.value.node!)}>{held.value.name}</button> : held.value.name}</dd><dt>won it last, {held.value.edition}</dt></div>}
+      </dl>}
+      <div className="does">
+        {node.kind === "club" && <button className="pill" onClick={() => openMuseum(node.id)}>Enter the museum</button>}
+        <button className={node.kind === "club" ? "pill line" : "pill"} onClick={() => useAtlas.setState({ facts: true })}>All the facts</button>
+        {(TELLS[node.id] ?? []).map((id) => <button key={id} className="pill line" onClick={() => openStory(id)}>{stories.find((t) => t.id === id)!.title}</button>)}
+      </div>
+      {next.length > 0 && <nav aria-label={node.kind === "club" ? "Plays in this season" : node.kind === "competition" ? "Clubs" : "Competitions"}><ul className="clubs">{node.kind === "club" && <li className="lead">Plays in</li>}{next.map((c) => <li key={c.id}><button onClick={() => select(c.id)} onPointerEnter={hover(c.id)} onPointerLeave={hover(null)}>{short(c)}</button></li>)}</ul></nav>}
+      <Credits photos={star ? [star] : []} facts={[...stats.map(([l, f]) => [l[0].toUpperCase() + l.slice(1), f] as [string, Fact<unknown>]), ...(held ? [["Winner", held] as [string, Fact<unknown>]] : [])]} />
+    </div>
+  );
+}
+
 export default function Journey() {
-  const at = stageOf(useAtlas((s) => s.selected)), Words = COPY[at];
-  return <Flight scenes={SCENES} at={at} go={(n) => select(STAGES[n].id)} className={`at${at}`}><Words /></Flight>;
+  const place = useAtlas((s) => s.selected), card = useAtlas((s) => s.facts), node = place ? graph.byId.get(place) : undefined, star = place ? STAR[place] : undefined;
+  const [seen, setSeen] = useState<string>(); // the figure waits for the flight to land
+  useEffect(() => { setSeen(undefined); const t = setTimeout(() => setSeen(star), 700); return () => clearTimeout(t); }, [star]);
+  return (
+    <div className={`journey planet${card && node ? " told" : ""}`}>
+      <Planet place={place} card={card && !!node} star={!!star} />
+      <div className="shade" />
+      {seen && <img key={seen} className={`star ${seen}`} src={`${import.meta.env.BASE_URL}photos/${seen}.webp`} alt="" draggable={false} />}
+      <div className="copy"><div key={place}><Words node={node} /></div></div>
+    </div>
+  );
 }

@@ -18,9 +18,9 @@ export const ARC: Record<Edge["type"], string> = {
   "qualifies-for": LIGHT, feeds: LIGHT, represents: LIGHT, "plays-in": CHALK, "promotes-to": "#8CF0B4", "relegates-to": "#FF9A86", "rival-of": "#FF6B5E",
 };
 
-interface State { selected: Id | null; hovered: Id | null; story: { id: string; step: number } | null; museum: number | null /* the stop on the tour, when inside the selected club's museum */; learn: string | null; list: boolean /* the plain list instead of 3D */ }
+interface State { selected: Id | null; hovered: Id | null; story: { id: string; step: number } | null; museum: number | null /* the stop on the tour, when inside the selected club's museum */; learn: string | null; list: boolean /* the plain list instead of 3D */; facts: boolean /* the full card beside the planet */ }
 
-const fromHash = (): Omit<State, "hovered" | "list"> => {
+const fromHash = (): Omit<State, "hovered" | "list" | "facts"> => {
   const [, kind, id, n] = decodeURIComponent(location.hash).split("/");
   if (kind === "learn") return { selected: null, story: null, museum: null, learn: id || "match" };
   if (kind === "story") {
@@ -33,7 +33,7 @@ const fromHash = (): Omit<State, "hovered" | "list"> => {
 
 /** Without WebGL there is no 3D view, so the atlas opens as a list. */
 export const has3D = (() => { try { return !!document.createElement("canvas").getContext("webgl2"); } catch { return false; } })();
-export const useAtlas = create<State>(() => ({ ...fromHash(), hovered: null, list: !has3D }));
+export const useAtlas = create<State>(() => ({ ...fromHash(), hovered: null, list: !has3D, facts: false }));
 export const openLearn = (id = "match") => { location.hash = `/learn/${id}`; };
 
 /** The URL is the source of truth, so back, forward and shared links all work. */

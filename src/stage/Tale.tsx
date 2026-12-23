@@ -24,7 +24,7 @@ export default function Tale() {
           <span>{step + 1} of {story.steps.length}</span>
         </div>
         <button className="leave" onClick={() => select(null)}>Leave the story</button>
-        <Credits scene={now.scene} facts={now.source ? [["Match calendar", { source: now.source, asOf: "2026-12-23" }]] : []} />
+        <Credits photos={SCENES[now.scene].photos} facts={now.source ? [["Match calendar", { source: now.source, asOf: "2026-12-23" }]] : []} />
       </div>}>
       {now.graphic === "places" ? <Places /> : now.graphic && <Ladder down={now.graphic === "up-and-down"} />}
       <div className={`tell t-${now.scene}`}>

@@ -6,7 +6,6 @@ import { Outline } from "./Outline";
 import { arcsOf, confedOf, trail, type PlacedNode } from "./nav";
 import { Search } from "./Search";
 import { ACCENT, CHALK, graph, select, useAtlas, openMuseum, openLearn, has3D } from "./store";
-import { stageOf } from "./stage/stages";
 import { StoryPanel } from "./Story";
 import type { Edge, Fact, Id, Known } from "./types";
 
@@ -35,7 +34,7 @@ function Bar({ selected, list }: { selected: Id | null; list: boolean }) {
       </nav>
       <div className="tools">
         <button aria-current={learn ? "true" : undefined} onClick={() => openLearn()} aria-label="How the game works"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><path d="M10 5C8 3.6 5.4 3.2 2.5 3.4v12c2.9-.2 5.5.2 7.5 1.6 2-1.4 4.6-1.8 7.5-1.600v-12C14.6 3.2 12 3.6 10 5zM10 5v12" /></svg><span>How the game works</span></button>
-        {has3D && <button aria-pressed={list} onClick={() => { if (learn) select(null); else if (list && !useAtlas.getState().story && stageOf(selected) < 0) select(path.findLast((n) => stageOf(n.id) >= 0)?.id ?? null); /* up to the nearest place with a scene */ useAtlas.setState({ list: !list }); }} aria-label={list ? "Show in 3D" : "Show as a list"}><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{list ? <path d="M10 2l7 4v8l-7 4-7-4V6zM3 6l7 4 7-4M10 10v8" /> : <path d="M3 5h2M8 5h9M3 10h2M8 10h9M3 15h2M8 15h9" />}</svg><span>{list ? "3D" : "List"}</span></button>}
+        {has3D && <button aria-pressed={list} onClick={() => { if (learn) select(null); useAtlas.setState({ list: !list }); }} aria-label={list ? "Show in 3D" : "Show as a list"}><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{list ? <path d="M10 2l7 4v8l-7 4-7-4V6zM3 6l7 4 7-4M10 10v8" /> : <path d="M3 5h2M8 5h9M3 10h2M8 10h9M3 15h2M8 15h9" />}</svg><span>{list ? "3D" : "List"}</span></button>}
       </div>
       <Search />
     </header>
@@ -202,7 +201,7 @@ function Card({ node }: { node: PlacedNode }) {
         <Mark node={node} />
         <h2>{node.name}</h2>
         <p>{whatIs(node)}</p>
-        <button className="close" onClick={() => select(node.parent)} aria-label={parent ? `Close and go up to ${parent.name}` : "Close and go back to the world"}>
+        <button className="close" onClick={() => (useAtlas.getState().list ? select(node.parent) : useAtlas.setState({ facts: false }))} aria-label={useAtlas.getState().list ? (parent ? `Close and go up to ${parent.name}` : "Close and go back to the world") : "Close"}>
           <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
         </button>
       </div>
@@ -239,19 +238,18 @@ export function App() {
   const story = useAtlas((s) => s.story), inside = useAtlas((s) => s.museum !== null), learn = useAtlas((s) => s.learn), list = useAtlas((s) => s.list);
   const node = selected ? graph.byId.get(selected) : undefined;
   useEffect(() => {
-    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") { const s = useAtlas.getState(); select(s.museum !== null ? s.selected : null); } }; // out of the museum first, then back to the world
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") { const s = useAtlas.getState(); if (s.facts && s.museum === null) useAtlas.setState({ facts: false }); else select(s.museum !== null ? s.selected : null); } }; // out of the museum first, then back to the world
     addEventListener("keydown", esc);
     return () => removeEventListener("keydown", esc);
   }, []);
-  const staged = !list && !learn && !inside && (!!story || stageOf(selected) >= 0);
-  const plain = list || (!staged && !learn && !inside); // a place without a scene of its own opens in the list
+  const facts = useAtlas((s) => s.facts), staged = !list && !learn && !inside, plain = list;
   useEffect(() => { document.title = learn ? "How the game works, Football Atlas" : node ? `${node.name}, Football Atlas` : "Football Atlas"; }, [node, learn]);
   return (
     <main className={learn ? "reading" : plain ? "listing" : staged ? "staged" : undefined}>
       {!plain && !learn && <Unless3D><Suspense fallback={null}>{!staged ? <Scene /> : story ? <Tale /> : <Journey />}</Suspense></Unless3D>}
       {plain && !learn && <Outline />}
       <Bar selected={selected} list={plain && !learn} />
-      {staged ? null : learn ? <Learn /> : story ? <StoryPanel /> : inside ? <Suspense fallback={null}><MuseumPanel key={selected} /></Suspense> : node ? <Card key={node.id} node={node} /> : null}
+      {staged ? !story && facts && node && <Card key={node.id} node={node} /> : learn ? <Learn /> : story ? <StoryPanel /> : inside ? <Suspense fallback={null}><MuseumPanel key={selected} /></Suspense> : node ? <Card key={node.id} node={node} /> : null}
     </main>
   );
 }

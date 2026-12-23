@@ -1,10 +1,8 @@
-// The 3D side of the journey. Every picture is a real photograph pushed into relief by its own measured depth.
+// The 3D side of the stories. Every picture is a real photograph pushed into relief by its own measured depth.
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 import wide from "@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url";
-import { select, useAtlas } from "../store";
-import type { Id } from "../types";
 import { between, coverAt, glide, pos } from "./stages";
 
 const FOV = 35, REST = 10, still = matchMedia("(prefers-reduced-motion: reduce)");
@@ -61,52 +59,6 @@ function Pic({ map, depth, height: tallest, fit = Infinity, relief = 0, at = [0,
 }
 
 /* ---------- the scenes ---------- */
-const GATES: { id: Id; name: string; who: string; colour: string; h: number; y: number; shift: number }[] = [
-  { id: "conf:conmebol", name: "South America", who: "messi", colour: "#2f86c8", h: 3.72, y: 0, shift: -0.32 },
-  { id: "conf:concacaf", name: "North America", who: "pulisic", colour: "#1f3560", h: 5.05, y: -1.12, shift: 0.05 },
-  { id: "conf:caf", name: "Africa", who: "hakimi", colour: "#0b6b45", h: 3.44, y: 0, shift: 0.1 },
-  { id: "conf:ofc", name: "Oceania", who: "wood", colour: "#17181b", h: 4.5, y: -0.77, shift: -0.3 },
-  { id: "conf:afc", name: "Asia", who: "kubo", colour: "#cfd8e6", h: 4.2, y: -0.14, shift: 0 },
-  { id: "conf:uefa", name: "Europe", who: "saka-eng", colour: "#0f1a5c", h: 4.5, y: -0.56, shift: 0.1 },
-];
-const WIDE: [number, number, number, number][] = [[-4.1, -0.27, 0, 34], [-3.12, -0.27, -1.5, 24], [-2.2, -0.27, -3, 12], [2.2, -0.27, -3, -12], [3.12, -0.27, -1.5, -24], [4.1, -0.27, 0, -34]];
-const TALL: [number, number, number, number][] = [[0.95, -0.36, 0, 0], [-0.95, -1.31, 0, 0], [0, -1.31, 0, 0], [0.95, -1.31, 0, 0], [0, -0.36, 0, 0], [-0.95, -0.36, 0, 0]];
-const flat = (() => { const c = document.createElement("canvas"); c.width = c.height = 4; return c; })();
-const paint = (colour: string) => () => { const c = flat.cloneNode() as HTMLCanvasElement, g = c.getContext("2d")!; g.fillStyle = colour; g.fillRect(0, 0, 4, 4); const t = new THREE.Texture(c); t.colorSpace = THREE.NoColorSpace; t.needsUpdate = true; return Promise.resolve(t); };
-
-function Gate({ gate, place: [x, y, z, turn], tall, n }: { gate: (typeof GATES)[number]; place: (typeof WIDE)[number]; tall: boolean; n: number }) {
-  const lit = useAtlas((s) => s.hovered === gate.id), ref = useRef<THREE.Group>(null), k = tall ? 0.44 : 1, W = 1.9, H = tall ? 1.36 : 2.94, foot = -H / 2, order = 10 + Math.round((z + 4) * 10);
-  const age = useRef(0);
-  useFrame((_, dt) => {
-    const g = ref.current!; age.current = still.matches ? 9 : age.current + Math.min(dt, 0.05);
-    const t = Math.max(0, Math.min(1, (age.current - 0.15 - n * 0.07) / 0.9)), e = 1 - (1 - t) ** 4, goal = lit ? 1.05 : 1; // they arrive from the back, one after another
-    g.userData.s = (g.userData.s ?? 1) + (goal - (g.userData.s ?? 1)) * Math.min(1, dt * 10);
-    g.position.set(x, y - (1 - e) * 0.5, z - (1 - e) * 4); g.scale.setScalar(k * g.userData.s);
-  });
-  const hover = (id: Id | null) => { useAtlas.setState({ hovered: id }); document.body.style.cursor = id ? "pointer" : ""; };
-  const tallH = tall ? gate.h * 0.62 : gate.h, mid = tall ? H / 2 + 0.34 - tallH / 2 : foot + tallH / 2 + gate.y; // on a phone: head and shoulders
-  return (
-    <group ref={ref} rotation-y={(turn * Math.PI) / 180}>
-      <Panel colour={gate.colour} w={W} h={H} order={order} lit={lit} />
-      <Pic map={() => picture(gate.who)} height={tallH} at={[0.16, mid - 0.1, 0.02]} shade={0.45} clip={[W / 2 - 0.16, foot - mid + 0.1]} order={order + 1} away={100} />
-      <group position={[0, mid, 0.05]}><Pic map={() => picture(gate.who)} depth={`${gate.who}-depth`} height={tallH} relief={0.62} seg={48} clip={[W / 2, foot - mid]} dim={lit ? 1.08 : 1} order={order + 2} away={100} /></group>
-      <Pic map={() => word(gate.name, "#fff", 96, 750)} height={tall ? 0.255 : 0.2} at={[tall ? 0 : gate.shift, foot - (tall ? 0.2 : 0.2), 0.05]} order={order + 3} />
-      <mesh position={[0, 0.3, 0.3]} onClick={(e) => { e.stopPropagation(); hover(null); select(gate.id); }} onPointerOver={(e) => { e.stopPropagation(); hover(gate.id); }} onPointerOut={() => hover(null)}><planeGeometry args={[W, H + 0.9]} /><meshBasicMaterial visible={false} /></mesh>
-    </group>
-  );
-}
-const Panel = ({ colour, w, h, order, lit }: { colour: string; w: number; h: number; order: number; lit: boolean }) => <group scale-x={w / h}><Pic map={paint(colour)} height={h} order={order} dim={lit ? 1.15 : 1} /></group>;
-
-const Globe = ({ tall }: { tall: boolean }) => {
-  const h = tall ? 2.3 : 5.02, y = tall ? 1.42 : 0.1;
-  return <>
-    <Pic map={() => word("Football", "#0fa267")} height={tall ? 0.72 : 3.42} at={[0, tall ? 1.95 : 1.62, tall ? -1 : -4.5]} order={1} />
-    {GATES.map((g, i) => <Gate key={g.id} gate={g} place={(tall ? TALL : WIDE)[i]} tall={tall} n={Math.abs(i - 2.5)} />)}
-    <Pic map={() => picture("wc")} height={h} at={[tall ? 0.1 : 0.22, y - 0.16, 0.2]} shade={0.55} order={60} />
-    <Pic map={() => picture("wc")} depth="wc-depth" height={h} relief={tall ? 0.6 : 1.15} seg={96} at={[0, y, 0.3]} order={61} />
-  </>;
-};
-
 /** A photograph that fills the view, whatever its shape. `focus` is what must stay in sight on a narrow screen. */
 function Photo({ name, focus, relief, ratio, y }: { name: string; focus: number; relief: number; ratio: number; y: number }) {
   const { width, height } = useThree((s) => s.size), view = seen(), across = (view * width) / height;
@@ -149,7 +101,6 @@ const figure = (name: string, text: string, tint: string, back: string, wide: [n
   view: (tall) => { const [h, x, top] = tall ? narrow : wide; return <Figure name={name} word={text} tall={tall} h={h} x={x} top={top} relief={relief} />; }, back, tint, door: (tall) => [tall ? 0 : wide[1], 0, 2], photos: [name], word: true });
 const glow = (a: string, b: string, c: string) => `radial-gradient(ellipse 60% 90% at 62% 40%, ${a}, ${b} 46%, ${c})`, RED = glow("#f0323d", "#d3202a", "#8d0c15"), NAVY = glow("#2b46b8", "#16267a", "#080f3a");
 export const SCENES: Record<string, SceneDef> = {
-  globe: { view: (tall) => <Globe tall={tall} />, back: "radial-gradient(ellipse 62% 78% at 50% 42%, #14915d, #07573a 48%, #03281c)", tint: "#07573a", door: (tall) => tall ? [-0.95, -0.36, 0.6] : [3.75, -0.1, 0.8], photos: ["wc", "messi", "pulisic", "hakimi", "wood", "kubo", "saka-eng"], word: true },
   ucls: photo("ucls", 1.5, 0.56, 1.5, -0.42, "#0a0f3c", (tall) => tall ? [0, 0, 1.4] : [0.5, 0.05, 1.4]),
   champs: photo("champs", 1.4612, 0.565, 1.3, -0.25, "#1c0224", (tall) => tall ? [0, -0.3, 1.4] : [0.85, -0.55, 1.4]),
   parade: photo("parade", 1.5642, 0.53, 1.4, -0.35, "#2a0508", (tall) => tall ? [0, 0.3, 1.4] : [1, 0.4, 1.4]),

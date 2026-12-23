@@ -2,7 +2,8 @@
 import type { AtlasNode, Confed, Edge, Id, StoryStep } from "./types.ts";
 
 export type Vec3 = [number, number, number];
-export type PlacedNode = AtlasNode & { pos: Vec3 };
+/** `pos` is a place in the old drawn scene; `at` is the real one on Earth, longitude and latitude. */
+export type PlacedNode = AtlasNode & { pos: Vec3; at?: [number, number] };
 export type Role = "selected" | "child" | "ancestor" | "sibling" | "pillar" | "linked";
 
 export interface Graph {
