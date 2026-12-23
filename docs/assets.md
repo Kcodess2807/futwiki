@@ -63,3 +63,8 @@ Bodies and competitions without a file on Commons show no logo. Club crests and 
 ## Typeface
 
 Archivo, SIL Open Font License, from the `@fontsource-variable/archivo` package.
+
+## The walk-through museum
+
+- `public/museum/parquet.webp`: "Herringbone Parquet" from Poly Haven (https://polyhaven.com/a/herringbone_parquet), CC0, made smaller.
+- `public/ball/old.webp`: the football from the ball section above, recoloured to brown leather for the old ball in the first room.

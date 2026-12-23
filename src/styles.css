@@ -402,3 +402,8 @@ main.reading { background: #14181d; }
   .overview dl { margin: 0; gap: 4px 14px; } .overview dl div:nth-child(3) { display: none; } .overview dd { font-size: 1.05rem; } .overview dt { font-size: .74rem; }
 }
 @media (prefers-reduced-motion: reduce) { .receiver, .receiver * { transition: none !important; } }
+
+/* The museum you can walk through: the words get out of the way of the hands */
+.museum.walk canvas { cursor: grab; } .museum.walk canvas:active { cursor: grabbing; }
+.walk > .says { pointer-events: none; padding: 80px 44px 26px; gap: 12px; background: linear-gradient(transparent, rgb(5 5 8 / .66) 60%) !important; } .museum.walk::before { content: ""; position: absolute; z-index: 1; inset: 0 0 auto; height: 170px; background: linear-gradient(rgb(5 5 8 / .8), transparent); pointer-events: none; } .walk > .says :is(button, a) { pointer-events: auto; } .walk .title { font-size: clamp(1.7rem, 2.7vw, 2.8rem); } .walk .says p { text-shadow: 0 1px 8px #000; } .walk > .says .controls button { min-height: 44px; }
+@media (max-width: 700px) { .walk > .says { padding-bottom: 58px; } }

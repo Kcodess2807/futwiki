@@ -184,7 +184,7 @@ function whatIs(n: PlacedNode): string {
 
 const MuseumPanel = lazy(() => import("./MuseumPanel"));
 /** Pointing at the museum door is enough to start loading the hall behind it. */
-const fetchHall = () => { void import("./MuseumPanel"); void import("./stage/Hall"); };
+const fetchHall = () => { void import("./MuseumPanel"); void import("./stage/Gallery"); };
 
 function Card({ node }: { node: PlacedNode }) {
   const ref = useRef<HTMLElement>(null);
