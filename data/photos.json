@@ -14,7 +14,7 @@
     "author": "Daniel from Calgary, Canada",
     "licence": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Bernab%C3%A9u_Tour_(6)_(16618219209).jpg",
-    "changes": "Resized",
+    "changes": "Resized; cropped where it stands beside other photos",
     "asOf": "2026-12-23"
   },
   {
@@ -23,7 +23,7 @@
     "author": "Chensiyuan",
     "licence": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:1_arsenal_crystal_palace_epl_champions_2026.jpg",
-    "changes": "Resized",
+    "changes": "Resized; cropped where it stands beside other photos",
     "asOf": "2026-12-23"
   },
   {
@@ -86,6 +86,51 @@
     "author": "Ali Mohammed Mahdi",
     "licence": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Takefusa_Kubo.jpg",
+    "changes": "Background removed",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "parade",
+    "shows": "Per Mertesacker and Mikel Arteta with the FA Cup, Arsenal parade, 2015",
+    "author": "joshjdss",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arsenal_FA_Cup_Parade_2015_Mertesacker_Arteta.jpg",
+    "changes": "Resized; cropped where it stands beside other photos",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "ground",
+    "shows": "Arsenal's stadium, the Emirates",
+    "author": "Ank Kumar",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arsenal_Football_Club,_Emirates_Stadium_(Ank_Kumar_)_04.jpg",
+    "changes": "Resized",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "cwc",
+    "shows": "Opening of the 2025 Club World Cup final, New Jersey",
+    "author": "The White House",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:F20250713AH-1026_President_Donald_Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_Club_World_Cup_Final_soccer_match.jpg",
+    "changes": "Resized",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "ucl",
+    "shows": "Champions League trophy, San Siro museum, Milan",
+    "author": "Vasil Evlogiev",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Champions_league_cup_Milano_San_Siro_museum.jpg",
+    "changes": "Background removed",
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "euro",
+    "shows": "European Championship trophy, 2021",
+    "author": "Presidenza della Repubblica",
+    "licence": "Attribution",
+    "source": "https://commons.wikimedia.org/wiki/File:UEFA_Euro_2020_Trophy.jpg",
     "changes": "Background removed",
     "asOf": "2026-12-23"
   }

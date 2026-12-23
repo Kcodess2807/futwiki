@@ -5,6 +5,8 @@
     "blurb": "Follow one club through three competitions.",
     "steps": [
       {
+        "title": "Arsenal",
+        "scene": "arsenal",
         "focus": "club:arsenal",
         "highlight": [
           "league:eng-1"
@@ -12,12 +14,16 @@
         "text": "This is Arsenal, a club from London. In one season a club like this can play in several competitions at the same time."
       },
       {
+        "title": "The league",
+        "scene": "champs",
         "focus": "league:eng-1",
         "highlight": [],
         "open": true,
         "text": "The main one is the league. Every club plays every other club twice, and whoever has the most points at the end is champion. There is no final."
       },
       {
+        "title": "The cup",
+        "scene": "parade",
         "focus": "comp:fa-cup",
         "highlight": [
           "club:arsenal"
@@ -25,6 +31,8 @@
         "text": "A knockout cup runs alongside it. Clubs from many levels enter, and one defeat puts you out. A small club can beat a giant."
       },
       {
+        "title": "The Champions League",
+        "scene": "ucls",
         "focus": "comp:uefa-champions-league",
         "highlight": [
           "club:arsenal"
@@ -32,6 +40,8 @@
         "text": "The best clubs also play against clubs from other countries, in the Champions League. Arsenal earned their place with their league position the season before."
       },
       {
+        "title": "Three roads at once",
+        "scene": "roads",
         "focus": "club:arsenal",
         "highlight": [
           "league:eng-1",
@@ -41,6 +51,9 @@
         "text": "So one club follows three roads through the same months. It can win all of them, or none."
       },
       {
+        "title": "Up or down",
+        "scene": "ground",
+        "graphic": "up-and-down",
         "focus": "league:eng-1",
         "highlight": [
           "league:eng-2",
@@ -56,11 +69,16 @@
     "blurb": "Places are earned a season ahead.",
     "steps": [
       {
+        "title": "Nobody is invited",
+        "scene": "ucls",
         "focus": "comp:uefa-champions-league",
         "highlight": [],
         "text": "The Champions League is where Europe's strongest clubs meet. Nobody is invited. A place has to be won the season before."
       },
       {
+        "title": "Finish near the top",
+        "scene": "ground",
+        "graphic": "up",
         "focus": "league:eng-1",
         "highlight": [
           "comp:uefa-champions-league"
@@ -68,6 +86,8 @@
         "text": "The usual way in is your own league. Finish near the top of the table and you go up to the Champions League next season."
       },
       {
+        "title": "England",
+        "scene": "england",
         "focus": "conf:uefa",
         "highlight": [
           "assoc:eng",
@@ -81,6 +101,9 @@
         "text": "How near the top depends on your country. UEFA ranks its members by how their clubs did in Europe over five seasons."
       },
       {
+        "title": "Four places, or one",
+        "scene": "ucls",
+        "graphic": "places",
         "focus": "comp:uefa-champions-league",
         "highlight": [
           "league:eng-1",
@@ -94,6 +117,8 @@
         "text": "A higher rank brings more places. The strongest leagues send four clubs, others three or two, and most countries send only their champion."
       },
       {
+        "title": "Winners",
+        "scene": "winners",
         "focus": "comp:uefa-champions-league",
         "highlight": [
           "comp:uefa-europa-league",
@@ -103,6 +128,8 @@
         "text": "There is a second door. The winners of the Champions League and the Europa League go in whatever their league position."
       },
       {
+        "title": "One level higher",
+        "scene": "cwc",
         "focus": "comp:uefa-champions-league",
         "highlight": [
           "club:psg",
@@ -119,18 +146,24 @@
     "blurb": "Why one player has two teams.",
     "steps": [
       {
-        "focus": "club:real-madrid",
+        "title": "Club",
+        "scene": "club",
+        "focus": "club:arsenal",
         "highlight": [
-          "league:esp-1"
+          "league:eng-1"
         ],
-        "text": "A professional player works for a club. The club pays the wages, and the player spends most of the season there."
+        "text": "Bukayo Saka works for a club, Arsenal. The club pays his wages, and he spends most of the season there."
       },
       {
-        "focus": "assoc:esp",
+        "title": "Country",
+        "scene": "country",
+        "focus": "assoc:eng",
         "highlight": [],
-        "text": "The same player can also be picked for a country. That team belongs to the national association, not to any club."
+        "text": "He can also be picked for his country, England. That team belongs to the national association, not to any club."
       },
       {
+        "title": "Euro",
+        "scene": "euro",
         "focus": "comp:uefa-euro",
         "highlight": [
           "assoc:eng",
@@ -144,6 +177,8 @@
         "text": "Countries meet in the championship of their own continent. In Europe that is the Euro."
       },
       {
+        "title": "World Cup",
+        "scene": "worldcup",
         "focus": "comp:fifa-world-cup",
         "highlight": [
           "assoc:eng",
@@ -160,18 +195,22 @@
         "text": "Above that stands the World Cup. National teams from every continent try to qualify for it."
       },
       {
+        "title": "The clubs stop",
+        "scene": "ground",
         "focus": "body:fifa",
         "highlight": [
           "comp:fifa-world-cup",
-          "club:real-madrid"
+          "club:arsenal"
         ],
         "source": "https://en.wikipedia.org/wiki/FIFA_International_Match_Calendar",
         "text": "The two could easily collide. So FIFA sets dates in the calendar when clubs must let their players join their national teams."
       },
       {
-        "focus": "club:real-madrid",
+        "title": "One player, two shirts",
+        "scene": "two",
+        "focus": "club:arsenal",
         "highlight": [
-          "assoc:esp",
+          "assoc:eng",
           "comp:uefa-champions-league",
           "comp:fifa-world-cup"
         ],

@@ -76,7 +76,7 @@ test("every story step shows its cast and nothing but its cast's arcs", () => {
 });
 test("broken links and stale years are caught", () => {
   const bad = { type: "feeds", from: "comp:x", to: "comp:fa-cup", label: "x", asOf: "2026-12-23", source: "https://a.b" } as const;
-  assert.equal(validateLinks(loadNodes(), [bad], [{ id: "s", title: "", blurb: "", steps: [{ text: "In 2020", focus: "club:nope", highlight: [] }] }]).length, 3);
+  assert.equal(validateLinks(loadNodes(), [bad], [{ id: "s", title: "", blurb: "", steps: [{ title: "", scene: "", text: "In 2020", focus: "club:nope", highlight: [] }] }]).length, 3);
 });
 test("every club has a museum with a tour through real facts", () => {
   for (const c of g.nodes.filter((n) => n.kind === "club")) {

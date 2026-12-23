@@ -10,6 +10,7 @@ licence, the Commons page and what was changed; the site shows the same under "P
 
 - Players were cut out of their backgrounds. No face, body, shirt or action was altered, and each stands on a separate panel.
 - The cut-out photographs under CC BY-SA are shared on the same licence.
+- `road-*.webp` are pieces cut out of `champs`, `parade` and `ucls`, on the same licences.
 - `*-depth.webp` says how near each point of a photo is. It was estimated on this computer with Depth Anything V2 Small (Apache 2.0).
   The site ships only the resulting pictures, not the model.
 - Oceania is shown by Chris Wood in his club shirt, because no large free photo in New Zealand's was found.

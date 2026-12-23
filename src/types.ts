@@ -92,6 +92,9 @@ export interface Edge {
   derived?: boolean; // follows from a fact on a node, not written by hand
 }
 export interface StoryStep {
+  title: string;
+  scene: string; // the picture, one of SCENES in stage/World.tsx
+  graphic?: "up" | "up-and-down" | "places";
   text: string;
   focus: Id;
   highlight: Id[];

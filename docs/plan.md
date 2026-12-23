@@ -276,7 +276,7 @@ A club's card offers "Enter the museum". It opens a real hall (a 360° photograp
 - Every photograph has a depth map and stands in relief, so the camera can move through it. Scrolling, arrow keys or a click fly from one scene into the next.
 - Each scene has its own colour: green for the world, night blue for Europe, purple for the Premier League, red for Arsenal.
 - Archivo throughout, very large and wide for titles.
-- Built so far: World, Europe, Premier League, Arsenal. Other places open in the list. Stories, museums and the remaining places still have the earlier look.
+- Built so far: World, Europe, Premier League, Arsenal, and all three guided stories, one photograph per step. Other places open in the list. The museums still have the earlier look.
 
 **Libraries:** Vite 8, React 19.3, TypeScript 7, three 0.188, react-three-fiber 9.8, drei 10.7, Zustand 5. Their published version requirements are compatible. Nothing else ships to the visitor.
 
@@ -286,7 +286,7 @@ A club's card offers "Enter the museum". It opens a real hall (a 360° photograp
 |---|---|---|
 | How a club season works | One club, three competitions, one season | Arsenal → Premier League → FA Cup → Champions League → season calendar |
 | How you reach the Champions League | Places are earned the season before | League table → country ranking → number of places → league phase → what the winner gets next |
-| Club versus country | Players have two teams | Club → association → Euro → World Cup → release windows |
+| Club versus country | Players have two teams | Bukayo Saka: Arsenal → England → Euro → World Cup → release windows → both shirts |
 
 Each has five to seven steps of one or two sentences. The landing page offers "How a club season works" as the suggested start, because it answers the v1 test directly.
 

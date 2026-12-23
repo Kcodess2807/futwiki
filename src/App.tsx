@@ -1,11 +1,11 @@
 import { Component, lazy, Suspense, useEffect, useRef } from "react";
 import { ink } from "./club";
 import { Learn } from "./Learn";
-import { logoOf, Mark } from "./marks";
+import { Mark } from "./marks";
 import { Outline } from "./Outline";
 import { arcsOf, confedOf, trail, type PlacedNode } from "./nav";
 import { Search } from "./Search";
-import { ACCENT, CHALK, graph, select, useAtlas, useView, openMuseum, openLearn, has3D } from "./store";
+import { ACCENT, CHALK, graph, select, useAtlas, openMuseum, openLearn, has3D } from "./store";
 import { stageOf } from "./stage/stages";
 import { StoryPanel } from "./Story";
 import type { Edge, Fact, Id, Known } from "./types";
@@ -13,8 +13,8 @@ import type { Edge, Fact, Id, Known } from "./types";
 const accentOf = (id: Id) => { const c = confedOf(graph, id); return c ? ACCENT[c] : CHALK; };
 const day = (iso: string) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 
-function Bar({ selected }: { selected: Id | null }) {
-  const path = trail(graph, selected), inside = useAtlas((s) => s.museum !== null), learn = useAtlas((s) => s.learn), list = useAtlas((s) => s.list);
+function Bar({ selected, list }: { selected: Id | null; list: boolean }) {
+  const path = trail(graph, selected), inside = useAtlas((s) => s.museum !== null), learn = useAtlas((s) => s.learn);
   const ref = useRef<HTMLOListElement>(null);
   useEffect(() => { ref.current?.scrollTo(ref.current.scrollWidth, 0); }, [selected, inside]); // on a narrow screen, keep "here" in view
   return (
@@ -35,7 +35,7 @@ function Bar({ selected }: { selected: Id | null }) {
       </nav>
       <div className="tools">
         <button aria-current={learn ? "true" : undefined} onClick={() => openLearn()} aria-label="How the game works"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><path d="M10 5C8 3.6 5.4 3.2 2.5 3.4v12c2.9-.2 5.5.2 7.5 1.6 2-1.4 4.6-1.8 7.5-1.600v-12C14.6 3.2 12 3.6 10 5zM10 5v12" /></svg><span>How the game works</span></button>
-        {has3D && <button aria-pressed={list} onClick={() => { if (learn) select(null); useAtlas.setState({ list: !list }); }} aria-label={list ? "Show in 3D" : "Show as a list"}><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{list ? <path d="M10 2l7 4v8l-7 4-7-4V6zM3 6l7 4 7-4M10 10v8" /> : <path d="M3 5h2M8 5h9M3 10h2M8 10h9M3 15h2M8 15h9" />}</svg><span>{list ? "3D" : "List"}</span></button>}
+        {has3D && <button aria-pressed={list} onClick={() => { if (learn) select(null); else if (list && !useAtlas.getState().story && stageOf(selected) < 0) select(path.findLast((n) => stageOf(n.id) >= 0)?.id ?? null); /* up to the nearest place with a scene */ useAtlas.setState({ list: !list }); }} aria-label={list ? "Show in 3D" : "Show as a list"}><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{list ? <path d="M10 2l7 4v8l-7 4-7-4V6zM3 6l7 4 7-4M10 10v8" /> : <path d="M3 5h2M8 5h9M3 10h2M8 10h9M3 15h2M8 15h9" />}</svg><span>{list ? "3D" : "List"}</span></button>}
       </div>
       <Search />
     </header>
@@ -47,20 +47,6 @@ const shortName = (n: PlacedNode) => {
   const p = n.parent && graph.byId.get(n.parent)!.name;
   return p && n.name.startsWith(p + " ") ? n.name.slice(p.length + 1) : n.name;
 };
-
-function Labels() {
-  const { visible } = useView();
-  return (
-    <div className="labels">
-      {[...visible].map(([id, role]) => { const node = graph.byId.get(id)!, logo = logoOf(node); return (
-        <button key={id} id={`label-${id}`} className={`label ${role}${logo ? " logo" : ""}`} onClick={() => select(id)}
-          onPointerEnter={() => useAtlas.setState({ hovered: id })} onPointerLeave={() => useAtlas.setState({ hovered: null })}>
-          {logo ? <img src={logo} alt={shortName(node)} /> : <><Mark node={node} logos={id === "conf:concacaf"} />{shortName(node)}</>}
-        </button>
-      ); })}
-    </div>
-  );
-}
 
 type Row = [string, Known<unknown>, ((v: any) => string)?];
 function rowsFor(n: PlacedNode): Row[] {
@@ -246,7 +232,7 @@ class Unless3D extends Component<{ children: React.ReactNode }> {
   render() { return this.state.broken ? null : this.props.children; }
 }
 
-const Journey = lazy(() => import("./stage/Journey")), Scene = lazy(() => import("./scene/Scene").then((m) => ({ default: m.Scene })));
+const Journey = lazy(() => import("./stage/Journey")), Tale = lazy(() => import("./stage/Tale")), Scene = lazy(() => import("./scene/Scene").then((m) => ({ default: m.Scene })));
 
 export function App() {
   const selected = useAtlas((s) => s.selected);
@@ -257,14 +243,14 @@ export function App() {
     addEventListener("keydown", esc);
     return () => removeEventListener("keydown", esc);
   }, []);
-  const staged = !list && !learn && !story && !inside && stageOf(selected) >= 0;
+  const staged = !list && !learn && !inside && (!!story || stageOf(selected) >= 0);
+  const plain = list || (!staged && !learn && !inside); // a place without a scene of its own opens in the list
   useEffect(() => { document.title = learn ? "How the game works, Football Atlas" : node ? `${node.name}, Football Atlas` : "Football Atlas"; }, [node, learn]);
   return (
-    <main className={learn ? "reading" : list ? "listing" : staged ? "staged" : undefined}>
-      {!list && !learn && <Unless3D><Suspense fallback={null}>{staged ? <Journey /> : <Scene />}</Suspense></Unless3D>}
-      {!list && !inside && !learn && !staged && <Labels />}
-      {list && !learn && <Outline />}
-      <Bar selected={selected} />
+    <main className={learn ? "reading" : plain ? "listing" : staged ? "staged" : undefined}>
+      {!plain && !learn && <Unless3D><Suspense fallback={null}>{!staged ? <Scene /> : story ? <Tale /> : <Journey />}</Suspense></Unless3D>}
+      {plain && !learn && <Outline />}
+      <Bar selected={selected} list={plain && !learn} />
       {staged ? null : learn ? <Learn /> : story ? <StoryPanel /> : inside ? <Suspense fallback={null}><MuseumPanel key={selected} /></Suspense> : node ? <Card key={node.id} node={node} /> : null}
     </main>
   );
